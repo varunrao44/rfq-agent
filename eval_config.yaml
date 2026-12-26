@@ -1,0 +1,9 @@
+primary_model: gemini-3.1-flash-lite
+gold_accuracy_threshold: 0.80
+default_trials: 3
+
+models:
+  - name: gemini-3.1-flash-lite
+    provider: google-genai
+    cost_per_1k_input_tokens: 0.000010
+    cost_per_1k_output_tokens: 0.000040

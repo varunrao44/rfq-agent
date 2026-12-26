@@ -1,0 +1,41 @@
+QUOTATION
+
+Thank you for your inquiry. Please find our quotation below:
+
+1. Part: RP2040-ND | Desc: RP2040 dual-core ARM Cortex-M0+ MCU no internal flash QFN-56 | Qty: 392 | Unit Price: $2.3335 | Lead: 12 days | MOQ: 10
+2. Part: ATMEGA4809-AFR | Desc: ATmega4809 8-bit AVR MCU 48KB flash SMD QFN-48 | Qty: 172 | Unit Price: $9.8498 | Lead: 12 days | MOQ: 860
+3. Part: MKT373-1U-100V | Desc: Capacitor film 1uF 100V MKT radial | Qty: 252 | Unit Price: $24.9901 | Lead: 25 days | MOQ: 25
+4. Part: R0603-6K8-1% | Desc: Resistor 6.8 kOhm 1% 0.1W 0603 SMD | Qty: 393 | Unit Price: $12.9035 | Lead: 20 days | MOQ: 100
+5. Part: MFR-25FBF52-10K | Desc: Resistor 10 kOhm 1% 0.25W through-hole axial | Qty: 284 | Unit Price: $23.0684 | Lead: 28 days | MOQ: 25
+6. Part: LM317T | Desc: LM317 adjustable positive voltage regulator 1.25–37V 1.5A TO-220 | Qty: 434 | Unit Price: $8.5048 | Lead: 22 days | MOQ: 100
+7. Part: R0402-33K-1% | Desc: Resistor 33 kOhm 1% 0.063W 0402 SMD | Qty: 54 | Unit Price: $9.2432 | Lead: 22 days | MOQ: 1
+8. Part: SN74HC86N | Desc: 74HC86 quad 2-input XOR gate through-hole DIP-14 | Qty: 368 | Unit Price: $26.221 | Lead: 7 days | MOQ: 1
+9. Part: LM358N | Desc: LM358 dual op-amp through-hole DIP-8 | Qty: 101 | Unit Price: $38.2287 | Lead: 18 days | MOQ: 10
+10. Part: PH-2X20-2.54 | Desc: Pin header 2x20 2.54mm pitch through-hole dual row | Qty: 325 | Unit Price: $42.1351 | Lead: 12 days | MOQ: 1
+11. Part: R0603-10K-1% | Desc: Resistor 10 kOhm 1% 0.1W 0603 SMD | Qty: 309 | Unit Price: $35.3731 | Lead: 5 days | MOQ: 10
+12. Part: IRF9540N | Desc: IRF9540N P-channel power MOSFET -100V -19A through-hole TO-220 | Qty: 117 | Unit Price: $25.3114 | Lead: 16 days | MOQ: 1
+13. Part: EEUFR1V102 | Desc: Capacitor electrolytic 1000uF 35V 105°C radial | Qty: 85 | Unit Price: $30.9109 | Lead: 26 days | MOQ: 85
+14. Part: STM32G031K8T6 | Desc: STM32G031K8T6 ARM Cortex-M0+ MCU 64KB flash SMD LQFP-32 | Qty: 239 | Unit Price: $32.9813 | Lead: 5 days | MOQ: 1
+15. Part: MKP-470N-250VAC | Desc: Capacitor film 470nF 250VAC X2 safety capacitor | Qty: 130 | Unit Price: $26.634 | Lead: 18 days | MOQ: 1
+16. Part: IRFZ44N | Desc: IRFZ44N N-channel logic-level MOSFET 55V 49A through-hole TO-220 | Qty: 476 | Unit Price: $0.8855 | Lead: 28 days | MOQ: 25
+17. Part: C0603-2U2-10V-X5R | Desc: Capacitor 2.2uF 10V X5R 0603 SMD ceramic | Qty: 410 | Unit Price: $26.8101 | Lead: 14 days | MOQ: 1
+18. Part: CFR-25JB-52-1K | Desc: Resistor 1 kOhm 5% 0.25W through-hole axial | Qty: 363 | Unit Price: $25.1357 | Lead: 27 days | MOQ: 100
+19. Part: C0402-1N-50V-C0G | Desc: Capacitor 1nF 50V C0G/NP0 0402 SMD ceramic | Qty: 54 | Unit Price: $40.3181 | Lead: 10 days | MOQ: 1
+20. Part: MFR-25FBF52-4K7 | Desc: Resistor 4.7 kOhm 1% 0.25W through-hole axial | Qty: 203 | Unit Price: $45.9065 | Lead: 21 days | MOQ: 10
+21. Part: CFR-25JB-52-470R | Desc: Resistor 470 Ohm 5% 0.25W through-hole axial | Qty: 499 | Unit Price: $12.0864 | Lead: 24 days | MOQ: 25
+22. Part: 2N7000 | Desc: 2N7000 N-channel MOSFET 60V 200mA through-hole TO-92 | Qty: 185 | Unit Price: $40.77 | Lead: 13 days | MOQ: 100
+23. Part: AO3400A | Desc: AO3400A N-channel MOSFET 30V 5.7A SMD SOT-23 | Qty: 104 | Unit Price: $3.997 | Lead: 17 days | MOQ: 100
+24. Part: C0603-1U-10V-X5R | Desc: Capacitor 1uF 10V X5R 0603 SMD ceramic | Qty: 129 | Unit Price: $28.2719 | Lead: 27 days | MOQ: 10
+25. Part: R0603-2K2-1% | Desc: Resistor 2.2 kOhm 1% 0.1W 0603 SMD | Qty: 194 | Unit Price: $15.0337 | Lead: 7 days | MOQ: 1
+26. Part: R0603-3K3-1% | Desc: Resistor 3.3 kOhm 1% 0.1W 0603 SMD | Qty: 417 | Unit Price: $4.7204 | Lead: 17 days | MOQ: 100
+27. Part: EEUFR1A221 | Desc: Capacitor electrolytic 220uF 10V 105°C radial | Qty: 154 | Unit Price: $27.6574 | Lead: 6 days | MOQ: 1
+28. Part: SN74HC04N | Desc: 74HC04 hex inverter through-hole DIP-14 | Qty: 308 | Unit Price: $35.1571 | Lead: 7 days | MOQ: 100
+29. Part: JST-XH-4P | Desc: JST XH 4-pin 2.5mm pitch through-hole connector | Qty: 178 | Unit Price: $42.2742 | Lead: 15 days | MOQ: 1
+30. Part: R0603-47K-1% | Desc: Resistor 47 kOhm 1% 0.1W 0603 SMD | Qty: 97 | Unit Price: $44.7448 | Lead: 6 days | MOQ: 10
+31. Part: WAGO-250-702 | Desc: WAGO 250 2-conductor spring-clamp terminal block 2.5mm pitch | Qty: 474 | Unit Price: $10.6103 | Lead: 27 days | MOQ: 100
+32. Part: USB-C-SMD-16P | Desc: USB Type-C receptacle SMD 16-pin | Qty: 72 | Unit Price: $13.5912 | Lead: 6 days | MOQ: 25
+33. Part: R0603-100R-1% | Desc: Resistor 100 Ohm 1% 0.1W 0603 SMD | Qty: 220 | Unit Price: $44.9706 | Lead: 23 days | MOQ: 1
+Please confirm your order at your earliest convenience.
+
+Regards,
+Sales Department

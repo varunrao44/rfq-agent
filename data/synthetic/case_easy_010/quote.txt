@@ -1,0 +1,38 @@
+QUOTATION
+
+Thank you for your inquiry. Please find our quotation below:
+
+1. Part: BSS138 | Desc: BSS138 N-channel MOSFET 50V 220mA logic-level SMD SOT-23 | Qty: 86 | Unit Price: $2232.4 per 1000 units | Lead: 16 days | MOQ: 10
+2. Part: AMS1117 5.0 | Desc: AMS1117 5.0V 1A LDO voltage regulator SOT-223 | Qty: 167 | Unit Price: $30.5492 | Lead: 19 days | MOQ: 10
+3. Part: LM1117IMPX-3.3 | Desc: LM1117 3.3V 800mA LDO regulator SMD SOT-223 | Qty: 66 | Unit Price: $18.4237 | Lead: 23 days | MOQ: 66
+4. Part: JST-PH-2P | Desc: JST PH 2-pin 2.0mm pitch SMD right-angle connector | Qty: 86 | Unit Price: $23.1109 | Lead: 14 days | MOQ: 86
+5. Part: LT1763CS8-3.3 | Desc: LT1763 3.3V 500mA low-noise LDO regulator SMD SO-8 | Qty: 171 | Unit Price: $25.1702 | Lead: 18 days | MOQ: 10
+6. Part: TL072CP | Desc: TL072 dual JFET op-amp through-hole DIP-8 | Qty: 392 | Unit Price: $40.8537 | Lead: 30 days | MOQ: 10
+7. Part: ESP32-D0WD-V3 | Desc: ESP32 dual-core Xtensa LX6 Wi-Fi+BT MCU SMD QFN-48 | Qty: 159 | Unit Price: $43.6564 | Lead: 6 days | MOQ: 100
+8. Part: BARREL-DC-2.1MM | Desc: DC barrel jack 2.1mm centre positive through-hole right-angle | Qty: 117 | Unit Price: $43.7121 | Lead: 22 days | MOQ: 1
+9. Part: MOLEX-22-23-2041 | Desc: Molex KK 254 4-pin 2.54mm pitch through-hole connector | Qty: 345 | Unit Price: $35.5845 | Lead: 21 days | MOQ: 1
+10. Part: R0402-10K-1% | Desc: Resistor 10 kOhm 1% 0.063W 0402 SMD | Qty: 174 | Unit Price: $14.2889 | Lead: 29 days | MOQ: 10
+11. Part: WAGO-250-703 | Desc: WAGO 250 3-conductor spring-clamp terminal block 2.5mm pitch | Qty: 463 | Unit Price: $13.6759 | Lead: 21 days | MOQ: 10
+12. Part: JST-XH-2P | Desc: JST XH 2-pin 2.5mm pitch through-hole connector | Qty: 147 | Unit Price: $41.5608 | Lead: 7 days | MOQ: 10
+13. Part: C0603-10U-16V-X5R | Desc: Capacitor 10uF 16V X5R 0603 SMD ceramic | Qty: 99 | Unit Price: $40.8443 | Lead: 16 days | MOQ: 1
+14. Part: R0603-220R-1% | Desc: Resistor 220 Ohm 1% 0.1W 0603 SMD | Qty: 231 | Unit Price: $20.7741 | Lead: 17 days | MOQ: 25
+15. Part: DSUB-DE9M-TH | Desc: D-sub DE-9 male connector through-hole right-angle | Qty: 260 | Unit Price: $11.8271 | Lead: 7 days | MOQ: 25
+16. Part: SN74HC14N | Desc: 74HC14 hex Schmitt-trigger inverter DIP-14 | Qty: 492 | Unit Price: $11.2657 | Lead: 15 days | MOQ: 1
+17. Part: BS170 | Desc: BS170 N-channel MOSFET 60V 500mA through-hole TO-92 | Qty: 394 | Unit Price: $41.9669 | Lead: 25 days | MOQ: 25
+18. Part: USB-MICRO-B-SMD | Desc: Micro-USB Type-B receptacle SMD 5-pin | Qty: 81 | Unit Price: $39.5795 | Lead: 9 days | MOQ: 1
+19. Part: STM32F401CCU6 | Desc: STM32F401CCU6 ARM Cortex-M4 MCU 256KB flash SMD UFQFPN-48 | Qty: 422 | Unit Price: $14.3796 | Lead: 20 days | MOQ: 10
+20. Part: C0402-10U-10V-X5R | Desc: Capacitor 10uF 10V X5R 0402 SMD ceramic | Qty: 459 | Unit Price: $37.9541 | Lead: 20 days | MOQ: 100
+21. Part: TPS7333QP | Desc: TPS7333 3.3V 500mA LDO voltage regulator SMD SOIC-8 | Qty: 177 | Unit Price: $30.7866 | Lead: 7 days | MOQ: 1
+22. Part: R0603-4K7-1% | Desc: Resistor 4.7 kOhm 1% 0.1W 0603 SMD | Qty: 147 | Unit Price: $12.8334 | Lead: 9 days | MOQ: 100
+23. Part: R0402-1K-1% | Desc: Resistor 1 kOhm 1% 0.063W 0402 SMD | Qty: 279 | Unit Price: $5.6038 | Lead: 14 days | MOQ: 10
+24. Part: C0603-100N-50V-X7R | Desc: Capacitor 100nF 50V X7R 0603 SMD ceramic | Qty: 266 | Unit Price: $15.0925 | Lead: 6 days | MOQ: 10
+25. Part: MCP4921-E/SN | Desc: MCP4921 12-bit DAC SPI SMD SOIC-8 | Qty: 192 | Unit Price: $21.0203 | Lead: 30 days | MOQ: 100
+26. Part: NE555P | Desc: NE555 timer IC through-hole DIP-8 | Qty: 177 | Unit Price: $3.1872 | Lead: 20 days | MOQ: 1
+27. Part: R0603-470R-5% | Desc: Resistor 470 Ohm 5% 0.1W 0603 SMD | Qty: 276 | Unit Price: $31.6161 | Lead: 23 days | MOQ: 10
+28. Part: LM555CMX | Desc: LM555 timer IC SMD SOIC-8 | Qty: 100 | Unit Price: $35.9413 | Lead: 14 days | MOQ: 100
+29. Part: R2512-1R-1% | Desc: Resistor 1 Ohm 1% 1W 2512 SMD power resistor | Qty: 383 | Unit Price: $0.1281 | Lead: 16 days | MOQ: 10
+30. Part: DMG3415U-7 | Desc: DMG3415U P-channel MOSFET -20V -4A SMD SOT-23 | Qty: 478 | Unit Price: $28.5547 | Lead: 7 days | MOQ: 1
+Please confirm your order at your earliest convenience.
+
+Regards,
+Sales Department

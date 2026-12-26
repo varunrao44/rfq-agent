@@ -1,0 +1,39 @@
+QUOTATION
+
+Thank you for your inquiry. Please find our quotation below:
+
+1. Part: C0603-33P-50V-C0G | Desc: Capacitor 33pF 50V C0G/NP0 0603 SMD ceramic | Qty: 435 | Unit Price: To be confirmed | Lead: 27 days | MOQ: 10
+2. Part: SMBT3904E6327 | Desc: SMBT3904 NPN RF BJT SMD SOT-23 high-frequency | Qty: 135 | Unit Price: $0.7535 | Lead: 139 days | MOQ: 25
+3. Part: ATtiny85-20PU | Desc: ATtiny85 8-bit AVR MCU 8KB flash through-hole DIP-8 | Qty: 298 | Unit Price: $33.7363 | Lead: 11 days | MOQ: 10
+4. Part: ESP8266EX | Desc: ESP8266 single-core Wi-Fi SoC SMD QFN-32 | Qty: 159 | Unit Price: $30.5672 | Lead: 25 days | MOQ: 100
+5. Part: MMBT3906LT1G | Desc: MMBT3906 PNP BJT general purpose SMD SOT-23 | Qty: 80 | Unit Price: $41.3581 | Lead: 21 days | MOQ: 25
+6. Part: STM32L476RGT6 | Desc: STM32L476RGT6 ARM Cortex-M4 ultra-low-power 1MB flash LQFP-64 | Qty: 244 | Unit Price: $4.3826 | Lead: 6 days | MOQ: 10
+7. Part: EEUFR1E101 | Desc: Capacitor electrolytic 100uF 25V 105°C radial | Qty: 249 | Unit Price: $49.0852 | Lead: 20 days | MOQ: 25
+8. Part: JST-SH-4P | Desc: JST SH 4-pin 1.0mm pitch SMD connector (STEMMA QT / Qwiic) | Qty: 451 | Unit Price: $46.7945 | Lead: 5 days | MOQ: 25
+9. Part: R0805-10K-1% | Desc: Resistor 10 kOhm 1% 0.125W 0805 SMD | Qty: 196 | Unit Price: $19.2095 | Lead: 19 days | MOQ: 25
+10. Part: R1206-1K-5% | Desc: Resistor 1 kOhm 5% 0.25W 1206 SMD | Qty: 406 | Unit Price: $47.704 | Lead: 14 days | MOQ: 1
+11. Part: EEUFR1E221 | Desc: Capacitor electrolytic 220uF 25V 105°C radial | Qty: 388 | Unit Price: $13.1146 | Lead: 16 days | MOQ: 10
+12. Part: R0603-560R-1% | Desc: Resistor 560 Ohm 1% 0.1W 0603 SMD | Qty: 129 | Unit Price: $3.1531 | Lead: 8 days | MOQ: 100
+13. Part: MCP1700-3302E/TO | Desc: MCP1700 3.3V 250mA ultra-low quiescent LDO through-hole TO-92 | Qty: 201 | Unit Price: $15.375 | Lead: 17 days | MOQ: 25
+14. Part: EEUFC1H101 | Desc: Capacitor electrolytic 100uF 50V 105°C radial | Qty: 79 | Unit Price: $34.53 | Lead: 25 days | MOQ: 25
+15. Part: IRLZ44N | Desc: IRLZ44N N-channel logic-level MOSFET 55V 47A through-hole TO-220 | Qty: 426 | Unit Price: $18.4088 | Lead: 12 days | MOQ: 10
+16. Part: FH-1X40-2.54 | Desc: Female pin header 1x40 2.54mm pitch through-hole socket strip | Qty: 81 | Unit Price: $47.8702 | Lead: 20 days | MOQ: 10
+17. Part: LM7805CT | Desc: LM7805 +5V 1A linear voltage regulator through-hole TO-220 | Qty: 79 | Unit Price: $22.7762 | Lead: 16 days | MOQ: 79
+18. Part: XC6210B332MR-G | Desc: XC6210 3.3V 100mA LDO regulator SMD SOT-25 | Qty: 349 | Unit Price: $35.1119 | Lead: 20 days | MOQ: 10
+19. Part: RJ45-8P8C-SMD | Desc: RJ45 8P8C Ethernet jack SMD with integrated magnetics | Qty: 307 | Unit Price: $38.1049 | Lead: 26 days | MOQ: 1
+20. Part: AP2112K-3.3TRG1 | Desc: AP2112K 3.3V 600mA LDO regulator SMD SOT-25 | Qty: 130 | Unit Price: $26.2991 | Lead: 21 days | MOQ: 25
+21. Part: JST-PH-3P | Desc: JST PH 3-pin 2.0mm pitch SMD right-angle connector | Qty: 310 | Unit Price: $3.9512 | Lead: 23 days | MOQ: 1
+22. Part: DSUB-DE9F-TH | Desc: D-sub DE-9 female connector through-hole right-angle | Qty: 485 | Unit Price: $3.1348 | Lead: 22 days | MOQ: 10
+23. Part: MIC5219-3.3YM5 | Desc: MIC5219 3.3V 500mA LDO regulator SMD SOT-23-5 | Qty: 85 | Unit Price: $28.6564 | Lead: 9 days | MOQ: 10
+24. Part: C0805-100N-100V-X7R | Desc: Capacitor 100nF 100V X7R 0805 SMD ceramic | Qty: 84 | Unit Price: $16.4395 | Lead: 21 days | MOQ: 84
+25. Part: STM32F030C8T6 | Desc: STM32F030C8T6 ARM Cortex-M0 MCU 64KB flash SMD LQFP-48 | Qty: 256 | Unit Price: $5.8562 | Lead: 11 days | MOQ: 100
+26. Part: FPC-FH12-10PA | Desc: FPC/FFC connector 10-pin 1.0mm pitch SMD ZIF | Qty: 341 | Unit Price: $4.5925 | Lead: 21 days | MOQ: 100
+27. Part: VP2106N3 | Desc: VP2106 P-channel MOSFET -60V -1.1A through-hole TO-92 | Qty: 346 | Unit Price: $40.4442 | Lead: 19 days | MOQ: 10
+28. Part: MOLEX-22-23-2021 | Desc: Molex KK 254 2-pin 2.54mm pitch through-hole connector | Qty: 70 | Unit Price: $25.6867 | Lead: 19 days | MOQ: 1
+29. Part: TRIM-3296W-1-103 | Desc: Trimmer potentiometer 10 kOhm through-hole | Qty: 264 | Unit Price: $27.9619 | Lead: 26 days | MOQ: 25
+30. Part: ATmega2560-16AU | Desc: ATmega2560 8-bit AVR MCU 256KB flash SMD TQFP-100 | Qty: 339 | Unit Price: $36.1778 | Lead: 17 days | MOQ: 25
+31. Part: C1210-47U-25V-X5R | Desc: Capacitor 47uF 25V X5R 1210 SMD ceramic | Qty: 211 | Unit Price: $40.8318 | Lead: 28 days | MOQ: 10
+Please confirm your order at your earliest convenience.
+
+Regards,
+Sales Department

@@ -1,0 +1,42 @@
+{
+  "generated_at": "2026-12-14T15:29:35Z",
+  "primary_model": "gemini-3.1-flash-lite",
+  "models": {
+    "gemini-3.1-flash-lite": {
+      "gold": {
+        "line_match_accuracy": 1.0,
+        "flag_precision": 1.0,
+        "flag_recall": 1.0,
+        "cost_per_100_quotes_usd": null
+      },
+      "synthetic": {
+        "overall": {
+          "line_match_accuracy": 1.0,
+          "flag_precision": 0.5263888888888894,
+          "flag_recall": 0.5430555555555561
+        },
+        "by_tier": {
+          "easy": {
+            "line_match_accuracy": 1.0
+          },
+          "medium": {
+            "line_match_accuracy": 1.0
+          },
+          "hard": {
+            "line_match_accuracy": 1.0
+          }
+        }
+      },
+      "failure_counts": {
+        "wrong_match": 0,
+        "wrong_price": 0,
+        "unit_error": 0,
+        "currency_error": 0,
+        "missed_flag": 3,
+        "false_flag": 0,
+        "hallucinated_line": 0,
+        "missed_line": 0
+      }
+    }
+  }
+}

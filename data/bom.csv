@@ -1,0 +1,6 @@
+part_number,description,quantity_needed,need_by_date
+ABC-123,Resistor 10K Ohm 1/4W,100,2027-04-13
+RES 220,Resistor 220 Ohm 1/4W,50,2027-04-28
+CAP-470UF,Capacitor 470uF 25V Electrolytic,25,2027-03-14
+IC-NE555,NE555 Timer IC,10,2027-03-29
+CONN-JST-2,JST 2-Pin Connector,200,2027-06-13

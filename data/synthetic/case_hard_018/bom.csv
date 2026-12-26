@@ -1,0 +1,34 @@
+part_number,description,quantity_needed,need_by_date
+RP2040,RP2040 dual-core ARM Cortex-M0+ MCU no internal flash QFN-56,392,2027-02-06
+ATMEGA4809-AFR,ATmega4809 8-bit AVR MCU 48KB flash SMD QFN-48,172,2027-01-30
+MKT373-1U-100V,Capacitor film 1uF 100V MKT radial,252,2027-01-13
+R0603-6K8-1%,Resistor 6.8 kOhm 1% 0.1W 0603 SMD,393,2027-02-04
+MFR-25FBF52-10K,Resistor 10 kOhm 1% 0.25W through-hole axial,284,2027-02-06
+LM317T,LM317 adjustable positive voltage regulator 1.25–37V 1.5A TO-220,434,2027-01-06
+R0402-33K-1%,Resistor 33 kOhm 1% 0.063W 0402 SMD,54,2027-02-24
+SN74HC86N,74HC86 quad 2-input XOR gate through-hole DIP-14,368,2027-03-10
+LM358N,LM358 dual op-amp through-hole DIP-8,101,2027-01-06
+PH-2X20-2.54,Pin header 2x20 2.54mm pitch through-hole dual row,325,2027-01-24
+R0603-10K-1%,Resistor 10 kOhm 1% 0.1W 0603 SMD,309,2027-01-30
+IRF9540N,IRF9540N P-channel power MOSFET -100V -19A through-hole TO-220,117,2027-02-10
+EEUFR1V102,Capacitor electrolytic 1000uF 35V 105°C radial,85,2027-01-28
+STM32G031K8T6,STM32G031K8T6 ARM Cortex-M0+ MCU 64KB flash SMD LQFP-32,239,2027-02-02
+MKP-470N-250VAC,Capacitor film 470nF 250VAC X2 safety capacitor,130,2027-02-22
+IRFZ44N,IRFZ44N N-channel logic-level MOSFET 55V 49A through-hole TO-220,476,2027-03-07
+C0603-2U2-10V-X5R,Capacitor 2.2uF 10V X5R 0603 SMD ceramic,410,2027-02-04
+CFR-25JB-52-1K,Resistor 1 kOhm 5% 0.25W through-hole axial,363,2027-03-05
+C0402-1N-50V-C0G,Capacitor 1nF 50V C0G/NP0 0402 SMD ceramic,54,2027-03-08
+MFR-25FBF52-4K7,Resistor 4.7 kOhm 1% 0.25W through-hole axial,203,2027-01-10
+CFR-25JB-52-470R,Resistor 470 Ohm 5% 0.25W through-hole axial,499,2027-01-14
+2N7000,2N7000 N-channel MOSFET 60V 200mA through-hole TO-92,185,2027-01-11
+AO3400A,AO3400A N-channel MOSFET 30V 5.7A SMD SOT-23,104,2027-03-08
+C0603-1U-10V-X5R,Capacitor 1uF 10V X5R 0603 SMD ceramic,129,2027-01-31
+R0603-2K2-1%,Resistor 2.2 kOhm 1% 0.1W 0603 SMD,194,2027-01-23
+R0603-3K3-1%,Resistor 3.3 kOhm 1% 0.1W 0603 SMD,417,2027-02-09
+EEUFR1A221,Capacitor electrolytic 220uF 10V 105°C radial,154,2027-01-30
+SN74HC04N,74HC04 hex inverter through-hole DIP-14,308,2027-02-28
+JST-XH-4P,JST XH 4-pin 2.5mm pitch through-hole connector,178,2027-01-03
+R0603-47K-1%,Resistor 47 kOhm 1% 0.1W 0603 SMD,97,2027-02-20
+WAGO-250-702,WAGO 250 2-conductor spring-clamp terminal block 2.5mm pitch,474,2027-02-01
+USB-C-SMD-16P,USB Type-C receptacle SMD 16-pin,72,2026-12-28
+R0603-100R-1%,Resistor 100 Ohm 1% 0.1W 0603 SMD,220,2027-01-13

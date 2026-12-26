@@ -1,0 +1,272 @@
+{
+  "case_id": "case_hard_004",
+  "tier": "hard",
+  "matches": [
+    {
+      "bom_part_number": "TIP120",
+      "quoted_part_number": "TIP120",
+      "unit_price_usd": 42.0061,
+      "is_substitute": false
+    },
+    {
+      "bom_part_number": "AMS1117-3.3",
+      "quoted_part_number": "AMS1117-3.3-TR",
+      "unit_price_usd": 6.7572,
+      "is_substitute": false
+    },
+    {
+      "bom_part_number": "MMBT3904LT1G",
+      "quoted_part_number": "MMBT3904LT1G",
+      "unit_price_usd": null,
+      "is_substitute": false
+    },
+    {
+      "bom_part_number": "STM32F103C8T6",
+      "quoted_part_number": "STM32F103C8T6",
+      "unit_price_usd": 42.842542,
+      "is_substitute": false
+    },
+    {
+      "bom_part_number": "LM393N",
+      "quoted_part_number": "LM393N",
+      "unit_price_usd": 22.747,
+      "is_substitute": false
+    },
+    {
+      "bom_part_number": "2N3906",
+      "quoted_part_number": "2N3906",
+      "unit_price_usd": 17.7976,
+      "is_substitute": false
+    },
+    {
+      "bom_part_number": "ECAP-6800U-16V",
+      "quoted_part_number": "ecap-6800u-16v",
+      "unit_price_usd": 28.918,
+      "is_substitute": false
+    },
+    {
+      "bom_part_number": "C0603-22P-50V-C0G",
+      "quoted_part_number": "C0603-22P-50V-C0G",
+      "unit_price_usd": 1.726233,
+      "is_substitute": false
+    },
+    {
+      "bom_part_number": "MKT373-100N-100V",
+      "quoted_part_number": "MKT373-100N-100V",
+      "unit_price_usd": 5.7026,
+      "is_substitute": false
+    },
+    {
+      "bom_part_number": "TL071CP",
+      "quoted_part_number": "TL071CP",
+      "unit_price_usd": 36.5228,
+      "is_substitute": false
+    },
+    {
+      "bom_part_number": "R0603-10R-1%",
+      "quoted_part_number": "R0603-10R-1%",
+      "unit_price_usd": null,
+      "is_substitute": false
+    },
+    {
+      "bom_part_number": "USB-B-TH",
+      "quoted_part_number": "USB-B-TH",
+      "unit_price_usd": 23.47,
+      "is_substitute": false
+    },
+    {
+      "bom_part_number": "EEUFR1E471",
+      "quoted_part_number": "EEUFR1E471",
+      "unit_price_usd": 36.704,
+      "is_substitute": false
+    },
+    {
+      "bom_part_number": "BC547B",
+      "quoted_part_number": "BC547B",
+      "unit_price_usd": 14.536567,
+      "is_substitute": false
+    },
+    {
+      "bom_part_number": "R0603-0R",
+      "quoted_part_number": "R0603-0R",
+      "unit_price_usd": null,
+      "is_substitute": false
+    },
+    {
+      "bom_part_number": "PIC16F877A-I/P",
+      "quoted_part_number": "PIC16F877A-I/P",
+      "unit_price_usd": 28.6644,
+      "is_substitute": false
+    },
+    {
+      "bom_part_number": "C1206-100U-16V-X5R",
+      "quoted_part_number": "C1206-100U-16V-X5R",
+      "unit_price_usd": 36.8821,
+      "is_substitute": false
+    },
+    {
+      "bom_part_number": "NCV8805MNADJR2G",
+      "quoted_part_number": "NCV8805MNADJR2G",
+      "unit_price_usd": 4.183093,
+      "is_substitute": false
+    },
+    {
+      "bom_part_number": "BC557B",
+      "quoted_part_number": "BC557B-ND",
+      "unit_price_usd": 12.6399,
+      "is_substitute": false
+    },
+    {
+      "bom_part_number": "ATmega328P-AU",
+      "quoted_part_number": "ATmega328P-AU-ALT",
+      "unit_price_usd": 30.2109,
+      "is_substitute": true
+    },
+    {
+      "bom_part_number": "DMNS4008-7",
+      "quoted_part_number": "DMNS4008-7-B",
+      "unit_price_usd": 39.1373,
+      "is_substitute": true
+    },
+    {
+      "bom_part_number": "FDN337N",
+      "quoted_part_number": "FDN337N",
+      "unit_price_usd": 39.9786,
+      "is_substitute": false
+    },
+    {
+      "bom_part_number": "R0603-1K-1%",
+      "quoted_part_number": "R0603-1K-1%-ALT",
+      "unit_price_usd": 48.3689,
+      "is_substitute": true
+    },
+    {
+      "bom_part_number": "SN74HC00N",
+      "quoted_part_number": "SN74HC00N-B",
+      "unit_price_usd": 37.6504,
+      "is_substitute": true
+    },
+    {
+      "bom_part_number": "SI2301CDS-T1-GE3",
+      "quoted_part_number": "SI2301CDS-T1-GE3",
+      "unit_price_usd": null,
+      "is_substitute": false
+    },
+    {
+      "bom_part_number": "PH-1X40-2.54",
+      "quoted_part_number": "PH-1X40-2.54",
+      "unit_price_usd": 10.5823,
+      "is_substitute": false
+    },
+    {
+      "bom_part_number": "MCP6002T-I/SN",
+      "quoted_part_number": "MCP6002T-I/SN",
+      "unit_price_usd": 32.1309,
+      "is_substitute": false
+    },
+    {
+      "bom_part_number": "SN74LS00N",
+      "quoted_part_number": "SN74LS00N-X",
+      "unit_price_usd": 8.4216,
+      "is_substitute": true
+    },
+    {
+      "bom_part_number": "C0805-4U7-25V-X5R",
+      "quoted_part_number": "C08054U725VX5R",
+      "unit_price_usd": 23.8395,
+      "is_substitute": false
+    },
+    {
+      "bom_part_number": "R0603-1M-1%",
+      "quoted_part_number": "r0603-1m-1%",
+      "unit_price_usd": 26.5456,
+      "is_substitute": false
+    }
+  ],
+  "flags": [
+    {
+      "type": "missing_line",
+      "part_number": "CD4051BE"
+    },
+    {
+      "type": "price_unclear",
+      "part_number": "MMBT3904LT1G"
+    },
+    {
+      "type": "moq_too_high",
+      "part_number": "2N3906"
+    },
+    {
+      "type": "lead_time_too_long",
+      "part_number": "MKT373-100N-100V"
+    },
+    {
+      "type": "missing_line",
+      "part_number": "SAMD21G18A-MU"
+    },
+    {
+      "type": "price_unclear",
+      "part_number": "R0603-10R-1%"
+    },
+    {
+      "type": "missing_line",
+      "part_number": "STD20NF06L"
+    },
+    {
+      "type": "lead_time_too_long",
+      "part_number": "USB-B-TH"
+    },
+    {
+      "type": "price_unclear",
+      "part_number": "R0603-0R"
+    },
+    {
+      "type": "lead_time_too_long",
+      "part_number": "PIC16F877A-I/P"
+    },
+    {
+      "type": "moq_too_high",
+      "part_number": "C1206-100U-16V-X5R"
+    },
+    {
+      "type": "substitute",
+      "part_number": "ATmega328P-AU"
+    },
+    {
+      "type": "missing_line",
+      "part_number": "IRF540N"
+    },
+    {
+      "type": "substitute",
+      "part_number": "DMNS4008-7"
+    },
+    {
+      "type": "moq_too_high",
+      "part_number": "FDN337N"
+    },
+    {
+      "type": "substitute",
+      "part_number": "R0603-1K-1%"
+    },
+    {
+      "type": "substitute",
+      "part_number": "SN74HC00N"
+    },
+    {
+      "type": "price_unclear",
+      "part_number": "SI2301CDS-T1-GE3"
+    },
+    {
+      "type": "lead_time_too_long",
+      "part_number": "PH-1X40-2.54"
+    },
+    {
+      "type": "moq_too_high",
+      "part_number": "MCP6002T-I/SN"
+    },
+    {
+      "type": "substitute",
+      "part_number": "SN74LS00N"
+    }
+  ]
+}

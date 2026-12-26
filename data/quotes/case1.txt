@@ -1,0 +1,60 @@
+From: sales@acme-components.co
+To: procurement@buyerco.com
+Date: 14 July 2025
+Subject: RE: RFQ #2025-0714 - Component Quote
+
+Hi Team,
+
+Thank you for reaching out. Please find below our quotation for the parts listed
+in your RFQ. Pricing is valid for 30 days from the date of this email.
+Payment terms: Net 30. All items ship from our warehouse in Austin, TX.
+
+---  QUOTATION  ---
+
+1)  Part No: abc123
+    Description : Resistor  10K Ohm  1/4W (Carbon Film)
+    Qty Offered   : 100
+    Unit Price    : $0.08
+    Lead Time     : 30 days
+    MOQ           : 10 units
+
+2)  Part  :  RES-220
+    Desc: Resistor 220 Ohm 1/4W
+    Quantity: 50 units available
+    Price per unit  -  USD 0.06
+    Lead Time -- 60 days
+    Min. Order Qty: 10
+
+3)  PART NUMBER:  CAP-470UF
+    Capacitor 470uF / 25V Electrolytic
+    Available Qty: 100
+    Unit Price: $0.45 USD
+    Lead Time:  21 days
+    ** MOQ: 50 units **
+    Note: our standard pack qty is 50; we cannot split below this
+
+4) Part: CONN-JST-2X
+   Description : JST 2-Pin Connector Housing + Crimp Pins
+                 (alternative part / substitute for CONN-JST-2 --
+                  compatible pinout, same 2.0mm pitch)
+   Quantity Offered  :  500
+   Price   :   $0.12 / unit
+   Lead Time : 14 days
+   MOQ : 100
+
+---
+
+Please note:
+  - Item 3 (CAP-470UF) has a minimum order of 50 units; partial packs are
+    not available from this supplier.
+  - Item 4 (CONN-JST-2X) is offered as a form/fit/function substitute.
+    Please confirm with your engineering team before placing the order.
+  - Freight charges will be quoted separately based on final order quantities.
+
+If you have any questions, do not hesitate to contact our sales desk.
+
+Best regards,
+Tom Haggerty
+Sales Engineer -- ACME Components Ltd.
+Phone: +1 (512) 555-0199
+Email: sales@acme-components.co

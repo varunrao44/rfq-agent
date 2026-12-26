@@ -1,0 +1,2 @@
+{"decision": "approve", "reason": null, "timestamp": "2026-12-09T07:34:30.871829Z", "bom_path": "data/bom.csv", "quote_path": "data/quotes/case1.txt"}
+{"case_id": "case_easy_009", "decision": "approved", "timestamp": "2026-12-11T11:24:25.630934Z", "model": "gemini-3.8-flash"}

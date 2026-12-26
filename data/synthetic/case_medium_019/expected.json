@@ -1,0 +1,208 @@
+{
+  "case_id": "case_medium_019",
+  "tier": "medium",
+  "matches": [
+    {
+      "bom_part_number": "RP2040",
+      "quoted_part_number": "RP2040",
+      "unit_price_usd": 27.831527,
+      "is_substitute": false
+    },
+    {
+      "bom_part_number": "ATMEGA4809-AFR",
+      "quoted_part_number": "ATMEGA4809AFR",
+      "unit_price_usd": 38.3259,
+      "is_substitute": false
+    },
+    {
+      "bom_part_number": "R0603-6K8-1%",
+      "quoted_part_number": "r0603-6k8-1%",
+      "unit_price_usd": 25.2594,
+      "is_substitute": false
+    },
+    {
+      "bom_part_number": "MFR-25FBF52-10K",
+      "quoted_part_number": "MFR-25FBF52-10K",
+      "unit_price_usd": 27.5266,
+      "is_substitute": false
+    },
+    {
+      "bom_part_number": "LM317T",
+      "quoted_part_number": "LM317T",
+      "unit_price_usd": 38.221,
+      "is_substitute": false
+    },
+    {
+      "bom_part_number": "R0402-33K-1%",
+      "quoted_part_number": "R0402-33K-1%",
+      "unit_price_usd": 30.4402,
+      "is_substitute": false
+    },
+    {
+      "bom_part_number": "SN74HC86N",
+      "quoted_part_number": "SN74HC86N",
+      "unit_price_usd": 18.7844,
+      "is_substitute": false
+    },
+    {
+      "bom_part_number": "LM358N",
+      "quoted_part_number": "LM358N",
+      "unit_price_usd": 18.0324,
+      "is_substitute": false
+    },
+    {
+      "bom_part_number": "PH-2X20-2.54",
+      "quoted_part_number": "PH-2X20-2.54",
+      "unit_price_usd": 47.9932,
+      "is_substitute": false
+    },
+    {
+      "bom_part_number": "R0603-10K-1%",
+      "quoted_part_number": "R0603-10K-1%",
+      "unit_price_usd": 49.1487,
+      "is_substitute": false
+    },
+    {
+      "bom_part_number": "IRF9540N",
+      "quoted_part_number": "IRF9540N",
+      "unit_price_usd": 25.9046,
+      "is_substitute": false
+    },
+    {
+      "bom_part_number": "EEUFR1V102",
+      "quoted_part_number": "EEUFR1V102",
+      "unit_price_usd": 15.0517,
+      "is_substitute": false
+    },
+    {
+      "bom_part_number": "STM32G031K8T6",
+      "quoted_part_number": "STM32G031K8T6",
+      "unit_price_usd": 42.7932,
+      "is_substitute": false
+    },
+    {
+      "bom_part_number": "MKP-470N-250VAC",
+      "quoted_part_number": "MKP-470N-250VAC",
+      "unit_price_usd": 45.9596,
+      "is_substitute": false
+    },
+    {
+      "bom_part_number": "IRFZ44N",
+      "quoted_part_number": "IRFZ44N",
+      "unit_price_usd": 4.7596,
+      "is_substitute": false
+    },
+    {
+      "bom_part_number": "C0603-2U2-10V-X5R",
+      "quoted_part_number": "C0603-2U2-10V-X5R",
+      "unit_price_usd": 7.8475,
+      "is_substitute": false
+    },
+    {
+      "bom_part_number": "CFR-25JB-52-1K",
+      "quoted_part_number": "CFR-25JB-52-1K",
+      "unit_price_usd": 44.4868,
+      "is_substitute": false
+    },
+    {
+      "bom_part_number": "C0402-1N-50V-C0G",
+      "quoted_part_number": "C0402-1N-50V-C0G",
+      "unit_price_usd": 12.8494,
+      "is_substitute": false
+    },
+    {
+      "bom_part_number": "MFR-25FBF52-4K7",
+      "quoted_part_number": "MFR-25FBF52-4K7",
+      "unit_price_usd": 28.5458,
+      "is_substitute": false
+    },
+    {
+      "bom_part_number": "CFR-25JB-52-470R",
+      "quoted_part_number": "CFR-25JB-52-470R",
+      "unit_price_usd": 36.7266,
+      "is_substitute": false
+    },
+    {
+      "bom_part_number": "2N7000",
+      "quoted_part_number": "2N7000",
+      "unit_price_usd": 39.6556,
+      "is_substitute": false
+    },
+    {
+      "bom_part_number": "AO3400A",
+      "quoted_part_number": "AO3400A",
+      "unit_price_usd": 41.294,
+      "is_substitute": false
+    },
+    {
+      "bom_part_number": "C0603-1U-10V-X5R",
+      "quoted_part_number": "C0603-1U-10V-X5R",
+      "unit_price_usd": 29.7818,
+      "is_substitute": false
+    },
+    {
+      "bom_part_number": "R0603-2K2-1%",
+      "quoted_part_number": "R0603-2K2-1%",
+      "unit_price_usd": 36.5529,
+      "is_substitute": false
+    },
+    {
+      "bom_part_number": "R0603-3K3-1%",
+      "quoted_part_number": "R0603-3K3-1%",
+      "unit_price_usd": 3.9699,
+      "is_substitute": false
+    },
+    {
+      "bom_part_number": "EEUFR1A221",
+      "quoted_part_number": "EEUFR1A221",
+      "unit_price_usd": 17.4291,
+      "is_substitute": false
+    },
+    {
+      "bom_part_number": "SN74HC04N",
+      "quoted_part_number": "SN74HC04N",
+      "unit_price_usd": 46.5158,
+      "is_substitute": false
+    },
+    {
+      "bom_part_number": "JST-XH-4P",
+      "quoted_part_number": "JST-XH-4P",
+      "unit_price_usd": 37.3965,
+      "is_substitute": false
+    },
+    {
+      "bom_part_number": "R0603-47K-1%",
+      "quoted_part_number": "R0603-47K-1%",
+      "unit_price_usd": 2.7537,
+      "is_substitute": false
+    },
+    {
+      "bom_part_number": "WAGO-250-702",
+      "quoted_part_number": "WAGO-250-702",
+      "unit_price_usd": 15.9999,
+      "is_substitute": false
+    },
+    {
+      "bom_part_number": "USB-C-SMD-16P",
+      "quoted_part_number": "USB-C-SMD-16P",
+      "unit_price_usd": 16.3752,
+      "is_substitute": false
+    },
+    {
+      "bom_part_number": "R0603-100R-1%",
+      "quoted_part_number": "R0603-100R-1%",
+      "unit_price_usd": 2.5735,
+      "is_substitute": false
+    }
+  ],
+  "flags": [
+    {
+      "type": "missing_line",
+      "part_number": "MKT373-1U-100V"
+    },
+    {
+      "type": "lead_time_too_long",
+      "part_number": "MFR-25FBF52-10K"
+    }
+  ]
+}

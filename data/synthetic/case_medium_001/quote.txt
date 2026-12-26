@@ -1,0 +1,247 @@
+Dear Customer,
+
+Please find attached our quotation in response to your RFQ.
+
+Item 1 - Ref: CD4051BE
+  Description: CD4051 analog multiplexer/demultiplexer through-hole DIP-16
+  Quantity: 306 pcs
+  Unit Price: INR ₹194.6184
+  Lead Time: 25 days
+  MOQ: 100 pieces
+
+Item 2 - P/N: TIP120
+  Description: TIP120 NPN Darlington transistor 60V 5A through-hole TO-220
+  Qty: 309 pcs
+  Price: To be confirmed
+  Lead: 10 days
+  Min Order: 100 pieces
+
+Item 3 - Item: AMS1117-3.3
+  Description: AMS1117 3.3V 1A LDO voltage regulator SOT-223
+  Quantity Offered: 495 pcs
+  Unit Price: $22.8531
+  Lead Time: 18 days
+  Minimum Qty: 1980 pieces
+
+Item 4 - PN: MMBT3904LT1G-ND
+  Description: MMBT3904 NPN BJT general purpose SMD SOT-23
+  Qty: 480 pcs
+  Price/Unit: $44.1133
+  Delivery: 14 days
+  MOQ: 10 pieces
+
+Item 5 - Ref: STM32F103C8T6-A
+  Description: STM32F103C8T6 ARM Cortex-M3 MCU 64KB flash SMD LQFP-48
+  Quantity: 361 pcs
+  Unit Price: $18.6236
+  Lead Time: 25 days
+  MOQ: 10 pieces
+
+Item 6 - P/N: LM393N
+  Description: LM393 dual comparator through-hole DIP-8
+  Qty: 128 pcs
+  Price: $19.8473
+  Lead: 14 days
+  Min Order: 10 pieces
+
+Item 7 - Item: 2N3906
+  Description: 2N3906 PNP BJT general purpose -40V -200mA through-hole TO-92
+  Quantity Offered: 440 pcs
+  Unit Price: $21.4901
+  Lead Time: 7 days
+  Minimum Qty: 1 pieces
+
+Item 8 - PN: ECAP-6800U-16V
+  Description: Capacitor electrolytic 6800uF 16V 85°C radial snap-in
+  Qty: 326 pcs
+  Price/Unit: $0.1043
+  Delivery: 20 days
+  MOQ: 1 pieces
+
+Item 9 - Ref: C0603-22P-50V-C0G
+  Description: Capacitor 22pF 50V C0G/NP0 0603 SMD ceramic
+  Quantity: 50 pcs
+  Unit Price: $6.6784
+  Lead Time: 12 days
+  MOQ: 50 pieces
+
+Item 10 - P/N: MKT373-100N-100V
+  Description: Capacitor film 100nF 100V MKT radial
+  Qty: 215 pcs
+  Price: $0.5139
+  Lead: 27 days
+  Min Order: 25 pieces
+
+Item 11 - Item: TL071CP
+  Description: TL071 single JFET op-amp through-hole DIP-8
+  Quantity Offered: 59 pcs
+  Unit Price: $40.8646
+  Lead Time: 18 days
+  Minimum Qty: 10 pieces
+
+Item 12 - PN: SAMD21G18A-MU
+  Description: SAMD21G18A ARM Cortex-M0+ MCU 256KB flash SMD QFN-48
+  Qty: 235 pcs
+  Price/Unit: $23.9111
+  Delivery: 12 days
+  MOQ: 100 pieces
+
+Item 13 - Ref: R0603-10R-1%
+  Description: Resistor 10 Ohm 1% 0.1W 0603 SMD
+  Quantity: 172 pcs
+  Unit Price: $4.5121
+  Lead Time: 8 days
+  MOQ: 1 pieces
+
+Item 14 - P/N: STD20NF06L
+  Description: STD20NF06L N-channel MOSFET 60V 20A logic-level TO-252
+  Qty: 173 pcs
+  Price: $15.7019
+  Lead: 14 days
+  Min Order: 10 pieces
+
+Item 15 - Item: USB-B-TH
+  Description: USB Type-B receptacle through-hole right-angle
+  Quantity Offered: 90 pcs
+  Unit Price: $19.1669
+  Lead Time: 9 days
+  Minimum Qty: 10 pieces
+
+Item 16 - PN: EEUFR1E471
+  Description: Capacitor electrolytic 470uF 25V 105°C radial
+  Qty: 424 pcs
+  Price/Unit: $3.4672
+  Delivery: 23 days
+  MOQ: 1 pieces
+
+Item 17 - Ref: BC547B
+  Description: BC547B NPN BJT general purpose 45V 100mA through-hole TO-92
+  Quantity: 467 pcs
+  Unit Price: $30.5354
+  Lead Time: 10 days
+  MOQ: 100 pieces
+
+Item 18 - P/N: R0603-0R
+  Description: Resistor 0 Ohm jumper 0.1W 0603 SMD
+  Qty: 439 pcs
+  Price: $17.5918
+  Lead: 11 days
+  Min Order: 10 pieces
+
+Item 19 - Item: PIC16F877A-I/P
+  Description: PIC16F877A 8-bit PIC MCU 14KB flash through-hole DIP-40
+  Quantity Offered: 442 pcs
+  Unit Price: $45.9987
+  Lead Time: 24 days
+  Minimum Qty: 100 pieces
+
+Item 20 - PN: C1206-100U-16V-X5R
+  Description: Capacitor 100uF 16V X5R 1206 SMD ceramic
+  Qty: 115 pcs
+  Price/Unit: $43.0051
+  Delivery: 7 days
+  MOQ: 1 pieces
+
+Item 21 - Ref: NCV8805MNADJR2G
+  Description: NCV8805 adjustable 300mA LDO regulator SMD SOT-23-5
+  Quantity: 331 pcs
+  Unit Price: $7.0437
+  Lead Time: 8 days
+  MOQ: 100 pieces
+
+Item 22 - P/N: BC557B
+  Description: BC557B PNP BJT general purpose -45V -100mA through-hole TO-92
+  Qty: 185 pcs
+  Price: $17.6092
+  Lead: 18 days
+  Min Order: 25 pieces
+
+Item 23 - Item: ATmega328P-AU
+  Description: ATmega328P 8-bit AVR MCU 32KB flash SMD TQFP-32
+  Quantity Offered: 496 pcs
+  Unit Price: $39.5643
+  Lead Time: 12 days
+  Minimum Qty: 25 pieces
+
+Item 24 - PN: IRF540N
+  Description: IRF540N N-channel power MOSFET 100V 33A through-hole TO-220
+  Qty: 158 pcs
+  Price/Unit: $32.2488
+  Delivery: 12 days
+  MOQ: 25 pieces
+
+Item 25 - Ref: DMNS4008-7
+  Description: DMNS4008 N-channel MOSFET 40V 7A SMD SO-8
+  Quantity: 436 pcs
+  Unit Price: $38.9595
+  Lead Time: 27 days
+  MOQ: 1 pieces
+
+Item 26 - P/N: FDN337N
+  Description: FDN337N N-channel MOSFET 20V 1.1A SMD SOT-23
+  Qty: 415 pcs
+  Price: $42.4022
+  Lead: 26 days
+  Min Order: 25 pieces
+
+Item 27 - Item: R0603-1K-1%
+  Description: Resistor 1 kOhm 1% 0.1W 0603 SMD
+  Quantity Offered: 254 pcs
+  Unit Price: $10.312
+  Lead Time: 24 days
+  Minimum Qty: 10 pieces
+
+Item 28 - PN: SN74HC00N
+  Description: 74HC00 quad 2-input NAND gate through-hole DIP-14
+  Qty: 274 pcs
+  Price/Unit: $37.4048
+  Delivery: 14 days
+  MOQ: 1 pieces
+
+Item 29 - Ref: SI2301CDS-T1-GE3
+  Description: SI2301 P-channel MOSFET -20V -3A SMD SOT-23
+  Quantity: 281 pcs
+  Unit Price: $39.2009
+  Lead Time: 12 days
+  MOQ: 100 pieces
+
+Item 30 - P/N: PH-1X40-2.54
+  Description: Pin header 1x40 2.54mm pitch through-hole breakaway strip
+  Qty: 176 pcs
+  Price: $19.325
+  Lead: 12 days
+  Min Order: 100 pieces
+
+Item 31 - Item: MCP6002T-I/SN
+  Description: MCP6002 dual op-amp SMD SOIC-8 1.8V–5.5V rail-to-rail
+  Quantity Offered: 82 pcs
+  Unit Price: $31.9222
+  Lead Time: 7 days
+  Minimum Qty: 1 pieces
+
+Item 32 - PN: SN74LS00N
+  Description: 74LS00 quad 2-input NAND gate through-hole DIP-14
+  Qty: 60 pcs
+  Price/Unit: $49.3448
+  Delivery: 15 days
+  MOQ: 10 pieces
+
+Item 33 - Ref: C0805-4U7-25V-X5R
+  Description: Capacitor 4.7uF 25V X5R 0805 SMD ceramic
+  Quantity: 333 pcs
+  Unit Price: $19.3726
+  Lead Time: 23 days
+  MOQ: 100 pieces
+
+Item 34 - P/N: R0603-1M-1%
+  Description: Resistor 1 MOhm 1% 0.1W 0603 SMD
+  Qty: 351 pcs
+  Price: $18.3024
+  Lead: 26 days
+  Min Order: 10 pieces
+
+If you have any questions regarding this quotation, please do not hesitate to
+contact us.
+
+Best regards,
+Sales Team

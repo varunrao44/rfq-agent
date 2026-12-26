@@ -1,0 +1,233 @@
+Dear Customer,
+
+Please find attached our quotation in response to your RFQ.
+
+Item 1 - Ref: RP2040
+  Description: RP2040 dual-core ARM Cortex-M0+ MCU no internal flash QFN-56
+  Quantity: 392 pcs
+  Unit Price: INR ₹2319.2939
+  Lead Time: 22 days
+  MOQ: 100 pieces
+
+Item 2 - P/N: ATMEGA4809AFR
+  Description: ATmega4809 8-bit AVR MCU 48KB flash SMD QFN-48
+  Qty: 172 pcs
+  Price: $38.3259
+  Lead: 23 days
+  Min Order: 25 pieces
+
+Item 3 - Item: r0603-6k8-1%
+  Description: Resistor 6.8 kOhm 1% 0.1W 0603 SMD
+  Quantity Offered: 393 pcs
+  Unit Price: $25.2594
+  Lead Time: 26 days
+  Minimum Qty: 10 pieces
+
+Item 4 - PN: MFR-25FBF52-10K
+  Description: Resistor 10 kOhm 1% 0.25W through-hole axial
+  Qty: 284 pcs
+  Price/Unit: $27.5266
+  Delivery: 112 days
+  MOQ: 25 pieces
+
+Item 5 - Ref: LM317T
+  Description: LM317 adjustable positive voltage regulator 1.25–37V 1.5A TO-220
+  Quantity: 434 pcs
+  Unit Price: $38.221
+  Lead Time: 18 days
+  MOQ: 25 pieces
+
+Item 6 - P/N: R0402-33K-1%
+  Description: Resistor 33 kOhm 1% 0.063W 0402 SMD
+  Qty: 54 pcs
+  Price: $30.4402
+  Lead: 23 days
+  Min Order: 10 pieces
+
+Item 7 - Item: SN74HC86N
+  Description: 74HC86 quad 2-input XOR gate through-hole DIP-14
+  Quantity Offered: 368 pcs
+  Unit Price: $18.7844
+  Lead Time: 22 days
+  Minimum Qty: 25 pieces
+
+Item 8 - PN: LM358N
+  Description: LM358 dual op-amp through-hole DIP-8
+  Qty: 101 pcs
+  Price/Unit: $18.0324
+  Delivery: 19 days
+  MOQ: 100 pieces
+
+Item 9 - Ref: PH-2X20-2.54
+  Description: Pin header 2x20 2.54mm pitch through-hole dual row
+  Quantity: 325 pcs
+  Unit Price: $47.9932
+  Lead Time: 5 days
+  MOQ: 1 pieces
+
+Item 10 - P/N: R0603-10K-1%
+  Description: Resistor 10 kOhm 1% 0.1W 0603 SMD
+  Qty: 309 pcs
+  Price: $49.1487
+  Lead: 24 days
+  Min Order: 1 pieces
+
+Item 11 - Item: IRF9540N
+  Description: IRF9540N P-channel power MOSFET -100V -19A through-hole TO-220
+  Quantity Offered: 117 pcs
+  Unit Price: $25.9046
+  Lead Time: 14 days
+  Minimum Qty: 1 pieces
+
+Item 12 - PN: EEUFR1V102
+  Description: Capacitor electrolytic 1000uF 35V 105°C radial
+  Qty: 85 pcs
+  Price/Unit: $15.0517
+  Delivery: 12 days
+  MOQ: 10 pieces
+
+Item 13 - Ref: STM32G031K8T6
+  Description: STM32G031K8T6 ARM Cortex-M0+ MCU 64KB flash SMD LQFP-32
+  Quantity: 239 pcs
+  Unit Price: $42.7932
+  Lead Time: 5 days
+  MOQ: 25 pieces
+
+Item 14 - P/N: MKP-470N-250VAC
+  Description: Capacitor film 470nF 250VAC X2 safety capacitor
+  Qty: 130 pcs
+  Price: $45.9596
+  Lead: 21 days
+  Min Order: 10 pieces
+
+Item 15 - Item: IRFZ44N
+  Description: IRFZ44N N-channel logic-level MOSFET 55V 49A through-hole TO-220
+  Quantity Offered: 476 pcs
+  Unit Price: $4.7596
+  Lead Time: 19 days
+  Minimum Qty: 25 pieces
+
+Item 16 - PN: C0603-2U2-10V-X5R
+  Description: Capacitor 2.2uF 10V X5R 0603 SMD ceramic
+  Qty: 410 pcs
+  Price/Unit: $7.8475
+  Delivery: 13 days
+  MOQ: 25 pieces
+
+Item 17 - Ref: CFR-25JB-52-1K
+  Description: Resistor 1 kOhm 5% 0.25W through-hole axial
+  Quantity: 363 pcs
+  Unit Price: $44.4868
+  Lead Time: 12 days
+  MOQ: 10 pieces
+
+Item 18 - P/N: C0402-1N-50V-C0G
+  Description: Capacitor 1nF 50V C0G/NP0 0402 SMD ceramic
+  Qty: 54 pcs
+  Price: $12.8494
+  Lead: 14 days
+  Min Order: 1 pieces
+
+Item 19 - Item: MFR-25FBF52-4K7
+  Description: Resistor 4.7 kOhm 1% 0.25W through-hole axial
+  Quantity Offered: 203 pcs
+  Unit Price: $28.5458
+  Lead Time: 23 days
+  Minimum Qty: 10 pieces
+
+Item 20 - PN: CFR-25JB-52-470R
+  Description: Resistor 470 Ohm 5% 0.25W through-hole axial
+  Qty: 499 pcs
+  Price/Unit: $36.7266
+  Delivery: 28 days
+  MOQ: 25 pieces
+
+Item 21 - Ref: 2N7000
+  Description: 2N7000 N-channel MOSFET 60V 200mA through-hole TO-92
+  Quantity: 185 pcs
+  Unit Price: $39.6556
+  Lead Time: 10 days
+  MOQ: 100 pieces
+
+Item 22 - P/N: AO3400A
+  Description: AO3400A N-channel MOSFET 30V 5.7A SMD SOT-23
+  Qty: 104 pcs
+  Price: $41.294
+  Lead: 27 days
+  Min Order: 1 pieces
+
+Item 23 - Item: C0603-1U-10V-X5R
+  Description: Capacitor 1uF 10V X5R 0603 SMD ceramic
+  Quantity Offered: 129 pcs
+  Unit Price: $29.7818
+  Lead Time: 14 days
+  Minimum Qty: 1 pieces
+
+Item 24 - PN: R0603-2K2-1%
+  Description: Resistor 2.2 kOhm 1% 0.1W 0603 SMD
+  Qty: 194 pcs
+  Price/Unit: $36.5529
+  Delivery: 23 days
+  MOQ: 100 pieces
+
+Item 25 - Ref: R0603-3K3-1%
+  Description: Resistor 3.3 kOhm 1% 0.1W 0603 SMD
+  Quantity: 417 pcs
+  Unit Price: $3.9699
+  Lead Time: 6 days
+  MOQ: 25 pieces
+
+Item 26 - P/N: EEUFR1A221
+  Description: Capacitor electrolytic 220uF 10V 105°C radial
+  Qty: 154 pcs
+  Price: $17.4291
+  Lead: 18 days
+  Min Order: 100 pieces
+
+Item 27 - Item: SN74HC04N
+  Description: 74HC04 hex inverter through-hole DIP-14
+  Quantity Offered: 308 pcs
+  Unit Price: $46.5158
+  Lead Time: 8 days
+  Minimum Qty: 10 pieces
+
+Item 28 - PN: JST-XH-4P
+  Description: JST XH 4-pin 2.5mm pitch through-hole connector
+  Qty: 178 pcs
+  Price/Unit: $37.3965
+  Delivery: 5 days
+  MOQ: 100 pieces
+
+Item 29 - Ref: R0603-47K-1%
+  Description: Resistor 47 kOhm 1% 0.1W 0603 SMD
+  Quantity: 97 pcs
+  Unit Price: $2.7537
+  Lead Time: 21 days
+  MOQ: 1 pieces
+
+Item 30 - P/N: WAGO-250-702
+  Description: WAGO 250 2-conductor spring-clamp terminal block 2.5mm pitch
+  Qty: 474 pcs
+  Price: $15.9999
+  Lead: 23 days
+  Min Order: 10 pieces
+
+Item 31 - Item: USB-C-SMD-16P
+  Description: USB Type-C receptacle SMD 16-pin
+  Quantity Offered: 72 pcs
+  Unit Price: $16.3752
+  Lead Time: 8 days
+  Minimum Qty: 10 pieces
+
+Item 32 - PN: R0603-100R-1%
+  Description: Resistor 100 Ohm 1% 0.1W 0603 SMD
+  Qty: 220 pcs
+  Price/Unit: $2.5735
+  Delivery: 28 days
+  MOQ: 100 pieces
+
+If you have any questions regarding this quotation, please do not hesitate to
+contact us.
+
+Best regards,
+Sales Team

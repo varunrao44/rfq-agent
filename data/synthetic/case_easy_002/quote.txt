@@ -1,0 +1,42 @@
+QUOTATION
+
+Thank you for your inquiry. Please find our quotation below:
+
+1. Part: cd4051be | Desc: CD4051 analog multiplexer/demultiplexer through-hole DIP-16 | Qty: 306 | Unit Price: $40.0808 | Lead: 26 days | MOQ: 25
+2. Part: TIP120-X | Desc: TIP120 NPN Darlington transistor 60V 5A through-hole TO-220 | Qty: 309 | Unit Price: $44.8655 | Lead: 20 days | MOQ: 100
+3. Part: AMS1117-3.3 | Desc: AMS1117 3.3V 1A LDO voltage regulator SOT-223 | Qty: 495 | Unit Price: $37.6013 | Lead: 25 days | MOQ: 25
+4. Part: MMBT3904LT1G | Desc: MMBT3904 NPN BJT general purpose SMD SOT-23 | Qty: 480 | Unit Price: $38.3024 | Lead: 21 days | MOQ: 100
+5. Part: STM32F103C8T6 | Desc: STM32F103C8T6 ARM Cortex-M3 MCU 64KB flash SMD LQFP-48 | Qty: 361 | Unit Price: $31.3561 | Lead: 13 days | MOQ: 100
+6. Part: LM393N | Desc: LM393 dual comparator through-hole DIP-8 | Qty: 128 | Unit Price: $3.9203 | Lead: 14 days | MOQ: 10
+7. Part: 2N3906 | Desc: 2N3906 PNP BJT general purpose -40V -200mA through-hole TO-92 | Qty: 440 | Unit Price: $13.6222 | Lead: 15 days | MOQ: 1
+8. Part: ECAP-6800U-16V | Desc: Capacitor electrolytic 6800uF 16V 85°C radial snap-in | Qty: 326 | Unit Price: $6.9618 | Lead: 12 days | MOQ: 100
+9. Part: C0603-22P-50V-C0G | Desc: Capacitor 22pF 50V C0G/NP0 0603 SMD ceramic | Qty: 50 | Unit Price: $34.7128 | Lead: 27 days | MOQ: 10
+10. Part: MKT373-100N-100V | Desc: Capacitor film 100nF 100V MKT radial | Qty: 215 | Unit Price: $3.2582 | Lead: 18 days | MOQ: 25
+11. Part: TL071CP | Desc: TL071 single JFET op-amp through-hole DIP-8 | Qty: 59 | Unit Price: $27.1534 | Lead: 18 days | MOQ: 1
+12. Part: SAMD21G18A-MU | Desc: SAMD21G18A ARM Cortex-M0+ MCU 256KB flash SMD QFN-48 | Qty: 235 | Unit Price: $10.3814 | Lead: 18 days | MOQ: 100
+13. Part: R0603-10R-1% | Desc: Resistor 10 Ohm 1% 0.1W 0603 SMD | Qty: 172 | Unit Price: $45.2467 | Lead: 5 days | MOQ: 100
+14. Part: STD20NF06L | Desc: STD20NF06L N-channel MOSFET 60V 20A logic-level TO-252 | Qty: 173 | Unit Price: $23.8751 | Lead: 16 days | MOQ: 25
+15. Part: USB-B-TH | Desc: USB Type-B receptacle through-hole right-angle | Qty: 90 | Unit Price: $37.6861 | Lead: 18 days | MOQ: 10
+16. Part: EEUFR1E471 | Desc: Capacitor electrolytic 470uF 25V 105°C radial | Qty: 424 | Unit Price: $24.4371 | Lead: 13 days | MOQ: 100
+17. Part: BC547B | Desc: BC547B NPN BJT general purpose 45V 100mA through-hole TO-92 | Qty: 467 | Unit Price: $24.3078 | Lead: 17 days | MOQ: 25
+18. Part: R0603-0R | Desc: Resistor 0 Ohm jumper 0.1W 0603 SMD | Qty: 439 | Unit Price: $33.4602 | Lead: 30 days | MOQ: 100
+19. Part: PIC16F877A-I/P | Desc: PIC16F877A 8-bit PIC MCU 14KB flash through-hole DIP-40 | Qty: 442 | Unit Price: $36.2229 | Lead: 19 days | MOQ: 10
+20. Part: C1206-100U-16V-X5R | Desc: Capacitor 100uF 16V X5R 1206 SMD ceramic | Qty: 115 | Unit Price: $49.0371 | Lead: 22 days | MOQ: 1
+21. Part: NCV8805MNADJR2G | Desc: NCV8805 adjustable 300mA LDO regulator SMD SOT-23-5 | Qty: 331 | Unit Price: $45.3511 | Lead: 23 days | MOQ: 1
+22. Part: BC557B | Desc: BC557B PNP BJT general purpose -45V -100mA through-hole TO-92 | Qty: 185 | Unit Price: $4.2432 | Lead: 18 days | MOQ: 10
+23. Part: ATmega328P-AU | Desc: ATmega328P 8-bit AVR MCU 32KB flash SMD TQFP-32 | Qty: 496 | Unit Price: $43.3492 | Lead: 10 days | MOQ: 1
+24. Part: IRF540N | Desc: IRF540N N-channel power MOSFET 100V 33A through-hole TO-220 | Qty: 158 | Unit Price: $13.0448 | Lead: 15 days | MOQ: 10
+25. Part: DMNS4008-7 | Desc: DMNS4008 N-channel MOSFET 40V 7A SMD SO-8 | Qty: 436 | Unit Price: $22.7622 | Lead: 15 days | MOQ: 100
+26. Part: FDN337N | Desc: FDN337N N-channel MOSFET 20V 1.1A SMD SOT-23 | Qty: 415 | Unit Price: $13.9489 | Lead: 18 days | MOQ: 25
+27. Part: R0603-1K-1% | Desc: Resistor 1 kOhm 1% 0.1W 0603 SMD | Qty: 254 | Unit Price: $41.7538 | Lead: 20 days | MOQ: 1
+28. Part: SN74HC00N | Desc: 74HC00 quad 2-input NAND gate through-hole DIP-14 | Qty: 274 | Unit Price: $37.4638 | Lead: 6 days | MOQ: 25
+29. Part: SI2301CDS-T1-GE3 | Desc: SI2301 P-channel MOSFET -20V -3A SMD SOT-23 | Qty: 281 | Unit Price: $11.2499 | Lead: 7 days | MOQ: 1
+30. Part: PH-1X40-2.54 | Desc: Pin header 1x40 2.54mm pitch through-hole breakaway strip | Qty: 176 | Unit Price: $37.7239 | Lead: 12 days | MOQ: 10
+31. Part: MCP6002T-I/SN | Desc: MCP6002 dual op-amp SMD SOIC-8 1.8V–5.5V rail-to-rail | Qty: 82 | Unit Price: $41.9695 | Lead: 24 days | MOQ: 10
+32. Part: SN74LS00N | Desc: 74LS00 quad 2-input NAND gate through-hole DIP-14 | Qty: 60 | Unit Price: $11.9653 | Lead: 20 days | MOQ: 1
+33. Part: C0805-4U7-25V-X5R | Desc: Capacitor 4.7uF 25V X5R 0805 SMD ceramic | Qty: 333 | Unit Price: $28.2203 | Lead: 11 days | MOQ: 100
+34. Part: R0603-1M-1% | Desc: Resistor 1 MOhm 1% 0.1W 0603 SMD | Qty: 351 | Unit Price: $34.9883 | Lead: 29 days | MOQ: 25
+Please confirm your order at your earliest convenience.
+
+Regards,
+Sales Department

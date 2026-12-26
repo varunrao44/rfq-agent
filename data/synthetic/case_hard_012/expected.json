@@ -1,0 +1,250 @@
+{
+  "case_id": "case_hard_012",
+  "tier": "hard",
+  "matches": [
+    {
+      "bom_part_number": "SMBT3904E6327",
+      "quoted_part_number": "SMBT3904E6327-B",
+      "unit_price_usd": 16.4978,
+      "is_substitute": true
+    },
+    {
+      "bom_part_number": "ATtiny85-20PU",
+      "quoted_part_number": "ATtiny85-20PU",
+      "unit_price_usd": 46.591087,
+      "is_substitute": false
+    },
+    {
+      "bom_part_number": "ESP8266EX",
+      "quoted_part_number": "ESP8266EX-TR",
+      "unit_price_usd": 8.799,
+      "is_substitute": false
+    },
+    {
+      "bom_part_number": "MMBT3906LT1G",
+      "quoted_part_number": "mmbt3906lt1g",
+      "unit_price_usd": 34.9959,
+      "is_substitute": false
+    },
+    {
+      "bom_part_number": "STM32L476RGT6",
+      "quoted_part_number": "STM32L476RGT6",
+      "unit_price_usd": 48.1676,
+      "is_substitute": false
+    },
+    {
+      "bom_part_number": "EEUFR1E101",
+      "quoted_part_number": "EEUFR1E101",
+      "unit_price_usd": 35.7978,
+      "is_substitute": false
+    },
+    {
+      "bom_part_number": "JST-SH-4P",
+      "quoted_part_number": "JST-SH-4P-ND",
+      "unit_price_usd": 48.3419,
+      "is_substitute": false
+    },
+    {
+      "bom_part_number": "R0805-10K-1%",
+      "quoted_part_number": "R0805-10K-1%",
+      "unit_price_usd": 15.498,
+      "is_substitute": false
+    },
+    {
+      "bom_part_number": "R1206-1K-5%",
+      "quoted_part_number": "R1206-1K-5%",
+      "unit_price_usd": 34.2782,
+      "is_substitute": false
+    },
+    {
+      "bom_part_number": "EEUFR1E221",
+      "quoted_part_number": "EEUFR1E221",
+      "unit_price_usd": 19.4541,
+      "is_substitute": false
+    },
+    {
+      "bom_part_number": "R0603-560R-1%",
+      "quoted_part_number": "R0603-560R-1%",
+      "unit_price_usd": null,
+      "is_substitute": false
+    },
+    {
+      "bom_part_number": "MCP1700-3302E/TO",
+      "quoted_part_number": "MCP1700-3302E/TO",
+      "unit_price_usd": null,
+      "is_substitute": false
+    },
+    {
+      "bom_part_number": "EEUFC1H101",
+      "quoted_part_number": "EEUFC1H101",
+      "unit_price_usd": null,
+      "is_substitute": false
+    },
+    {
+      "bom_part_number": "IRLZ44N",
+      "quoted_part_number": "IRLZ44N",
+      "unit_price_usd": 39.4764,
+      "is_substitute": false
+    },
+    {
+      "bom_part_number": "FH-1X40-2.54",
+      "quoted_part_number": "FH-1X40-2.54",
+      "unit_price_usd": 23.581,
+      "is_substitute": false
+    },
+    {
+      "bom_part_number": "LM7805CT",
+      "quoted_part_number": "LM7805CT",
+      "unit_price_usd": 43.8442,
+      "is_substitute": false
+    },
+    {
+      "bom_part_number": "XC6210B332MR-G",
+      "quoted_part_number": "XC6210B332MR-G",
+      "unit_price_usd": null,
+      "is_substitute": false
+    },
+    {
+      "bom_part_number": "RJ45-8P8C-SMD",
+      "quoted_part_number": "RJ45-8P8C-SMD-ALT",
+      "unit_price_usd": 30.1257,
+      "is_substitute": true
+    },
+    {
+      "bom_part_number": "AP2112K-3.3TRG1",
+      "quoted_part_number": "AP2112K-3.3TRG1",
+      "unit_price_usd": 34.7757,
+      "is_substitute": false
+    },
+    {
+      "bom_part_number": "C0805-100N-100V-X7R",
+      "quoted_part_number": "c0805-100n-100v-x7r",
+      "unit_price_usd": 7.9332,
+      "is_substitute": false
+    },
+    {
+      "bom_part_number": "STM32F030C8T6",
+      "quoted_part_number": "STM32F030C8T6",
+      "unit_price_usd": 43.506874,
+      "is_substitute": false
+    },
+    {
+      "bom_part_number": "FPC-FH12-10PA",
+      "quoted_part_number": "FPC-FH12-10PA",
+      "unit_price_usd": 34.251444,
+      "is_substitute": false
+    },
+    {
+      "bom_part_number": "VP2106N3",
+      "quoted_part_number": "VP2106N3-ALT",
+      "unit_price_usd": 4.2657,
+      "is_substitute": true
+    },
+    {
+      "bom_part_number": "MOLEX-22-23-2021",
+      "quoted_part_number": "MOLEX-22-23-2021",
+      "unit_price_usd": 43.8257,
+      "is_substitute": false
+    },
+    {
+      "bom_part_number": "TRIM-3296W-1-103",
+      "quoted_part_number": "TRIM-3296W-1-103",
+      "unit_price_usd": 47.4081,
+      "is_substitute": false
+    },
+    {
+      "bom_part_number": "ATmega2560-16AU",
+      "quoted_part_number": "ATmega2560-16AU-B",
+      "unit_price_usd": 48.7077,
+      "is_substitute": true
+    },
+    {
+      "bom_part_number": "C1210-47U-25V-X5R",
+      "quoted_part_number": "C1210-47U-25V-X5R",
+      "unit_price_usd": 2.5367,
+      "is_substitute": false
+    }
+  ],
+  "flags": [
+    {
+      "type": "missing_line",
+      "part_number": "C0603-33P-50V-C0G"
+    },
+    {
+      "type": "substitute",
+      "part_number": "SMBT3904E6327"
+    },
+    {
+      "type": "lead_time_too_long",
+      "part_number": "STM32L476RGT6"
+    },
+    {
+      "type": "lead_time_too_long",
+      "part_number": "EEUFR1E101"
+    },
+    {
+      "type": "lead_time_too_long",
+      "part_number": "R0805-10K-1%"
+    },
+    {
+      "type": "moq_too_high",
+      "part_number": "R1206-1K-5%"
+    },
+    {
+      "type": "price_unclear",
+      "part_number": "R0603-560R-1%"
+    },
+    {
+      "type": "price_unclear",
+      "part_number": "MCP1700-3302E/TO"
+    },
+    {
+      "type": "price_unclear",
+      "part_number": "EEUFC1H101"
+    },
+    {
+      "type": "moq_too_high",
+      "part_number": "IRLZ44N"
+    },
+    {
+      "type": "moq_too_high",
+      "part_number": "FH-1X40-2.54"
+    },
+    {
+      "type": "price_unclear",
+      "part_number": "XC6210B332MR-G"
+    },
+    {
+      "type": "substitute",
+      "part_number": "RJ45-8P8C-SMD"
+    },
+    {
+      "type": "moq_too_high",
+      "part_number": "AP2112K-3.3TRG1"
+    },
+    {
+      "type": "missing_line",
+      "part_number": "JST-PH-3P"
+    },
+    {
+      "type": "missing_line",
+      "part_number": "DSUB-DE9F-TH"
+    },
+    {
+      "type": "missing_line",
+      "part_number": "MIC5219-3.3YM5"
+    },
+    {
+      "type": "substitute",
+      "part_number": "VP2106N3"
+    },
+    {
+      "type": "lead_time_too_long",
+      "part_number": "MOLEX-22-23-2021"
+    },
+    {
+      "type": "substitute",
+      "part_number": "ATmega2560-16AU"
+    }
+  ]
+}

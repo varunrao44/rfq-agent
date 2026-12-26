@@ -1,0 +1,232 @@
+Dear Valued Customer,
+
+We are pleased to present our competitive quotation for your Bill of Materials
+request received. Our team has carefully reviewed your requirements and we are
+confident in our ability to supply the components listed below.
+
+Please note that all prices are subject to availability at the time of order
+confirmation. Payment terms are Net 30 days from invoice date. All shipments
+are EXW our warehouse unless otherwise agreed in writing.
+
+PRICING SCHEDULE
+================
+P/N: SMBT3904E6327-B
+Description: SMBT3904 NPN RF BJT SMD SOT-23 high-frequency
+Price: $16.4978
+Quantity Offered: 135 pcs
+Lead Time: 23 days
+Minimum Order: 100 pcs
+
+P/N: ATtiny85-20PU
+Description: ATtiny85 8-bit AVR MCU 8KB flash through-hole DIP-8
+Price: ₹3882.5906
+Quantity Offered: 298 pcs
+Lead Time: 11 days
+Minimum Order: 10 pcs
+Note: Price quoted in INR.
+
+P/N: ESP8266EX-TR
+Description: ESP8266 single-core Wi-Fi SoC SMD QFN-32
+Price: $8.799
+Quantity Offered: 159 pcs
+Lead Time: 13 days
+Minimum Order: 100 pcs
+
+P/N: mmbt3906lt1g
+Description: MMBT3906 PNP BJT general purpose SMD SOT-23
+Price: $34.9959
+Quantity Offered: 80 pcs
+Lead Time: 8 days
+Minimum Order: 25 pcs
+
+P/N: STM32L476RGT6
+Description: STM32L476RGT6 ARM Cortex-M4 ultra-low-power 1MB flash LQFP-64
+Price: $48.1676
+Quantity Offered: 244 pcs
+Lead Time: 120 days
+Minimum Order: 25 pcs
+
+P/N: EEUFR1E101
+Description: Capacitor electrolytic 100uF 25V 105°C radial
+Price: $35.7978
+Quantity Offered: 249 pcs
+Lead Time: 142 days
+Minimum Order: 1 pcs
+
+P/N: JST-SH-4P-ND
+Description: JST SH 4-pin 1.0mm pitch SMD connector (STEMMA QT / Qwiic)
+Price: $48.3419
+Quantity Offered: 451 pcs
+Lead Time: 24 days
+Minimum Order: 1 pcs
+
+P/N: R0805-10K-1%
+Description: Resistor 10 kOhm 1% 0.125W 0805 SMD
+Price: $15.498
+Quantity Offered: 196 pcs
+Lead Time: 172 days
+Minimum Order: 25 pcs
+
+P/N: R1206-1K-5%
+Description: Resistor 1 kOhm 5% 0.25W 1206 SMD
+Price: $34.2782
+Quantity Offered: 406 pcs
+Lead Time: 22 days
+Minimum Order: 3654 pcs
+
+P/N: EEUFR1E221
+Description: Capacitor electrolytic 220uF 25V 105°C radial
+Pricing:
+  1-999 pcs: $19.4541 each (estimated)
+  1000+ pcs: $19454.1000 per 1000 units
+Quantity Offered: 388 pcs
+Lead Time: 17 days
+Minimum Order: 25 pcs
+
+P/N: R0603-560R-1%
+Description: Resistor 560 Ohm 1% 0.1W 0603 SMD
+Price: To be confirmed
+Quantity Offered: 129 pcs
+Lead Time: 29 days
+Minimum Order: 10 pcs
+
+P/N: MCP1700-3302E/TO
+Description: MCP1700 3.3V 250mA ultra-low quiescent LDO through-hole TO-92
+Price: To be confirmed
+Quantity Offered: 201 pcs
+Lead Time: 10 days
+Minimum Order: 100 pcs
+
+P/N: EEUFC1H101
+Description: Capacitor electrolytic 100uF 50V 105°C radial
+Price: To be confirmed
+Quantity Offered: 79 pcs
+Lead Time: 30 days
+Minimum Order: 79 pcs
+
+P/N: IRLZ44N
+Description: IRLZ44N N-channel logic-level MOSFET 55V 47A through-hole TO-220
+Price: $39.4764
+Quantity Offered: 426 pcs
+Lead Time: 13 days
+Minimum Order: 3834 pcs
+
+P/N: FH-1X40-2.54
+Description: Female pin header 1x40 2.54mm pitch through-hole socket strip
+Price: $23.581
+Quantity Offered: 81 pcs
+Lead Time: 18 days
+Minimum Order: 648 pcs
+
+P/N: LM7805CT
+Description: LM7805 +5V 1A linear voltage regulator through-hole TO-220
+Pricing:
+  1-999 pcs: $43.8442 each (estimated)
+  1000+ pcs: $43844.2000 per 1000 units
+Quantity Offered: 79 pcs
+Lead Time: 8 days
+Minimum Order: 10 pcs
+
+P/N: XC6210B332MR-G
+Description: XC6210 3.3V 100mA LDO regulator SMD SOT-25
+Price: To be confirmed
+Quantity Offered: 349 pcs
+Lead Time: 16 days
+Minimum Order: 100 pcs
+
+P/N: RJ45-8P8C-SMD-ALT
+Description: RJ45 8P8C Ethernet jack SMD with integrated magnetics
+Price: $30.1257
+Quantity Offered: 307 pcs
+Lead Time: 22 days
+Minimum Order: 25 pcs
+
+P/N: AP2112K-3.3TRG1
+Description: AP2112K 3.3V 600mA LDO regulator SMD SOT-25
+Price: $34.7757
+Quantity Offered: 130 pcs
+Lead Time: 6 days
+Minimum Order: 1170 pcs
+
+P/N: c0805-100n-100v-x7r
+Description: Capacitor 100nF 100V X7R 0805 SMD ceramic
+Price: $7.9332
+Quantity Offered: 84 pcs
+Lead Time: 21 days
+Minimum Order: 10 pcs
+
+P/N: STM32F030C8T6
+Description: STM32F030C8T6 ARM Cortex-M0 MCU 64KB flash SMD LQFP-48
+Price: ₹3625.5728
+Quantity Offered: 256 pcs
+Lead Time: 9 days
+Minimum Order: 25 pcs
+Note: Price quoted in INR.
+
+P/N: FPC-FH12-10PA
+Description: FPC/FFC connector 10-pin 1.0mm pitch SMD ZIF
+Price: ₹2854.287
+Quantity Offered: 341 pcs
+Lead Time: 15 days
+Minimum Order: 25 pcs
+Note: Price quoted in INR.
+
+P/N: VP2106N3-ALT
+Description: VP2106 P-channel MOSFET -60V -1.1A through-hole TO-92
+Price: $4.2657
+Quantity Offered: 346 pcs
+Lead Time: 16 days
+Minimum Order: 10 pcs
+
+P/N: MOLEX-22-23-2021
+Description: Molex KK 254 2-pin 2.54mm pitch through-hole connector
+Price: $43.8257
+Quantity Offered: 70 pcs
+Lead Time: 62 days
+Minimum Order: 10 pcs
+
+P/N: TRIM-3296W-1-103
+Description: Trimmer potentiometer 10 kOhm through-hole
+Pricing:
+  1-99 pcs: $47.4081 each (estimated)
+  100+ pcs: $4740.8100 per 100 units
+Quantity Offered: 264 pcs
+Lead Time: 22 days
+Minimum Order: 10 pcs
+
+P/N: ATmega2560-16AU-B
+Description: ATmega2560 8-bit AVR MCU 256KB flash SMD TQFP-100
+Price: $48.7077
+Quantity Offered: 339 pcs
+Lead Time: 11 days
+Minimum Order: 25 pcs
+
+P/N: C1210-47U-25V-X5R
+Description: Capacitor 47uF 25V X5R 1210 SMD ceramic
+Pricing:
+  1-999 pcs: $2.5367 each (estimated)
+  1000+ pcs: $2536.7000 per 1000 units
+Quantity Offered: 211 pcs
+Lead Time: 24 days
+Minimum Order: 100 pcs
+
+TERMS AND CONDITIONS
+--------------------
+1. Prices are valid for 30 days from the date of this quotation.
+2. Delivery lead times are estimates and may vary based on manufacturer
+   production schedules.
+3. All transactions are subject to our standard Terms and Conditions of Sale.
+4. For volume pricing above the quantities listed, please contact your
+   dedicated account manager.
+
+SHIPPING AND LOGISTICS
+----------------------
+Standard shipping via FedEx Economy unless expedited service is requested.
+Freight costs will be invoiced separately at cost.  Minimum order value for
+free shipping: USD 500.00.
+
+We appreciate your business and look forward to your order confirmation.
+
+Warm regards,
+Senior Sales Executive
+Global Components Division

@@ -1,0 +1,34 @@
+Supplier Quote — Acme Electronics
+Date: 2026-12-14
+Reference: AE-Q-20261214
+
+Thank you for your inquiry. Please find below our pricing and availability:
+
+1. Part: abc123
+   Description: Resistor 10K Ohm (1/4W, 5%)
+   Unit Price: $0.15
+   Qty Available: 100
+   Lead Time: 30 days
+
+2. Part: RES-220
+   Description: Resistor 220 Ohm (1/4W, 5%)
+   Unit Price: $0.12
+   Qty Available: 100
+   Lead Time: 60 days
+
+3. Part: CAP-470UF
+   Description: Capacitor 470uF 25V Electrolytic
+   Unit Price: $0.45
+   MOQ: 50
+   Qty Available: 500
+   Lead Time: 20 days
+
+4. Part: CONN-JST-2X  ** alternative **
+   Description: JST 2-Pin Connector (compatible alternative to CONN-JST-2)
+   Unit Price: $0.08
+   Qty Available: 500
+   Lead Time: 45 days
+
+Note: IC-NE555 is currently out of stock and cannot be quoted at this time.
+
+All prices are in USD. Terms: Net 30.

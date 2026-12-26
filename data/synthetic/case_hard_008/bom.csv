@@ -1,0 +1,31 @@
+part_number,description,quantity_needed,need_by_date
+BSS138,BSS138 N-channel MOSFET 50V 220mA logic-level SMD SOT-23,86,2027-01-04
+AMS1117-5.0,AMS1117 5.0V 1A LDO voltage regulator SOT-223,167,2027-01-05
+LM1117IMPX-3.3,LM1117 3.3V 800mA LDO regulator SMD SOT-223,66,2027-02-08
+JST-PH-2P,JST PH 2-pin 2.0mm pitch SMD right-angle connector,86,2027-03-03
+LT1763CS8-3.3,LT1763 3.3V 500mA low-noise LDO regulator SMD SO-8,171,2027-02-01
+TL072CP,TL072 dual JFET op-amp through-hole DIP-8,392,2027-02-28
+ESP32-D0WD-V3,ESP32 dual-core Xtensa LX6 Wi-Fi+BT MCU SMD QFN-48,159,2027-03-07
+BARREL-DC-2.1MM,DC barrel jack 2.1mm centre positive through-hole right-angle,117,2027-03-11
+MOLEX-22-23-2041,Molex KK 254 4-pin 2.54mm pitch through-hole connector,345,2027-02-26
+R0402-10K-1%,Resistor 10 kOhm 1% 0.063W 0402 SMD,174,2027-02-26
+WAGO-250-703,WAGO 250 3-conductor spring-clamp terminal block 2.5mm pitch,463,2027-02-18
+JST-XH-2P,JST XH 2-pin 2.5mm pitch through-hole connector,147,2027-01-09
+C0603-10U-16V-X5R,Capacitor 10uF 16V X5R 0603 SMD ceramic,99,2027-02-21
+R0603-220R-1%,Resistor 220 Ohm 1% 0.1W 0603 SMD,231,2027-02-20
+DSUB-DE9M-TH,D-sub DE-9 male connector through-hole right-angle,260,2027-02-25
+SN74HC14N,74HC14 hex Schmitt-trigger inverter DIP-14,492,2027-01-03
+BS170,BS170 N-channel MOSFET 60V 500mA through-hole TO-92,394,2027-01-09
+USB-MICRO-B-SMD,Micro-USB Type-B receptacle SMD 5-pin,81,2027-02-17
+STM32F401CCU6,STM32F401CCU6 ARM Cortex-M4 MCU 256KB flash SMD UFQFPN-48,422,2027-02-09
+C0402-10U-10V-X5R,Capacitor 10uF 10V X5R 0402 SMD ceramic,459,2027-01-10
+TPS7333QP,TPS7333 3.3V 500mA LDO voltage regulator SMD SOIC-8,177,2027-01-21
+R0603-4K7-1%,Resistor 4.7 kOhm 1% 0.1W 0603 SMD,147,2027-03-06
+R0402-1K-1%,Resistor 1 kOhm 1% 0.063W 0402 SMD,279,2027-01-14
+C0603-100N-50V-X7R,Capacitor 100nF 50V X7R 0603 SMD ceramic,266,2027-01-20
+MCP4921-E/SN,MCP4921 12-bit DAC SPI SMD SOIC-8,192,2027-02-25
+NE555P,NE555 timer IC through-hole DIP-8,177,2027-01-06
+R0603-470R-5%,Resistor 470 Ohm 5% 0.1W 0603 SMD,276,2027-03-08
+LM555CMX,LM555 timer IC SMD SOIC-8,100,2027-01-03
+R2512-1R-1%,Resistor 1 Ohm 1% 1W 2512 SMD power resistor,383,2027-03-07
+DMG3415U-7,DMG3415U P-channel MOSFET -20V -4A SMD SOT-23,478,2026-12-29

@@ -1,0 +1,247 @@
+Dear Valued Customer,
+
+We are pleased to present our competitive quotation for your Bill of Materials
+request received. Our team has carefully reviewed your requirements and we are
+confident in our ability to supply the components listed below.
+
+Please note that all prices are subject to availability at the time of order
+confirmation. Payment terms are Net 30 days from invoice date. All shipments
+are EXW our warehouse unless otherwise agreed in writing.
+
+PRICING SCHEDULE
+================
+P/N: RP2040
+Description: RP2040 dual-core ARM Cortex-M0+ MCU no internal flash QFN-56
+Price: $0.6638
+Quantity Offered: 392 pcs
+Lead Time: 135 days
+Minimum Order: 1 pcs
+
+P/N: atmega4809-afr
+Description: ATmega4809 8-bit AVR MCU 48KB flash SMD QFN-48
+Price: $39.4814
+Quantity Offered: 172 pcs
+Lead Time: 11 days
+Minimum Order: 10 pcs
+
+P/N: MKT373 1U 100V
+Description: Capacitor film 1uF 100V MKT radial
+Price: $24.0959
+Quantity Offered: 252 pcs
+Lead Time: 24 days
+Minimum Order: 100 pcs
+
+P/N: MFR-25FBF52-10K
+Description: Resistor 10 kOhm 1% 0.25W through-hole axial
+Price: To be confirmed
+Quantity Offered: 284 pcs
+Lead Time: 25 days
+Minimum Order: 25 pcs
+
+P/N: LM317T
+Description: LM317 adjustable positive voltage regulator 1.25–37V 1.5A TO-220
+Price: $15.5939
+Quantity Offered: 434 pcs
+Lead Time: 78 days
+Minimum Order: 10 pcs
+
+P/N: R0402-33K-1%
+Description: Resistor 33 kOhm 1% 0.063W 0402 SMD
+Price: $23.5027
+Quantity Offered: 54 pcs
+Lead Time: 110 days
+Minimum Order: 25 pcs
+
+P/N: LM358N
+Description: LM358 dual op-amp through-hole DIP-8
+Pricing:
+  1-999 pcs: $2.9130 each (estimated)
+  1000+ pcs: $2913.0000 per 1000 units
+Quantity Offered: 101 pcs
+Lead Time: 21 days
+Minimum Order: 1 pcs
+
+P/N: PH-2X20-2.54-A
+Description: Pin header 2x20 2.54mm pitch through-hole dual row
+Price: $17.2236
+Quantity Offered: 325 pcs
+Lead Time: 11 days
+Minimum Order: 10 pcs
+
+P/N: R0603-10K-1%
+Description: Resistor 10 kOhm 1% 0.1W 0603 SMD
+Price: $17.1105
+Quantity Offered: 309 pcs
+Lead Time: 26 days
+Minimum Order: 2781 pcs
+
+P/N: IRF9540N-TR
+Description: IRF9540N P-channel power MOSFET -100V -19A through-hole TO-220
+Price: $30.0081
+Quantity Offered: 117 pcs
+Lead Time: 15 days
+Minimum Order: 25 pcs
+
+P/N: EEUFR1V102
+Description: Capacitor electrolytic 1000uF 35V 105°C radial
+Price: To be confirmed
+Quantity Offered: 85 pcs
+Lead Time: 30 days
+Minimum Order: 1 pcs
+
+P/N: STM32G031K8T6
+Description: STM32G031K8T6 ARM Cortex-M0+ MCU 64KB flash SMD LQFP-32
+Price: ₹2060.2011
+Quantity Offered: 239 pcs
+Lead Time: 5 days
+Minimum Order: 10 pcs
+Note: Price quoted in INR.
+
+P/N: IRFZ44N
+Description: IRFZ44N N-channel logic-level MOSFET 55V 49A through-hole TO-220
+Price: To be confirmed
+Quantity Offered: 476 pcs
+Lead Time: 29 days
+Minimum Order: 25 pcs
+
+P/N: C0603-2U2-10V-X5R
+Description: Capacitor 2.2uF 10V X5R 0603 SMD ceramic
+Price: To be confirmed
+Quantity Offered: 410 pcs
+Lead Time: 17 days
+Minimum Order: 10 pcs
+
+P/N: CFR 25JB 52 1K
+Description: Resistor 1 kOhm 5% 0.25W through-hole axial
+Price: $20.0456
+Quantity Offered: 363 pcs
+Lead Time: 5 days
+Minimum Order: 25 pcs
+
+P/N: C0402-1N-50V-C0G
+Description: Capacitor 1nF 50V C0G/NP0 0402 SMD ceramic
+Price: €6.59
+Quantity Offered: 54 pcs
+Lead Time: 19 days
+Minimum Order: 10 pcs
+Note: Price quoted in EUR.
+
+P/N: MFR-25FBF52-4K7
+Description: Resistor 4.7 kOhm 1% 0.25W through-hole axial
+Pricing:
+  1-99 pcs: $2.2430 each (estimated)
+  100+ pcs: $224.3000 per 100 units
+Quantity Offered: 203 pcs
+Lead Time: 5 days
+Minimum Order: 10 pcs
+
+P/N: CFR-25JB-52-470R-ND
+Description: Resistor 470 Ohm 5% 0.25W through-hole axial
+Price: $14.2408
+Quantity Offered: 499 pcs
+Lead Time: 12 days
+Minimum Order: 25 pcs
+
+P/N: 2N7000
+Description: 2N7000 N-channel MOSFET 60V 200mA through-hole TO-92
+Pricing:
+  1-999 pcs: $8.9681 each (estimated)
+  1000+ pcs: $8968.1000 per 1000 units
+Quantity Offered: 185 pcs
+Lead Time: 5 days
+Minimum Order: 10 pcs
+
+P/N: AO3400A
+Description: AO3400A N-channel MOSFET 30V 5.7A SMD SOT-23
+Price: €41.8939
+Quantity Offered: 104 pcs
+Lead Time: 5 days
+Minimum Order: 10 pcs
+Note: Price quoted in EUR.
+
+P/N: C0603-1U-10V-X5R
+Description: Capacitor 1uF 10V X5R 0603 SMD ceramic
+Price: $32.7607
+Quantity Offered: 129 pcs
+Lead Time: 179 days
+Minimum Order: 25 pcs
+
+P/N: R0603-2K2-1%-X
+Description: Resistor 2.2 kOhm 1% 0.1W 0603 SMD
+Price: $10.5514
+Quantity Offered: 194 pcs
+Lead Time: 19 days
+Minimum Order: 10 pcs
+
+P/N: R0603-3K3-1%
+Description: Resistor 3.3 kOhm 1% 0.1W 0603 SMD
+Price: €37.2452
+Quantity Offered: 417 pcs
+Lead Time: 26 days
+Minimum Order: 10 pcs
+Note: Price quoted in EUR.
+
+P/N: EEUFR1A221-B
+Description: Capacitor electrolytic 220uF 10V 105°C radial
+Price: $43.9255
+Quantity Offered: 154 pcs
+Lead Time: 7 days
+Minimum Order: 1 pcs
+
+P/N: SN74HC04N-B
+Description: 74HC04 hex inverter through-hole DIP-14
+Price: $44.142
+Quantity Offered: 308 pcs
+Lead Time: 9 days
+Minimum Order: 10 pcs
+
+P/N: JST-XH-4P
+Description: JST XH 4-pin 2.5mm pitch through-hole connector
+Pricing:
+  1-999 pcs: $26.6511 each (estimated)
+  1000+ pcs: $26651.1000 per 1000 units
+Quantity Offered: 178 pcs
+Lead Time: 16 days
+Minimum Order: 25 pcs
+
+P/N: R0603-47K-1%
+Description: Resistor 47 kOhm 1% 0.1W 0603 SMD
+Price: $48.8502
+Quantity Offered: 97 pcs
+Lead Time: 12 days
+Minimum Order: 485 pcs
+
+P/N: USB-C-SMD-16P
+Description: USB Type-C receptacle SMD 16-pin
+Price: $16.4176
+Quantity Offered: 72 pcs
+Lead Time: 5 days
+Minimum Order: 288 pcs
+
+P/N: R0603-100R-1%
+Description: Resistor 100 Ohm 1% 0.1W 0603 SMD
+Price: $42.5826
+Quantity Offered: 220 pcs
+Lead Time: 23 days
+Minimum Order: 1100 pcs
+
+TERMS AND CONDITIONS
+--------------------
+1. Prices are valid for 30 days from the date of this quotation.
+2. Delivery lead times are estimates and may vary based on manufacturer
+   production schedules.
+3. All transactions are subject to our standard Terms and Conditions of Sale.
+4. For volume pricing above the quantities listed, please contact your
+   dedicated account manager.
+
+SHIPPING AND LOGISTICS
+----------------------
+Standard shipping via FedEx Economy unless expedited service is requested.
+Freight costs will be invoiced separately at cost.  Minimum order value for
+free shipping: USD 500.00.
+
+We appreciate your business and look forward to your order confirmation.
+
+Warm regards,
+Senior Sales Executive
+Global Components Division

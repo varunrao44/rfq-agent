@@ -1,0 +1,254 @@
+Dear Valued Customer,
+
+We are pleased to present our competitive quotation for your Bill of Materials
+request received. Our team has carefully reviewed your requirements and we are
+confident in our ability to supply the components listed below.
+
+Please note that all prices are subject to availability at the time of order
+confirmation. Payment terms are Net 30 days from invoice date. All shipments
+are EXW our warehouse unless otherwise agreed in writing.
+
+PRICING SCHEDULE
+================
+P/N: CD4051BE-TR
+Description: CD4051 analog multiplexer/demultiplexer through-hole DIP-16
+Price: $33.6209
+Quantity Offered: 306 pcs
+Lead Time: 24 days
+Minimum Order: 10 pcs
+
+P/N: TIP120
+Description: TIP120 NPN Darlington transistor 60V 5A through-hole TO-220
+Pricing:
+  1-999 pcs: $38.4372 each (estimated)
+  1000+ pcs: $38437.2000 per 1000 units
+Quantity Offered: 309 pcs
+Lead Time: 15 days
+Minimum Order: 25 pcs
+
+P/N: AMS1117 3.3
+Description: AMS1117 3.3V 1A LDO voltage regulator SOT-223
+Price: $41.0222
+Quantity Offered: 495 pcs
+Lead Time: 29 days
+Minimum Order: 100 pcs
+
+P/N: MMBT3904LT1G
+Description: MMBT3904 NPN BJT general purpose SMD SOT-23
+Price: $6.1451
+Quantity Offered: 480 pcs
+Lead Time: 13 days
+Minimum Order: 4800 pcs
+
+P/N: STM32F103C8T6-TR
+Description: STM32F103C8T6 ARM Cortex-M3 MCU 64KB flash SMD LQFP-48
+Price: $20.7172
+Quantity Offered: 361 pcs
+Lead Time: 11 days
+Minimum Order: 10 pcs
+
+P/N: LM393N
+Description: LM393 dual comparator through-hole DIP-8
+Price: To be confirmed
+Quantity Offered: 128 pcs
+Lead Time: 27 days
+Minimum Order: 25 pcs
+
+P/N: 2N3906
+Description: 2N3906 PNP BJT general purpose -40V -200mA through-hole TO-92
+Price: $21.3813
+Quantity Offered: 440 pcs
+Lead Time: 127 days
+Minimum Order: 25 pcs
+
+P/N: C0603-22P-50V-C0G
+Description: Capacitor 22pF 50V C0G/NP0 0603 SMD ceramic
+Pricing:
+  1-999 pcs: $46.3589 each (estimated)
+  1000+ pcs: $46358.9000 per 1000 units
+Quantity Offered: 50 pcs
+Lead Time: 24 days
+Minimum Order: 50 pcs
+
+P/N: MKT373-100N-100V
+Description: Capacitor film 100nF 100V MKT radial
+Price: €22.6786
+Quantity Offered: 215 pcs
+Lead Time: 10 days
+Minimum Order: 10 pcs
+Note: Price quoted in EUR.
+
+P/N: TL071CP-A
+Description: TL071 single JFET op-amp through-hole DIP-8
+Price: $48.9639
+Quantity Offered: 59 pcs
+Lead Time: 5 days
+Minimum Order: 1 pcs
+
+P/N: R0603-10R-1%
+Description: Resistor 10 Ohm 1% 0.1W 0603 SMD
+Price: To be confirmed
+Quantity Offered: 172 pcs
+Lead Time: 11 days
+Minimum Order: 100 pcs
+
+P/N: STD20NF06L
+Description: STD20NF06L N-channel MOSFET 60V 20A logic-level TO-252
+Price: To be confirmed
+Quantity Offered: 173 pcs
+Lead Time: 15 days
+Minimum Order: 25 pcs
+
+P/N: USB-B-TH
+Description: USB Type-B receptacle through-hole right-angle
+Price: $28.0428
+Quantity Offered: 90 pcs
+Lead Time: 11 days
+Minimum Order: 450 pcs
+
+P/N: EEUFR1E471
+Description: Capacitor electrolytic 470uF 25V 105°C radial
+Price: $34.5164
+Quantity Offered: 424 pcs
+Lead Time: 13 days
+Minimum Order: 2544 pcs
+
+P/N: BC547B
+Description: BC547B NPN BJT general purpose 45V 100mA through-hole TO-92
+Price: ₹1249.0836
+Quantity Offered: 467 pcs
+Lead Time: 22 days
+Minimum Order: 25 pcs
+Note: Price quoted in INR.
+
+P/N: R0603-0R
+Description: Resistor 0 Ohm jumper 0.1W 0603 SMD
+Price: $5.7361
+Quantity Offered: 439 pcs
+Lead Time: 133 days
+Minimum Order: 25 pcs
+
+P/N: PIC16F877A-I/P
+Description: PIC16F877A 8-bit PIC MCU 14KB flash through-hole DIP-40
+Pricing:
+  1-99 pcs: $36.2336 each (estimated)
+  100+ pcs: $3623.3600 per 100 units
+Quantity Offered: 442 pcs
+Lead Time: 24 days
+Minimum Order: 1 pcs
+
+P/N: C1206-100U-16V-X5R-ALT
+Description: Capacitor 100uF 16V X5R 1206 SMD ceramic
+Price: $9.7411
+Quantity Offered: 115 pcs
+Lead Time: 15 days
+Minimum Order: 100 pcs
+
+P/N: NCV8805MNADJR2G
+Description: NCV8805 adjustable 300mA LDO regulator SMD SOT-23-5
+Price: To be confirmed
+Quantity Offered: 331 pcs
+Lead Time: 25 days
+Minimum Order: 10 pcs
+
+P/N: BC557B-GEN
+Description: BC557B PNP BJT general purpose -45V -100mA through-hole TO-92
+Price: $24.1007
+Quantity Offered: 185 pcs
+Lead Time: 25 days
+Minimum Order: 100 pcs
+
+P/N: ATmega328P-AU
+Description: ATmega328P 8-bit AVR MCU 32KB flash SMD TQFP-32
+Price: $44.8016
+Quantity Offered: 496 pcs
+Lead Time: 164 days
+Minimum Order: 100 pcs
+
+P/N: IRF540N
+Description: IRF540N N-channel power MOSFET 100V 33A through-hole TO-220
+Price: €2.6204
+Quantity Offered: 158 pcs
+Lead Time: 21 days
+Minimum Order: 25 pcs
+Note: Price quoted in EUR.
+
+P/N: DMNS4008 7
+Description: DMNS4008 N-channel MOSFET 40V 7A SMD SO-8
+Price: $27.7811
+Quantity Offered: 436 pcs
+Lead Time: 5 days
+Minimum Order: 10 pcs
+
+P/N: FDN337N-ALT
+Description: FDN337N N-channel MOSFET 20V 1.1A SMD SOT-23
+Price: $14.059
+Quantity Offered: 415 pcs
+Lead Time: 5 days
+Minimum Order: 25 pcs
+
+P/N: R0603-1K-1%
+Description: Resistor 1 kOhm 1% 0.1W 0603 SMD
+Price: ₹2601.5686
+Quantity Offered: 254 pcs
+Lead Time: 10 days
+Minimum Order: 100 pcs
+Note: Price quoted in INR.
+
+P/N: SN74HC00N-ND
+Description: 74HC00 quad 2-input NAND gate through-hole DIP-14
+Price: $29.7798
+Quantity Offered: 274 pcs
+Lead Time: 30 days
+Minimum Order: 25 pcs
+
+P/N: SI2301CDS-T1-GE3-ALT
+Description: SI2301 P-channel MOSFET -20V -3A SMD SOT-23
+Price: $4.3855
+Quantity Offered: 281 pcs
+Lead Time: 12 days
+Minimum Order: 25 pcs
+
+P/N: PH-1X40-2.54
+Description: Pin header 1x40 2.54mm pitch through-hole breakaway strip
+Price: $41.4814
+Quantity Offered: 176 pcs
+Lead Time: 14 days
+Minimum Order: 1760 pcs
+
+P/N: SN74LS00N
+Description: 74LS00 quad 2-input NAND gate through-hole DIP-14
+Price: $39.258
+Quantity Offered: 60 pcs
+Lead Time: 101 days
+Minimum Order: 10 pcs
+
+P/N: R0603-1M-1%
+Description: Resistor 1 MOhm 1% 0.1W 0603 SMD
+Pricing:
+  1-999 pcs: $45.2525 each (estimated)
+  1000+ pcs: $45252.5000 per 1000 units
+Quantity Offered: 351 pcs
+Lead Time: 9 days
+Minimum Order: 10 pcs
+
+TERMS AND CONDITIONS
+--------------------
+1. Prices are valid for 30 days from the date of this quotation.
+2. Delivery lead times are estimates and may vary based on manufacturer
+   production schedules.
+3. All transactions are subject to our standard Terms and Conditions of Sale.
+4. For volume pricing above the quantities listed, please contact your
+   dedicated account manager.
+
+SHIPPING AND LOGISTICS
+----------------------
+Standard shipping via FedEx Economy unless expedited service is requested.
+Freight costs will be invoiced separately at cost.  Minimum order value for
+free shipping: USD 500.00.
+
+We appreciate your business and look forward to your order confirmation.
+
+Warm regards,
+Senior Sales Executive
+Global Components Division

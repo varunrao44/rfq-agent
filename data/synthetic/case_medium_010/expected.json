@@ -1,0 +1,196 @@
+{
+  "case_id": "case_medium_010",
+  "tier": "medium",
+  "matches": [
+    {
+      "bom_part_number": "BSS138",
+      "quoted_part_number": "BSS138",
+      "unit_price_usd": 32.8932,
+      "is_substitute": false
+    },
+    {
+      "bom_part_number": "AMS1117-5.0",
+      "quoted_part_number": "AMS1117-5.0",
+      "unit_price_usd": null,
+      "is_substitute": false
+    },
+    {
+      "bom_part_number": "LM1117IMPX-3.3",
+      "quoted_part_number": "LM1117IMPX-3.3",
+      "unit_price_usd": 19.9236,
+      "is_substitute": false
+    },
+    {
+      "bom_part_number": "TL072CP",
+      "quoted_part_number": "TL072CP",
+      "unit_price_usd": 42.1616,
+      "is_substitute": false
+    },
+    {
+      "bom_part_number": "ESP32-D0WD-V3",
+      "quoted_part_number": "ESP32-D0WD-V3",
+      "unit_price_usd": 35.6081,
+      "is_substitute": false
+    },
+    {
+      "bom_part_number": "BARREL-DC-2.1MM",
+      "quoted_part_number": "BARREL-DC-2.1MM",
+      "unit_price_usd": 10.0844,
+      "is_substitute": false
+    },
+    {
+      "bom_part_number": "MOLEX-22-23-2041",
+      "quoted_part_number": "MOLEX-22-23-2041",
+      "unit_price_usd": 34.3462,
+      "is_substitute": false
+    },
+    {
+      "bom_part_number": "R0402-10K-1%",
+      "quoted_part_number": "R0402-10K-1%",
+      "unit_price_usd": 49.0677,
+      "is_substitute": false
+    },
+    {
+      "bom_part_number": "WAGO-250-703",
+      "quoted_part_number": "WAGO-250-703",
+      "unit_price_usd": 25.2195,
+      "is_substitute": false
+    },
+    {
+      "bom_part_number": "JST-XH-2P",
+      "quoted_part_number": "JST-XH-2P",
+      "unit_price_usd": 35.5321,
+      "is_substitute": false
+    },
+    {
+      "bom_part_number": "C0603-10U-16V-X5R",
+      "quoted_part_number": "C0603-10U-16V-X5R",
+      "unit_price_usd": 29.1612,
+      "is_substitute": false
+    },
+    {
+      "bom_part_number": "R0603-220R-1%",
+      "quoted_part_number": "R0603-220R-1%",
+      "unit_price_usd": 33.7285,
+      "is_substitute": false
+    },
+    {
+      "bom_part_number": "DSUB-DE9M-TH",
+      "quoted_part_number": "DSUB-DE9M-TH",
+      "unit_price_usd": 43.88,
+      "is_substitute": false
+    },
+    {
+      "bom_part_number": "SN74HC14N",
+      "quoted_part_number": "SN74HC14N",
+      "unit_price_usd": 26.1604,
+      "is_substitute": false
+    },
+    {
+      "bom_part_number": "BS170",
+      "quoted_part_number": "BS170",
+      "unit_price_usd": 7.3091,
+      "is_substitute": false
+    },
+    {
+      "bom_part_number": "USB-MICRO-B-SMD",
+      "quoted_part_number": "USB-MICRO-B-SMD",
+      "unit_price_usd": 10.0351,
+      "is_substitute": false
+    },
+    {
+      "bom_part_number": "STM32F401CCU6",
+      "quoted_part_number": "STM32F401CCU6",
+      "unit_price_usd": 49.1774,
+      "is_substitute": false
+    },
+    {
+      "bom_part_number": "C0402-10U-10V-X5R",
+      "quoted_part_number": "C0402-10U-10V-X5R",
+      "unit_price_usd": 7.3641,
+      "is_substitute": false
+    },
+    {
+      "bom_part_number": "TPS7333QP",
+      "quoted_part_number": "TPS7333QP",
+      "unit_price_usd": 10.2398,
+      "is_substitute": false
+    },
+    {
+      "bom_part_number": "R0603-4K7-1%",
+      "quoted_part_number": "R0603-4K7-1%",
+      "unit_price_usd": 17.9662,
+      "is_substitute": false
+    },
+    {
+      "bom_part_number": "R0402-1K-1%",
+      "quoted_part_number": "R0402-1K-1%",
+      "unit_price_usd": 30.8246,
+      "is_substitute": false
+    },
+    {
+      "bom_part_number": "C0603-100N-50V-X7R",
+      "quoted_part_number": "C0603-100N-50V-X7R",
+      "unit_price_usd": 37.1335,
+      "is_substitute": false
+    },
+    {
+      "bom_part_number": "MCP4921-E/SN",
+      "quoted_part_number": "MCP4921-E/SN",
+      "unit_price_usd": 11.9179,
+      "is_substitute": false
+    },
+    {
+      "bom_part_number": "NE555P",
+      "quoted_part_number": "NE555P",
+      "unit_price_usd": 34.6622,
+      "is_substitute": false
+    },
+    {
+      "bom_part_number": "R0603-470R-5%",
+      "quoted_part_number": "R0603-470R-5%",
+      "unit_price_usd": 19.4084,
+      "is_substitute": false
+    },
+    {
+      "bom_part_number": "LM555CMX",
+      "quoted_part_number": "LM555CMX",
+      "unit_price_usd": 48.2934,
+      "is_substitute": false
+    },
+    {
+      "bom_part_number": "R2512-1R-1%",
+      "quoted_part_number": "R2512-1R-1%",
+      "unit_price_usd": 37.1963,
+      "is_substitute": false
+    },
+    {
+      "bom_part_number": "DMG3415U-7",
+      "quoted_part_number": "DMG3415U-7",
+      "unit_price_usd": 41.5077,
+      "is_substitute": false
+    }
+  ],
+  "flags": [
+    {
+      "type": "moq_too_high",
+      "part_number": "BSS138"
+    },
+    {
+      "type": "price_unclear",
+      "part_number": "AMS1117-5.0"
+    },
+    {
+      "type": "lead_time_too_long",
+      "part_number": "LM1117IMPX-3.3"
+    },
+    {
+      "type": "missing_line",
+      "part_number": "JST-PH-2P"
+    },
+    {
+      "type": "missing_line",
+      "part_number": "LT1763CS8-3.3"
+    }
+  ]
+}

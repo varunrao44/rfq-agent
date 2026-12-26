@@ -1,0 +1,32 @@
+part_number,description,quantity_needed,need_by_date
+C0603-33P-50V-C0G,Capacitor 33pF 50V C0G/NP0 0603 SMD ceramic,435,2027-01-27
+SMBT3904E6327,SMBT3904 NPN RF BJT SMD SOT-23 high-frequency,135,2027-02-18
+ATtiny85-20PU,ATtiny85 8-bit AVR MCU 8KB flash through-hole DIP-8,298,2027-02-27
+ESP8266EX,ESP8266 single-core Wi-Fi SoC SMD QFN-32,159,2027-02-17
+MMBT3906LT1G,MMBT3906 PNP BJT general purpose SMD SOT-23,80,2027-01-18
+STM32L476RGT6,STM32L476RGT6 ARM Cortex-M4 ultra-low-power 1MB flash LQFP-64,244,2026-12-28
+EEUFR1E101,Capacitor electrolytic 100uF 25V 105°C radial,249,2027-01-30
+JST-SH-4P,JST SH 4-pin 1.0mm pitch SMD connector (STEMMA QT / Qwiic),451,2027-02-24
+R0805-10K-1%,Resistor 10 kOhm 1% 0.125W 0805 SMD,196,2027-02-20
+R1206-1K-5%,Resistor 1 kOhm 5% 0.25W 1206 SMD,406,2027-03-09
+EEUFR1E221,Capacitor electrolytic 220uF 25V 105°C radial,388,2027-02-28
+R0603-560R-1%,Resistor 560 Ohm 1% 0.1W 0603 SMD,129,2027-01-21
+MCP1700-3302E/TO,MCP1700 3.3V 250mA ultra-low quiescent LDO through-hole TO-92,201,2027-01-24
+EEUFC1H101,Capacitor electrolytic 100uF 50V 105°C radial,79,2027-03-12
+IRLZ44N,IRLZ44N N-channel logic-level MOSFET 55V 47A through-hole TO-220,426,2027-03-07
+FH-1X40-2.54,Female pin header 1x40 2.54mm pitch through-hole socket strip,81,2027-02-06
+LM7805CT,LM7805 +5V 1A linear voltage regulator through-hole TO-220,79,2027-01-03
+XC6210B332MR-G,XC6210 3.3V 100mA LDO regulator SMD SOT-25,349,2027-02-27
+RJ45-8P8C-SMD,RJ45 8P8C Ethernet jack SMD with integrated magnetics,307,2027-03-05
+AP2112K-3.3TRG1,AP2112K 3.3V 600mA LDO regulator SMD SOT-25,130,2027-01-04
+JST-PH-3P,JST PH 3-pin 2.0mm pitch SMD right-angle connector,310,2027-01-07
+DSUB-DE9F-TH,D-sub DE-9 female connector through-hole right-angle,485,2027-01-20
+MIC5219-3.3YM5,MIC5219 3.3V 500mA LDO regulator SMD SOT-23-5,85,2027-03-14
+C0805-100N-100V-X7R,Capacitor 100nF 100V X7R 0805 SMD ceramic,84,2027-01-27
+STM32F030C8T6,STM32F030C8T6 ARM Cortex-M0 MCU 64KB flash SMD LQFP-48,256,2027-01-12
+FPC-FH12-10PA,FPC/FFC connector 10-pin 1.0mm pitch SMD ZIF,341,2027-01-28
+VP2106N3,VP2106 P-channel MOSFET -60V -1.1A through-hole TO-92,346,2027-03-14
+MOLEX-22-23-2021,Molex KK 254 2-pin 2.54mm pitch through-hole connector,70,2027-01-07
+TRIM-3296W-1-103,Trimmer potentiometer 10 kOhm through-hole,264,2027-03-12
+ATmega2560-16AU,ATmega2560 8-bit AVR MCU 256KB flash SMD TQFP-100,339,2027-03-04
+C1210-47U-25V-X5R,Capacitor 47uF 25V X5R 1210 SMD ceramic,211,2027-01-30

@@ -1,0 +1,1 @@
+{"case_id": "case1", "model": "gemini-3.1-flash-lite", "trial": 1, "latency_ms": 4933.110583000001, "input_tokens": -1, "output_tokens": -1, "estimated_cost_usd": null, "line_match_accuracy": 1.0, "price_extraction_accuracy": null, "flag_precision": 1.0, "flag_recall": 1.0, "failure_labels": [], "set_type": "gold", "tier": "gold", "all_trials_correct": false}

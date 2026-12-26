@@ -1,0 +1,212 @@
+Dear Customer,
+
+Please find attached our quotation in response to your RFQ.
+
+Item 1 - Ref: C0603-33P-50V-C0G-GEN
+  Description: Capacitor 33pF 50V C0G/NP0 0603 SMD ceramic
+  Quantity: 435 pcs
+  Unit Price: $6.2056
+  Lead Time: 5 days
+  MOQ: 100 pieces
+
+Item 2 - P/N: SMBT3904E6327
+  Description: SMBT3904 NPN RF BJT SMD SOT-23 high-frequency
+  Qty: 135 pcs
+  Price: $2739.89 per 100 units
+  Lead: 7 days
+  Min Order: 25 pieces
+
+Item 3 - Item: ESP8266EX-B
+  Description: ESP8266 single-core Wi-Fi SoC SMD QFN-32
+  Quantity Offered: 159 pcs
+  Unit Price: $10.6263
+  Lead Time: 25 days
+  Minimum Qty: 10 pieces
+
+Item 4 - PN: STM32L476RGT6
+  Description: STM32L476RGT6 ARM Cortex-M4 ultra-low-power 1MB flash LQFP-64
+  Qty: 244 pcs
+  Price/Unit: $9.7566
+  Delivery: 7 days
+  MOQ: 1 pieces
+
+Item 5 - Ref: EEUFR1E101
+  Description: Capacitor electrolytic 100uF 25V 105°C radial
+  Quantity: 249 pcs
+  Unit Price: $42.5768
+  Lead Time: 22 days
+  MOQ: 100 pieces
+
+Item 6 - P/N: JST-SH-4P
+  Description: JST SH 4-pin 1.0mm pitch SMD connector (STEMMA QT / Qwiic)
+  Qty: 451 pcs
+  Price: $32.2515
+  Lead: 7 days
+  Min Order: 25 pieces
+
+Item 7 - Item: R0805-10K-1%
+  Description: Resistor 10 kOhm 1% 0.125W 0805 SMD
+  Quantity Offered: 196 pcs
+  Unit Price: $33.6007
+  Lead Time: 13 days
+  Minimum Qty: 1 pieces
+
+Item 8 - PN: R1206-1K-5%
+  Description: Resistor 1 kOhm 5% 0.25W 1206 SMD
+  Qty: 406 pcs
+  Price/Unit: $9.911
+  Delivery: 23 days
+  MOQ: 100 pieces
+
+Item 9 - Ref: EEUFR1E221
+  Description: Capacitor electrolytic 220uF 25V 105°C radial
+  Quantity: 388 pcs
+  Unit Price: $47.5794
+  Lead Time: 16 days
+  MOQ: 10 pieces
+
+Item 10 - P/N: R0603-560R-1%
+  Description: Resistor 560 Ohm 1% 0.1W 0603 SMD
+  Qty: 129 pcs
+  Price: $33.5812
+  Lead: 12 days
+  Min Order: 1 pieces
+
+Item 11 - Item: MCP1700-3302E/TO
+  Description: MCP1700 3.3V 250mA ultra-low quiescent LDO through-hole TO-92
+  Quantity Offered: 201 pcs
+  Unit Price: $14.2926
+  Lead Time: 7 days
+  Minimum Qty: 10 pieces
+
+Item 12 - PN: EEUFC1H101
+  Description: Capacitor electrolytic 100uF 50V 105°C radial
+  Qty: 79 pcs
+  Price/Unit: $15.9234
+  Delivery: 19 days
+  MOQ: 25 pieces
+
+Item 13 - Ref: IRLZ44N
+  Description: IRLZ44N N-channel logic-level MOSFET 55V 47A through-hole TO-220
+  Quantity: 426 pcs
+  Unit Price: $30.8363
+  Lead Time: 14 days
+  MOQ: 10 pieces
+
+Item 14 - P/N: FH-1X40-2.54
+  Description: Female pin header 1x40 2.54mm pitch through-hole socket strip
+  Qty: 81 pcs
+  Price: $28.2993
+  Lead: 16 days
+  Min Order: 25 pieces
+
+Item 15 - Item: LM7805CT
+  Description: LM7805 +5V 1A linear voltage regulator through-hole TO-220
+  Quantity Offered: 79 pcs
+  Unit Price: $47.935
+  Lead Time: 10 days
+  Minimum Qty: 1 pieces
+
+Item 16 - PN: XC6210B332MR-G
+  Description: XC6210 3.3V 100mA LDO regulator SMD SOT-25
+  Qty: 349 pcs
+  Price/Unit: $15.6951
+  Delivery: 30 days
+  MOQ: 10 pieces
+
+Item 17 - Ref: RJ45-8P8C-SMD
+  Description: RJ45 8P8C Ethernet jack SMD with integrated magnetics
+  Quantity: 307 pcs
+  Unit Price: $35.6243
+  Lead Time: 25 days
+  MOQ: 100 pieces
+
+Item 18 - P/N: AP2112K-3.3TRG1
+  Description: AP2112K 3.3V 600mA LDO regulator SMD SOT-25
+  Qty: 130 pcs
+  Price: $13.8702
+  Lead: 16 days
+  Min Order: 10 pieces
+
+Item 19 - Item: JST-PH-3P
+  Description: JST PH 3-pin 2.0mm pitch SMD right-angle connector
+  Quantity Offered: 310 pcs
+  Unit Price: $33.995
+  Lead Time: 15 days
+  Minimum Qty: 100 pieces
+
+Item 20 - PN: DSUB-DE9F-TH
+  Description: D-sub DE-9 female connector through-hole right-angle
+  Qty: 485 pcs
+  Price/Unit: $23.1693
+  Delivery: 16 days
+  MOQ: 25 pieces
+
+Item 21 - Ref: MIC5219-3.3YM5
+  Description: MIC5219 3.3V 500mA LDO regulator SMD SOT-23-5
+  Quantity: 85 pcs
+  Unit Price: $24.3742
+  Lead Time: 8 days
+  MOQ: 10 pieces
+
+Item 22 - P/N: C0805-100N-100V-X7R
+  Description: Capacitor 100nF 100V X7R 0805 SMD ceramic
+  Qty: 84 pcs
+  Price: $32.2953
+  Lead: 7 days
+  Min Order: 25 pieces
+
+Item 23 - Item: STM32F030C8T6
+  Description: STM32F030C8T6 ARM Cortex-M0 MCU 64KB flash SMD LQFP-48
+  Quantity Offered: 256 pcs
+  Unit Price: $42.9427
+  Lead Time: 9 days
+  Minimum Qty: 10 pieces
+
+Item 24 - PN: FPC-FH12-10PA
+  Description: FPC/FFC connector 10-pin 1.0mm pitch SMD ZIF
+  Qty: 341 pcs
+  Price/Unit: $13.1986
+  Delivery: 25 days
+  MOQ: 1 pieces
+
+Item 25 - Ref: VP2106N3
+  Description: VP2106 P-channel MOSFET -60V -1.1A through-hole TO-92
+  Quantity: 346 pcs
+  Unit Price: $36.3849
+  Lead Time: 5 days
+  MOQ: 1 pieces
+
+Item 26 - P/N: MOLEX-22-23-2021
+  Description: Molex KK 254 2-pin 2.54mm pitch through-hole connector
+  Qty: 70 pcs
+  Price: $40.6415
+  Lead: 23 days
+  Min Order: 70 pieces
+
+Item 27 - Item: TRIM-3296W-1-103
+  Description: Trimmer potentiometer 10 kOhm through-hole
+  Quantity Offered: 264 pcs
+  Unit Price: $38.4716
+  Lead Time: 11 days
+  Minimum Qty: 1 pieces
+
+Item 28 - PN: ATmega2560-16AU
+  Description: ATmega2560 8-bit AVR MCU 256KB flash SMD TQFP-100
+  Qty: 339 pcs
+  Price/Unit: $27.6021
+  Delivery: 22 days
+  MOQ: 100 pieces
+
+Item 29 - Ref: C1210-47U-25V-X5R
+  Description: Capacitor 47uF 25V X5R 1210 SMD ceramic
+  Quantity: 211 pcs
+  Unit Price: $32.7127
+  Lead Time: 9 days
+  MOQ: 25 pieces
+
+If you have any questions regarding this quotation, please do not hesitate to
+contact us.
+
+Best regards,
+Sales Team

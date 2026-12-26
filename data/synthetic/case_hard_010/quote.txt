@@ -1,0 +1,225 @@
+Dear Valued Customer,
+
+We are pleased to present our competitive quotation for your Bill of Materials
+request received. Our team has carefully reviewed your requirements and we are
+confident in our ability to supply the components listed below.
+
+Please note that all prices are subject to availability at the time of order
+confirmation. Payment terms are Net 30 days from invoice date. All shipments
+are EXW our warehouse unless otherwise agreed in writing.
+
+PRICING SCHEDULE
+================
+P/N: AMS1117-5.0-B
+Description: AMS1117 5.0V 1A LDO voltage regulator SOT-223
+Price: $41.7454
+Quantity Offered: 167 pcs
+Lead Time: 17 days
+Minimum Order: 100 pcs
+
+P/N: LM1117IMPX-3.3
+Description: LM1117 3.3V 800mA LDO regulator SMD SOT-223
+Price: €23.6779
+Quantity Offered: 66 pcs
+Lead Time: 18 days
+Minimum Order: 1 pcs
+Note: Price quoted in EUR.
+
+P/N: JST-PH-2P
+Description: JST PH 2-pin 2.0mm pitch SMD right-angle connector
+Price: To be confirmed
+Quantity Offered: 86 pcs
+Lead Time: 8 days
+Minimum Order: 10 pcs
+
+P/N: LT1763CS8-3.3-GEN
+Description: LT1763 3.3V 500mA low-noise LDO regulator SMD SO-8
+Price: $24.816
+Quantity Offered: 171 pcs
+Lead Time: 16 days
+Minimum Order: 25 pcs
+
+P/N: TL072CP
+Description: TL072 dual JFET op-amp through-hole DIP-8
+Pricing:
+  1-999 pcs: $36.1207 each (estimated)
+  1000+ pcs: $36120.7000 per 1000 units
+Quantity Offered: 392 pcs
+Lead Time: 7 days
+Minimum Order: 25 pcs
+
+P/N: ESP32-D0WD-V3
+Description: ESP32 dual-core Xtensa LX6 Wi-Fi+BT MCU SMD QFN-48
+Price: $5.8303
+Quantity Offered: 159 pcs
+Lead Time: 160 days
+Minimum Order: 100 pcs
+
+P/N: BARREL-DC-2.1MM
+Description: DC barrel jack 2.1mm centre positive through-hole right-angle
+Pricing:
+  1-99 pcs: $36.8219 each (estimated)
+  100+ pcs: $3682.1900 per 100 units
+Quantity Offered: 117 pcs
+Lead Time: 26 days
+Minimum Order: 100 pcs
+
+P/N: MOLEX-22-23-2041-B
+Description: Molex KK 254 4-pin 2.54mm pitch through-hole connector
+Price: $27.7181
+Quantity Offered: 345 pcs
+Lead Time: 14 days
+Minimum Order: 100 pcs
+
+P/N: R0402-10K-1%-X
+Description: Resistor 10 kOhm 1% 0.063W 0402 SMD
+Price: $42.8458
+Quantity Offered: 174 pcs
+Lead Time: 30 days
+Minimum Order: 100 pcs
+
+P/N: WAGO250703
+Description: WAGO 250 3-conductor spring-clamp terminal block 2.5mm pitch
+Price: $9.0059
+Quantity Offered: 463 pcs
+Lead Time: 26 days
+Minimum Order: 100 pcs
+
+P/N: JST-XH-2P
+Description: JST XH 2-pin 2.5mm pitch through-hole connector
+Price: $6.0049
+Quantity Offered: 147 pcs
+Lead Time: 148 days
+Minimum Order: 100 pcs
+
+P/N: C0603-10U-16V-X5R
+Description: Capacitor 10uF 16V X5R 0603 SMD ceramic
+Price: $29.5483
+Quantity Offered: 99 pcs
+Lead Time: 78 days
+Minimum Order: 10 pcs
+
+P/N: DSUB-DE9M-TH
+Description: D-sub DE-9 male connector through-hole right-angle
+Price: $10.0532
+Quantity Offered: 260 pcs
+Lead Time: 17 days
+Minimum Order: 1300 pcs
+
+P/N: SN74HC14N
+Description: 74HC14 hex Schmitt-trigger inverter DIP-14
+Price: To be confirmed
+Quantity Offered: 492 pcs
+Lead Time: 20 days
+Minimum Order: 25 pcs
+
+P/N: BS170
+Description: BS170 N-channel MOSFET 60V 500mA through-hole TO-92
+Price: To be confirmed
+Quantity Offered: 394 pcs
+Lead Time: 23 days
+Minimum Order: 25 pcs
+
+P/N: usb-micro-b-smd
+Description: Micro-USB Type-B receptacle SMD 5-pin
+Price: $37.8273
+Quantity Offered: 81 pcs
+Lead Time: 30 days
+Minimum Order: 81 pcs
+
+P/N: STM32F401CCU6
+Description: STM32F401CCU6 ARM Cortex-M4 MCU 256KB flash SMD UFQFPN-48
+Pricing:
+  1-99 pcs: $7.4113 each (estimated)
+  100+ pcs: $741.1300 per 100 units
+Quantity Offered: 422 pcs
+Lead Time: 19 days
+Minimum Order: 1 pcs
+
+P/N: C0402-10U-10V-X5R
+Description: Capacitor 10uF 10V X5R 0402 SMD ceramic
+Price: $12.572
+Quantity Offered: 459 pcs
+Lead Time: 20 days
+Minimum Order: 1836 pcs
+
+P/N: R0402-1K-1%
+Description: Resistor 1 kOhm 1% 0.063W 0402 SMD
+Price: $48.605
+Quantity Offered: 279 pcs
+Lead Time: 79 days
+Minimum Order: 25 pcs
+
+P/N: C0603-100N-50V-X7R
+Description: Capacitor 100nF 50V X7R 0603 SMD ceramic
+Price: ₹1259.3175
+Quantity Offered: 266 pcs
+Lead Time: 24 days
+Minimum Order: 1 pcs
+Note: Price quoted in INR.
+
+P/N: MCP4921-E/SN
+Description: MCP4921 12-bit DAC SPI SMD SOIC-8
+Price: $33.071
+Quantity Offered: 192 pcs
+Lead Time: 21 days
+Minimum Order: 1728 pcs
+
+P/N: NE555P
+Description: NE555 timer IC through-hole DIP-8
+Price: €9.3256
+Quantity Offered: 177 pcs
+Lead Time: 20 days
+Minimum Order: 100 pcs
+Note: Price quoted in EUR.
+
+P/N: R0603-470R-5%-ND
+Description: Resistor 470 Ohm 5% 0.1W 0603 SMD
+Price: $27.1448
+Quantity Offered: 276 pcs
+Lead Time: 30 days
+Minimum Order: 1 pcs
+
+P/N: LM555CMX-TR
+Description: LM555 timer IC SMD SOIC-8
+Price: $15.7622
+Quantity Offered: 100 pcs
+Lead Time: 17 days
+Minimum Order: 100 pcs
+
+P/N: R2512-1R-1%
+Description: Resistor 1 Ohm 1% 1W 2512 SMD power resistor
+Price: $44.2408
+Quantity Offered: 383 pcs
+Lead Time: 10 days
+Minimum Order: 3064 pcs
+
+P/N: DMG3415U-7
+Description: DMG3415U P-channel MOSFET -20V -4A SMD SOT-23
+Pricing:
+  1-99 pcs: $6.7677 each (estimated)
+  100+ pcs: $676.7700 per 100 units
+Quantity Offered: 478 pcs
+Lead Time: 11 days
+Minimum Order: 100 pcs
+
+TERMS AND CONDITIONS
+--------------------
+1. Prices are valid for 30 days from the date of this quotation.
+2. Delivery lead times are estimates and may vary based on manufacturer
+   production schedules.
+3. All transactions are subject to our standard Terms and Conditions of Sale.
+4. For volume pricing above the quantities listed, please contact your
+   dedicated account manager.
+
+SHIPPING AND LOGISTICS
+----------------------
+Standard shipping via FedEx Economy unless expedited service is requested.
+Freight costs will be invoiced separately at cost.  Minimum order value for
+free shipping: USD 500.00.
+
+We appreciate your business and look forward to your order confirmation.
+
+Warm regards,
+Senior Sales Executive
+Global Components Division

@@ -1,0 +1,616 @@
+{
+  "pbtResults": {},
+  "executionHistory": {
+    "1.1 Create new directories: `data_gen/`, `data/synthetic/`, `review/`, `ui/`, `ui/pages/`, `ui/components/`, `outputs/cache/`; add `__init__.py` to `data_gen/` and `ui/`; add `.gitkeep` to `outputs/cache/`": [
+      {
+        "executionId": "7a45035d-d51d-4bd6-852b-b9666b30d2a3",
+        "chatSessionId": "sess_27b96720-e48a-48ea-85da-cf4948dd221a",
+        "timestamp": 1796892744592
+      },
+      {
+        "executionId": "7a45035d-d51d-4bd6-852b-b9666b30d2a3",
+        "chatSessionId": "sess_27b96720-e48a-48ea-85da-cf4948dd221a",
+        "timestamp": 1796892773389
+      },
+      {
+        "executionId": "7a45035d-d51d-4bd6-852b-b9666b30d2a3",
+        "chatSessionId": "sess_27b96720-e48a-48ea-85da-cf4948dd221a",
+        "timestamp": 1796894794593
+      }
+    ],
+    "1.2 Write `rfq_agent/price_utils.py`: define `NormalisedPrice` Pydantic model; implement `normalise_price(unit_price, currency, raw_text) -> NormalisedPrice | None` with fixed FX rates (USD, EUR, INR) documented in a comment, and lot-size detection via regex for `/100`, `per 100`, `/1000`, `per thousand`, `per 1k`": [
+      {
+        "executionId": "7a45035d-d51d-4bd6-852b-b9666b30d2a3",
+        "chatSessionId": "sess_27b96720-e48a-48ea-85da-cf4948dd221a",
+        "timestamp": 1796892744883
+      },
+      {
+        "executionId": "7a45035d-d51d-4bd6-852b-b9666b30d2a3",
+        "chatSessionId": "sess_27b96720-e48a-48ea-85da-cf4948dd221a",
+        "timestamp": 1796892783230
+      },
+      {
+        "executionId": "7a45035d-d51d-4bd6-852b-b9666b30d2a3",
+        "chatSessionId": "sess_27b96720-e48a-48ea-85da-cf4948dd221a",
+        "timestamp": 1796894800276
+      }
+    ],
+    "1.3 Write `rfq_agent/failure_classifier.py`: implement `classify_failures(predicted_matches, predicted_flags, expected_dict, spec=None) -> list[str]` covering all eight labels: `wrong_match`, `missed_line`, `hallucinated_line`, `wrong_price`, `unit_error`, `currency_error`, `missed_flag`, `false_flag`": [
+      {
+        "executionId": "7a45035d-d51d-4bd6-852b-b9666b30d2a3",
+        "chatSessionId": "sess_27b96720-e48a-48ea-85da-cf4948dd221a",
+        "timestamp": 1796892744955
+      },
+      {
+        "executionId": "7a45035d-d51d-4bd6-852b-b9666b30d2a3",
+        "chatSessionId": "sess_27b96720-e48a-48ea-85da-cf4948dd221a",
+        "timestamp": 1796892792053
+      },
+      {
+        "executionId": "7a45035d-d51d-4bd6-852b-b9666b30d2a3",
+        "chatSessionId": "sess_27b96720-e48a-48ea-85da-cf4948dd221a",
+        "timestamp": 1796894807337
+      }
+    ],
+    "1.4 Write `eval_config.yaml` with: `primary_model`, `gold_accuracy_threshold: 0.80`, `default_trials: 3`, and a `models:` list with at least `gemini-2.0-flash` and `gemini-1.5-flash` entries, each with `name`, `provider`, `cost_per_1k_input_tokens`, `cost_per_1k_output_tokens`": [
+      {
+        "executionId": "7a45035d-d51d-4bd6-852b-b9666b30d2a3",
+        "chatSessionId": "sess_27b96720-e48a-48ea-85da-cf4948dd221a",
+        "timestamp": 1796892745039
+      },
+      {
+        "executionId": "7a45035d-d51d-4bd6-852b-b9666b30d2a3",
+        "chatSessionId": "sess_27b96720-e48a-48ea-85da-cf4948dd221a",
+        "timestamp": 1796892801587
+      },
+      {
+        "executionId": "7a45035d-d51d-4bd6-852b-b9666b30d2a3",
+        "chatSessionId": "sess_27b96720-e48a-48ea-85da-cf4948dd221a",
+        "timestamp": 1796894813817
+      }
+    ],
+    "2.1 Write `data_gen/parts_pool.py`: define a module-level list of ~150 electronics parts as dataclasses or dicts, covering resistors, capacitors, ICs, connectors, regulators, MCUs, MOSFETs. Each entry has `part_number`, `description`, `typical_unit_price_usd`, `typical_lead_time_days`, `typical_moq`": [
+      {
+        "executionId": "7a45035d-d51d-4bd6-852b-b9666b30d2a3",
+        "chatSessionId": "sess_27b96720-e48a-48ea-85da-cf4948dd221a",
+        "timestamp": 1796892745118
+      },
+      {
+        "executionId": "7a45035d-d51d-4bd6-852b-b9666b30d2a3",
+        "chatSessionId": "sess_27b96720-e48a-48ea-85da-cf4948dd221a",
+        "timestamp": 1796894818655
+      },
+      {
+        "executionId": "7a45035d-d51d-4bd6-852b-b9666b30d2a3",
+        "chatSessionId": "sess_27b96720-e48a-48ea-85da-cf4948dd221a",
+        "timestamp": 1796921220007
+      }
+    ],
+    "2.2 Write `data_gen/behaviours.py`: define `SupplierBehaviour` str Enum with all nine values; implement one `apply(bom_line_spec, rng) -> SupplierLineSpec` function per behaviour that mutates part numbers or pricing deterministically using the provided `random.Random` instance": [
+      {
+        "executionId": "7a45035d-d51d-4bd6-852b-b9666b30d2a3",
+        "chatSessionId": "sess_27b96720-e48a-48ea-85da-cf4948dd221a",
+        "timestamp": 1796892745175
+      },
+      {
+        "executionId": "7a45035d-d51d-4bd6-852b-b9666b30d2a3",
+        "chatSessionId": "sess_27b96720-e48a-48ea-85da-cf4948dd221a",
+        "timestamp": 1796894823194
+      },
+      {
+        "executionId": "7a45035d-d51d-4bd6-852b-b9666b30d2a3",
+        "chatSessionId": "sess_27b96720-e48a-48ea-85da-cf4948dd221a",
+        "timestamp": 1796921224790
+      }
+    ],
+    "2.3 Write `data_gen/spec_builder.py`: define `BomLineSpec`, `SupplierLineSpec`, and `CaseSpec` dataclasses; implement `build_case(tier, bom_lines, rng) -> CaseSpec` that selects behaviours per tier (easy ≤2, medium 3–5, hard ≥6), applies them, and computes `expected_matches` and `expected_flags` from the spec (never from an LLM)": [
+      {
+        "executionId": "7a45035d-d51d-4bd6-852b-b9666b30d2a3",
+        "chatSessionId": "sess_27b96720-e48a-48ea-85da-cf4948dd221a",
+        "timestamp": 1796892745240
+      },
+      {
+        "executionId": "7a45035d-d51d-4bd6-852b-b9666b30d2a3",
+        "chatSessionId": "sess_27b96720-e48a-48ea-85da-cf4948dd221a",
+        "timestamp": 1796894828891
+      },
+      {
+        "executionId": "7a45035d-d51d-4bd6-852b-b9666b30d2a3",
+        "chatSessionId": "sess_27b96720-e48a-48ea-85da-cf4948dd221a",
+        "timestamp": 1796921229805
+      }
+    ],
+    "3.1 Write `data_gen/renderer.py`: implement `render_quote(spec: CaseSpec) -> str` using three string-template sets (easy, medium, hard) that produce a plain-text quote with all spec facts; no LLM call in this module": [
+      {
+        "executionId": "7a45035d-d51d-4bd6-852b-b9666b30d2a3",
+        "chatSessionId": "sess_27b96720-e48a-48ea-85da-cf4948dd221a",
+        "timestamp": 1796892745292
+      },
+      {
+        "executionId": "7a45035d-d51d-4bd6-852b-b9666b30d2a3",
+        "chatSessionId": "sess_27b96720-e48a-48ea-85da-cf4948dd221a",
+        "timestamp": 1796921234825
+      },
+      {
+        "executionId": "7a45035d-d51d-4bd6-852b-b9666b30d2a3",
+        "chatSessionId": "sess_27b96720-e48a-48ea-85da-cf4948dd221a",
+        "timestamp": 1796923310638
+      }
+    ],
+    "3.2 Write `data_gen/paraphrase_guard.py`: implement `paraphrase_with_guard(quote_text, spec, model_name, max_retries=3) -> str`; after each LLM paraphrase verify that every `quoted_part_number` and every numeric fact from the spec appears in the output; fall back to original text if all retries fail": [
+      {
+        "executionId": "7a45035d-d51d-4bd6-852b-b9666b30d2a3",
+        "chatSessionId": "sess_27b96720-e48a-48ea-85da-cf4948dd221a",
+        "timestamp": 1796892745357
+      },
+      {
+        "executionId": "7a45035d-d51d-4bd6-852b-b9666b30d2a3",
+        "chatSessionId": "sess_27b96720-e48a-48ea-85da-cf4948dd221a",
+        "timestamp": 1796921240324
+      },
+      {
+        "executionId": "7a45035d-d51d-4bd6-852b-b9666b30d2a3",
+        "chatSessionId": "sess_27b96720-e48a-48ea-85da-cf4948dd221a",
+        "timestamp": 1796923315474
+      }
+    ],
+    "3.3 Write `data_gen/writer.py`: implement `write_case(case: CaseSpec, quote_text: str, out_dir: Path)` that creates the case directory, writes `bom.csv`, `quote.txt`, and `expected.json` (derived from spec ground truth); implement `write_review_markdown(sampled_cases: list[CaseSpec], path: Path)` that writes `review/needs_human_check.md` as a Markdown table": [
+      {
+        "executionId": "7a45035d-d51d-4bd6-852b-b9666b30d2a3",
+        "chatSessionId": "sess_27b96720-e48a-48ea-85da-cf4948dd221a",
+        "timestamp": 1796892745497
+      },
+      {
+        "executionId": "7a45035d-d51d-4bd6-852b-b9666b30d2a3",
+        "chatSessionId": "sess_27b96720-e48a-48ea-85da-cf4948dd221a",
+        "timestamp": 1796921244925
+      },
+      {
+        "executionId": "7a45035d-d51d-4bd6-852b-b9666b30d2a3",
+        "chatSessionId": "sess_27b96720-e48a-48ea-85da-cf4948dd221a",
+        "timestamp": 1796923322521
+      }
+    ],
+    "3.4 Write `data_gen/__main__.py`: implement `python -m data_gen generate --seed <int> --out <dir> [--paraphrase] [--model <name>]`; generate 4 BOMs × 20 cases per tier = 60 cases total; sample 15 for the review file; ensure the existing `data/cases/` directory is never touched": [
+      {
+        "executionId": "7a45035d-d51d-4bd6-852b-b9666b30d2a3",
+        "chatSessionId": "sess_27b96720-e48a-48ea-85da-cf4948dd221a",
+        "timestamp": 1796892745571
+      },
+      {
+        "executionId": "7a45035d-d51d-4bd6-852b-b9666b30d2a3",
+        "chatSessionId": "sess_27b96720-e48a-48ea-85da-cf4948dd221a",
+        "timestamp": 1796921249938
+      },
+      {
+        "executionId": "7a45035d-d51d-4bd6-852b-b9666b30d2a3",
+        "chatSessionId": "sess_27b96720-e48a-48ea-85da-cf4948dd221a",
+        "timestamp": 1796923329753
+      }
+    ],
+    "4.1 Write the response cache module (can be a class or functions at the top of `eval_runner.py`): cache read/write keyed by `sha256(model_name + prompt_text + input_text)` to `outputs/cache/<hash>.json`; support `--no-cache` flag to bypass": [
+      {
+        "executionId": "7a45035d-d51d-4bd6-852b-b9666b30d2a3",
+        "chatSessionId": "sess_27b96720-e48a-48ea-85da-cf4948dd221a",
+        "timestamp": 1796892745649
+      },
+      {
+        "executionId": "7a45035d-d51d-4bd6-852b-b9666b30d2a3",
+        "chatSessionId": "sess_27b96720-e48a-48ea-85da-cf4948dd221a",
+        "timestamp": 1796923335594
+      },
+      {
+        "executionId": "7a45035d-d51d-4bd6-852b-b9666b30d2a3",
+        "chatSessionId": "sess_27b96720-e48a-48ea-85da-cf4948dd221a",
+        "timestamp": 1796924263447
+      }
+    ],
+    "4.2 Write `eval_runner.py` main loop: load `eval_config.yaml`; for each case × model × trial, build `GraphState`, call `extract_quote` → `match_to_bom` → `flag_issues` directly; record latency, token counts (from `AIMessage.usage_metadata` where available, else -1), and estimated cost; use the cache; write each `TrialRecord` to `outputs/results.jsonl`": [
+      {
+        "executionId": "7a45035d-d51d-4bd6-852b-b9666b30d2a3",
+        "chatSessionId": "sess_27b96720-e48a-48ea-85da-cf4948dd221a",
+        "timestamp": 1796892745717
+      },
+      {
+        "executionId": "7a45035d-d51d-4bd6-852b-b9666b30d2a3",
+        "chatSessionId": "sess_27b96720-e48a-48ea-85da-cf4948dd221a",
+        "timestamp": 1796923340680
+      },
+      {
+        "executionId": "7a45035d-d51d-4bd6-852b-b9666b30d2a3",
+        "chatSessionId": "sess_27b96720-e48a-48ea-85da-cf4948dd221a",
+        "timestamp": 1796924270010
+      }
+    ],
+    "4.3 Wire `classify_failures` and price normalisation into the eval runner loop: for each trial compute all metrics including `price_extraction_accuracy` (unit-normalised and currency-normalised), `flag_precision`, `flag_recall`, `all_trials_correct`; populate `failure_labels`": [
+      {
+        "executionId": "7a45035d-d51d-4bd6-852b-b9666b30d2a3",
+        "chatSessionId": "sess_27b96720-e48a-48ea-85da-cf4948dd221a",
+        "timestamp": 1796892745802
+      },
+      {
+        "executionId": "7a45035d-d51d-4bd6-852b-b9666b30d2a3",
+        "chatSessionId": "sess_27b96720-e48a-48ea-85da-cf4948dd221a",
+        "timestamp": 1796924293520
+      },
+      {
+        "executionId": "7a45035d-d51d-4bd6-852b-b9666b30d2a3",
+        "chatSessionId": "sess_27b96720-e48a-48ea-85da-cf4948dd221a",
+        "timestamp": 1796962315141
+      }
+    ],
+    "4.4 Write the aggregation step in `eval_runner.py`: after all trials complete, produce `outputs/summary.json` with per-model breakdowns by gold vs synthetic and by tier": [
+      {
+        "executionId": "7a45035d-d51d-4bd6-852b-b9666b30d2a3",
+        "chatSessionId": "sess_27b96720-e48a-48ea-85da-cf4948dd221a",
+        "timestamp": 1796892745868
+      },
+      {
+        "executionId": "7a45035d-d51d-4bd6-852b-b9666b30d2a3",
+        "chatSessionId": "sess_27b96720-e48a-48ea-85da-cf4948dd221a",
+        "timestamp": 1796924298872
+      },
+      {
+        "executionId": "7a45035d-d51d-4bd6-852b-b9666b30d2a3",
+        "chatSessionId": "sess_27b96720-e48a-48ea-85da-cf4948dd221a",
+        "timestamp": 1796962322796
+      }
+    ],
+    "4.5 Extend `tests/test_eval_threshold.py` to additionally read `outputs/summary.json` and assert the primary model's gold `line_match_accuracy` ≥ `gold_accuracy_threshold` from `eval_config.yaml`; skip gracefully if `summary.json` does not yet exist": [
+      {
+        "executionId": "7a45035d-d51d-4bd6-852b-b9666b30d2a3",
+        "chatSessionId": "sess_27b96720-e48a-48ea-85da-cf4948dd221a",
+        "timestamp": 1796892745940
+      },
+      {
+        "executionId": "7a45035d-d51d-4bd6-852b-b9666b30d2a3",
+        "chatSessionId": "sess_27b96720-e48a-48ea-85da-cf4948dd221a",
+        "timestamp": 1796962358476
+      },
+      {
+        "executionId": "7a45035d-d51d-4bd6-852b-b9666b30d2a3",
+        "chatSessionId": "sess_27b96720-e48a-48ea-85da-cf4948dd221a",
+        "timestamp": 1796962518840
+      }
+    ],
+    "5.1 Write `ui/components/proposal_view.py`: `render_proposal(proposal_dict)` that displays matches as a `st.dataframe` (with confidence colour coding: amber < 0.7, red < 0.5) and flags as `st.warning` / `st.error` callouts; also renders the summary string": [
+      {
+        "executionId": "7a45035d-d51d-4bd6-852b-b9666b30d2a3",
+        "chatSessionId": "sess_27b96720-e48a-48ea-85da-cf4948dd221a",
+        "timestamp": 1796892746007
+      },
+      {
+        "executionId": "7a45035d-d51d-4bd6-852b-b9666b30d2a3",
+        "chatSessionId": "sess_27b96720-e48a-48ea-85da-cf4948dd221a",
+        "timestamp": 1796923345869
+      },
+      {
+        "executionId": "7a45035d-d51d-4bd6-852b-b9666b30d2a3",
+        "chatSessionId": "sess_27b96720-e48a-48ea-85da-cf4948dd221a",
+        "timestamp": 1796924276158
+      }
+    ],
+    "5.2 Write `ui/components/metrics_charts.py`: `model_comparison_table(summary)`, `accuracy_by_tier_chart(summary)`, `failure_type_chart(summary)`, `failed_cases_drilldown(results)` — all using Streamlit + Altair; functions accept the parsed `summary.json` dict and `results.jsonl` records": [
+      {
+        "executionId": "7a45035d-d51d-4bd6-852b-b9666b30d2a3",
+        "chatSessionId": "sess_27b96720-e48a-48ea-85da-cf4948dd221a",
+        "timestamp": 1796892746084
+      },
+      {
+        "executionId": "7a45035d-d51d-4bd6-852b-b9666b30d2a3",
+        "chatSessionId": "sess_27b96720-e48a-48ea-85da-cf4948dd221a",
+        "timestamp": 1796923351062
+      },
+      {
+        "executionId": "7a45035d-d51d-4bd6-852b-b9666b30d2a3",
+        "chatSessionId": "sess_27b96720-e48a-48ea-85da-cf4948dd221a",
+        "timestamp": 1796924281591
+      }
+    ],
+    "5.3 Write `ui/pages/1_overview.py`: one-paragraph description; architecture diagram as a static Mermaid code block rendered via `st.markdown`; three headline numbers (`line_match_accuracy` on gold, on synthetic, cost per 100 quotes) loaded from `outputs/summary.json`; degrade gracefully if file is missing": [
+      {
+        "executionId": "7a45035d-d51d-4bd6-852b-b9666b30d2a3",
+        "chatSessionId": "sess_27b96720-e48a-48ea-85da-cf4948dd221a",
+        "timestamp": 1796892746593
+      },
+      {
+        "executionId": "7a45035d-d51d-4bd6-852b-b9666b30d2a3",
+        "chatSessionId": "sess_27b96720-e48a-48ea-85da-cf4948dd221a",
+        "timestamp": 1796923356155
+      },
+      {
+        "executionId": "7a45035d-d51d-4bd6-852b-b9666b30d2a3",
+        "chatSessionId": "sess_27b96720-e48a-48ea-85da-cf4948dd221a",
+        "timestamp": 1796924287695
+      }
+    ],
+    "5.4 Write `ui/pages/2_try_it.py`: case dropdown populated from `data/synthetic/` and `data/cases/`; REPLAY mode loads the matching record from `outputs/results.jsonl` and calls `render_proposal`; Approve/Reject widget appends to `outputs/decisions.jsonl`; LIVE mode toggle shown only when `ENABLE_LIVE=true`; live mode prompts for API key stored in `st.session_state` only": [
+      {
+        "executionId": "7a45035d-d51d-4bd6-852b-b9666b30d2a3",
+        "chatSessionId": "sess_27b96720-e48a-48ea-85da-cf4948dd221a",
+        "timestamp": 1796892746756
+      },
+      {
+        "executionId": "7a45035d-d51d-4bd6-852b-b9666b30d2a3",
+        "chatSessionId": "sess_27b96720-e48a-48ea-85da-cf4948dd221a",
+        "timestamp": 1796924304564
+      },
+      {
+        "executionId": "7a45035d-d51d-4bd6-852b-b9666b30d2a3",
+        "chatSessionId": "sess_27b96720-e48a-48ea-85da-cf4948dd221a",
+        "timestamp": 1796962330873
+      }
+    ],
+    "5.5 Write `ui/pages/3_results.py`: model comparison table; accuracy by tier chart; failure-type bar chart; failed cases drill-down expander per case; all data from `outputs/summary.json` and `outputs/results.jsonl`": [
+      {
+        "executionId": "7a45035d-d51d-4bd6-852b-b9666b30d2a3",
+        "chatSessionId": "sess_27b96720-e48a-48ea-85da-cf4948dd221a",
+        "timestamp": 1796892746854
+      },
+      {
+        "executionId": "7a45035d-d51d-4bd6-852b-b9666b30d2a3",
+        "chatSessionId": "sess_27b96720-e48a-48ea-85da-cf4948dd221a",
+        "timestamp": 1796924309674
+      },
+      {
+        "executionId": "7a45035d-d51d-4bd6-852b-b9666b30d2a3",
+        "chatSessionId": "sess_27b96720-e48a-48ea-85da-cf4948dd221a",
+        "timestamp": 1796962338299
+      }
+    ],
+    "5.6 Write `ui/pages/4_corrections.py`: list decisions from `outputs/decisions.jsonl` as a table; read-only by default; when `DEV_MODE=true` show a button per rejected decision that writes a new eval case directory to `data/cases/`": [
+      {
+        "executionId": "7a45035d-d51d-4bd6-852b-b9666b30d2a3",
+        "chatSessionId": "sess_27b96720-e48a-48ea-85da-cf4948dd221a",
+        "timestamp": 1796892746967
+      },
+      {
+        "executionId": "7a45035d-d51d-4bd6-852b-b9666b30d2a3",
+        "chatSessionId": "sess_27b96720-e48a-48ea-85da-cf4948dd221a",
+        "timestamp": 1796924314961
+      },
+      {
+        "executionId": "7a45035d-d51d-4bd6-852b-b9666b30d2a3",
+        "chatSessionId": "sess_27b96720-e48a-48ea-85da-cf4948dd221a",
+        "timestamp": 1796962345024
+      }
+    ],
+    "5.7 Write `ui/app.py`: Streamlit entry point; set page config (title, icon, layout); import and render the page router using `st.navigation` or `st.sidebar.radio`": [
+      {
+        "executionId": "7a45035d-d51d-4bd6-852b-b9666b30d2a3",
+        "chatSessionId": "sess_27b96720-e48a-48ea-85da-cf4948dd221a",
+        "timestamp": 1796892747039
+      },
+      {
+        "executionId": "7a45035d-d51d-4bd6-852b-b9666b30d2a3",
+        "chatSessionId": "sess_27b96720-e48a-48ea-85da-cf4948dd221a",
+        "timestamp": 1796924321940
+      },
+      {
+        "executionId": "7a45035d-d51d-4bd6-852b-b9666b30d2a3",
+        "chatSessionId": "sess_27b96720-e48a-48ea-85da-cf4948dd221a",
+        "timestamp": 1796962351272
+      }
+    ],
+    "6.1 Add new dependencies to `requirements.txt`: `streamlit`, `altair`, `pyyaml`; pin to actual available versions; keep existing pins unchanged": [
+      {
+        "executionId": "7a45035d-d51d-4bd6-852b-b9666b30d2a3",
+        "chatSessionId": "sess_27b96720-e48a-48ea-85da-cf4948dd221a",
+        "timestamp": 1796892747119
+      },
+      {
+        "executionId": "7a45035d-d51d-4bd6-852b-b9666b30d2a3",
+        "chatSessionId": "sess_27b96720-e48a-48ea-85da-cf4948dd221a",
+        "timestamp": 1796962365107
+      },
+      {
+        "executionId": "7a45035d-d51d-4bd6-852b-b9666b30d2a3",
+        "chatSessionId": "sess_27b96720-e48a-48ea-85da-cf4948dd221a",
+        "timestamp": 1796962524774
+      }
+    ],
+    "6.2 Write `DEPLOY.md`: step-by-step Streamlit Community Cloud deployment instructions; list which secrets to add (`MODEL_NAME`, `MODEL_PROVIDER`, `GOOGLE_API_KEY` or equivalent); note that the app works without any secrets in replay mode; include the `ENABLE_LIVE` and `DEV_MODE` flag explanations": [
+      {
+        "executionId": "7a45035d-d51d-4bd6-852b-b9666b30d2a3",
+        "chatSessionId": "sess_27b96720-e48a-48ea-85da-cf4948dd221a",
+        "timestamp": 1796892747235
+      },
+      {
+        "executionId": "7a45035d-d51d-4bd6-852b-b9666b30d2a3",
+        "chatSessionId": "sess_27b96720-e48a-48ea-85da-cf4948dd221a",
+        "timestamp": 1796962372169
+      },
+      {
+        "executionId": "7a45035d-d51d-4bd6-852b-b9666b30d2a3",
+        "chatSessionId": "sess_27b96720-e48a-48ea-85da-cf4948dd221a",
+        "timestamp": 1796962530591
+      }
+    ],
+    "6.3 Add `outputs/cache/` to `.gitignore`; ensure `outputs/results.jsonl` and `outputs/summary.json` are NOT in `.gitignore` (they must be committed)": [
+      {
+        "executionId": "7a45035d-d51d-4bd6-852b-b9666b30d2a3",
+        "chatSessionId": "sess_27b96720-e48a-48ea-85da-cf4948dd221a",
+        "timestamp": 1796892747301
+      },
+      {
+        "executionId": "7a45035d-d51d-4bd6-852b-b9666b30d2a3",
+        "chatSessionId": "sess_27b96720-e48a-48ea-85da-cf4948dd221a",
+        "timestamp": 1796962379435
+      },
+      {
+        "executionId": "7a45035d-d51d-4bd6-852b-b9666b30d2a3",
+        "chatSessionId": "sess_27b96720-e48a-48ea-85da-cf4948dd221a",
+        "timestamp": 1796962536436
+      }
+    ],
+    "6.4 Run `python -m data_gen generate --seed 42 --out data/synthetic/` to populate `data/synthetic/` with 60 cases; commit the generated files; run the eval runner against the gold set only to produce initial `outputs/results.jsonl` and `outputs/summary.json` stub files": [
+      {
+        "executionId": "7a45035d-d51d-4bd6-852b-b9666b30d2a3",
+        "chatSessionId": "sess_27b96720-e48a-48ea-85da-cf4948dd221a",
+        "timestamp": 1796892747390
+      },
+      {
+        "executionId": "7a45035d-d51d-4bd6-852b-b9666b30d2a3",
+        "chatSessionId": "sess_27b96720-e48a-48ea-85da-cf4948dd221a",
+        "timestamp": 1796962543318
+      },
+      {
+        "executionId": "7a45035d-d51d-4bd6-852b-b9666b30d2a3",
+        "chatSessionId": "sess_27b96720-e48a-48ea-85da-cf4948dd221a",
+        "timestamp": 1796962699876
+      }
+    ],
+    "7.1 Write `tests/test_generator.py`: test determinism (run twice with seed=42, compare output); test spec fact coverage (parametrised over a 5-case sample — assert every part number and numeric fact in spec appears in rendered quote); no LLM or network": [
+      {
+        "executionId": "7a45035d-d51d-4bd6-852b-b9666b30d2a3",
+        "chatSessionId": "sess_27b96720-e48a-48ea-85da-cf4948dd221a",
+        "timestamp": 1796892747438
+      },
+      {
+        "executionId": "7a45035d-d51d-4bd6-852b-b9666b30d2a3",
+        "chatSessionId": "sess_27b96720-e48a-48ea-85da-cf4948dd221a",
+        "timestamp": 1796962706866
+      },
+      {
+        "executionId": "f3c3513a-46d5-48b0-a3d9-d89723030ff2",
+        "chatSessionId": "sess_27b96720-e48a-48ea-85da-cf4948dd221a",
+        "timestamp": 1796966805958
+      },
+      {
+        "executionId": "f3c3513a-46d5-48b0-a3d9-d89723030ff2",
+        "chatSessionId": "sess_27b96720-e48a-48ea-85da-cf4948dd221a",
+        "timestamp": 1796966829262
+      },
+      {
+        "executionId": "f3c3513a-46d5-48b0-a3d9-d89723030ff2",
+        "chatSessionId": "sess_27b96720-e48a-48ea-85da-cf4948dd221a",
+        "timestamp": 1796968758489
+      }
+    ],
+    "7.2 Write `tests/test_failure_classifier.py`: one test per label (8 tests total) using hand-crafted predicted/expected pairs that force each label; no LLM or network": [
+      {
+        "executionId": "7a45035d-d51d-4bd6-852b-b9666b30d2a3",
+        "chatSessionId": "sess_27b96720-e48a-48ea-85da-cf4948dd221a",
+        "timestamp": 1796892747504
+      },
+      {
+        "executionId": "7a45035d-d51d-4bd6-852b-b9666b30d2a3",
+        "chatSessionId": "sess_27b96720-e48a-48ea-85da-cf4948dd221a",
+        "timestamp": 1796962713048
+      },
+      {
+        "executionId": "f3c3513a-46d5-48b0-a3d9-d89723030ff2",
+        "chatSessionId": "sess_27b96720-e48a-48ea-85da-cf4948dd221a",
+        "timestamp": 1796966811840
+      },
+      {
+        "executionId": "f3c3513a-46d5-48b0-a3d9-d89723030ff2",
+        "chatSessionId": "sess_27b96720-e48a-48ea-85da-cf4948dd221a",
+        "timestamp": 1796966834908
+      },
+      {
+        "executionId": "f3c3513a-46d5-48b0-a3d9-d89723030ff2",
+        "chatSessionId": "sess_27b96720-e48a-48ea-85da-cf4948dd221a",
+        "timestamp": 1796968764072
+      }
+    ],
+    "7.3 Write `tests/test_price_utils.py`: test `normalise_price` for exact unit price, per-100, per-1000, INR→USD, EUR→USD; no LLM or network": [
+      {
+        "executionId": "7a45035d-d51d-4bd6-852b-b9666b30d2a3",
+        "chatSessionId": "sess_27b96720-e48a-48ea-85da-cf4948dd221a",
+        "timestamp": 1796892747624
+      },
+      {
+        "executionId": "7a45035d-d51d-4bd6-852b-b9666b30d2a3",
+        "chatSessionId": "sess_27b96720-e48a-48ea-85da-cf4948dd221a",
+        "timestamp": 1796962719240
+      },
+      {
+        "executionId": "f3c3513a-46d5-48b0-a3d9-d89723030ff2",
+        "chatSessionId": "sess_27b96720-e48a-48ea-85da-cf4948dd221a",
+        "timestamp": 1796966817202
+      },
+      {
+        "executionId": "f3c3513a-46d5-48b0-a3d9-d89723030ff2",
+        "chatSessionId": "sess_27b96720-e48a-48ea-85da-cf4948dd221a",
+        "timestamp": 1796966840604
+      },
+      {
+        "executionId": "f3c3513a-46d5-48b0-a3d9-d89723030ff2",
+        "chatSessionId": "sess_27b96720-e48a-48ea-85da-cf4948dd221a",
+        "timestamp": 1796968770115
+      }
+    ],
+    "7.4 Rewrite `README.md`: add live demo link placeholder at top; results table (model, gold accuracy, synthetic accuracy, cost per 100 quotes); 3-sentence summary; then sections for architecture, evaluation methodology (data generation, gold vs synthetic, metrics), how to run locally, how to add an eval case, Limitations (synthetic data caveat)": [
+      {
+        "executionId": "7a45035d-d51d-4bd6-852b-b9666b30d2a3",
+        "chatSessionId": "sess_27b96720-e48a-48ea-85da-cf4948dd221a",
+        "timestamp": 1796892747698
+      },
+      {
+        "executionId": "7a45035d-d51d-4bd6-852b-b9666b30d2a3",
+        "chatSessionId": "sess_27b96720-e48a-48ea-85da-cf4948dd221a",
+        "timestamp": 1796962723761
+      },
+      {
+        "executionId": "f3c3513a-46d5-48b0-a3d9-d89723030ff2",
+        "chatSessionId": "sess_27b96720-e48a-48ea-85da-cf4948dd221a",
+        "timestamp": 1796966846512
+      },
+      {
+        "executionId": "f3c3513a-46d5-48b0-a3d9-d89723030ff2",
+        "chatSessionId": "sess_27b96720-e48a-48ea-85da-cf4948dd221a",
+        "timestamp": 1796968776959
+      }
+    ],
+    "1. Foundations and shared utilities": [
+      {
+        "executionId": "7a45035d-d51d-4bd6-852b-b9666b30d2a3",
+        "chatSessionId": "sess_27b96720-e48a-48ea-85da-cf4948dd221a",
+        "timestamp": 1796894813960
+      }
+    ],
+    "2. Data generator — core models and parts pool": [
+      {
+        "executionId": "7a45035d-d51d-4bd6-852b-b9666b30d2a3",
+        "chatSessionId": "sess_27b96720-e48a-48ea-85da-cf4948dd221a",
+        "timestamp": 1796921229846
+      }
+    ],
+    "3. Data generator — rendering and writing": [
+      {
+        "executionId": "7a45035d-d51d-4bd6-852b-b9666b30d2a3",
+        "chatSessionId": "sess_27b96720-e48a-48ea-85da-cf4948dd221a",
+        "timestamp": 1796923329824
+      }
+    ],
+    "5. Streamlit UI": [
+      {
+        "executionId": "7a45035d-d51d-4bd6-852b-b9666b30d2a3",
+        "chatSessionId": "sess_27b96720-e48a-48ea-85da-cf4948dd221a",
+        "timestamp": 1796962351372
+      }
+    ],
+    "4. Multi-model evaluation runner": [
+      {
+        "executionId": "7a45035d-d51d-4bd6-852b-b9666b30d2a3",
+        "chatSessionId": "sess_27b96720-e48a-48ea-85da-cf4948dd221a",
+        "timestamp": 1796962518994
+      }
+    ],
+    "6. Deployment and configuration": [
+      {
+        "executionId": "7a45035d-d51d-4bd6-852b-b9666b30d2a3",
+        "chatSessionId": "sess_27b96720-e48a-48ea-85da-cf4948dd221a",
+        "timestamp": 1796962699944
+      }
+    ],
+    "7. Tests and documentation": [
+      {
+        "executionId": "f3c3513a-46d5-48b0-a3d9-d89723030ff2",
+        "chatSessionId": "sess_27b96720-e48a-48ea-85da-cf4948dd221a",
+        "timestamp": 1796968777003
+      }
+    ]
+  }
+}

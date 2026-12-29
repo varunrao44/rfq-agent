@@ -1,0 +1,6 @@
+Q14 — one missing from the middle
+
+ABC-123 | 100 | $0.15 | 10 days
+CAP-470UF | 25 | $0.45 | 10 days
+IC-NE555 | 10 | $0.90 | 10 days
+CONN-JST-2 | 200 | $0.08 | 10 days

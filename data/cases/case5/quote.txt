@@ -1,0 +1,7 @@
+Priority RFQ Response
+
+1. Manufacturer reference: ABC123 | quantity 100 | price USD 0.15 | delivery 15 days
+2. Manufacturer reference: RES-220 | quantity 50 | price USD 0.12 | delivery 15 days
+3. Manufacturer reference: CAP470UF | quantity 25 | price USD 0.45 | delivery 15 days
+4. Manufacturer reference: IC NE555 | quantity 10 | price USD 0.90 | delivery 15 days
+5. Manufacturer reference: CONN JST 2 | quantity 200 | price USD 0.08 | delivery 15 days

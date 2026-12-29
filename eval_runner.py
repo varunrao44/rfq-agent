@@ -139,6 +139,9 @@ class _TokenCountCallback(BaseCallbackHandler):
                 meta = getattr(gen, "generation_info", None) or {}
                 # Some providers attach usage_metadata directly to the generation
                 um = meta.get("usage_metadata") or getattr(gen, "usage_metadata", None)
+                if um is None:
+                    message = getattr(gen, "message", None)
+                    um = getattr(message, "usage_metadata", None)
                 if um and isinstance(um, dict):
                     in_t = um.get("input_tokens", 0)
                     out_t = um.get("output_tokens", 0)
@@ -179,6 +182,11 @@ class TrialRecord:
     set_type: str             # "gold" | "synthetic"
     tier: str                 # "easy" | "medium" | "hard" | "gold"
     all_trials_correct: bool  # filled in later during aggregation
+    proposal: dict | None = None
+    predicted_matches: list[dict] = field(default_factory=list)
+    predicted_flags: list[dict] = field(default_factory=list)
+    expected_matches: list[dict] = field(default_factory=list)
+    expected_flags: list[dict] = field(default_factory=list)
 
 
 # ---------------------------------------------------------------------------
@@ -321,6 +329,51 @@ def _state_from_dict(
 # ---------------------------------------------------------------------------
 # Metric computation helpers
 # ---------------------------------------------------------------------------
+
+def _serialise_trial_payload(
+    state: GraphState,
+    expected: dict,
+) -> tuple[dict, list[dict], list[dict]]:
+    """Build replay and drill-down payloads from one trial's state."""
+    predicted_matches: list[dict] = []
+    for match in state.get("matches") or []:
+        quote_line = match.quote_line
+        bom_line = match.bom_line
+        predicted_matches.append(
+            {
+                "bom_part_number": bom_line.part_number if bom_line else None,
+                "quoted_part_number": quote_line.part_number,
+                "confidence": match.confidence,
+                "reason": match.reason,
+                "unit_price": quote_line.unit_price,
+                "currency": quote_line.currency,
+                "is_substitute": quote_line.is_substitute,
+                "lead_time_days": quote_line.lead_time_days,
+                "moq": quote_line.moq,
+                "raw_text": quote_line.raw_text,
+            }
+        )
+
+    predicted_flags: list[dict] = []
+    for flag in state.get("flags") or []:
+        predicted_flags.append(
+            {
+                "type": flag.type.value,
+                "bom_part_number": flag.bom_part_number,
+                "message": flag.message,
+            }
+        )
+
+    proposal = state.get("proposal")
+    summary = proposal.summary if proposal is not None else (
+        f"{len(predicted_matches)} matches found."
+    )
+    proposal_dict = {
+        "summary": summary,
+        "matches": predicted_matches,
+        "flags": predicted_flags,
+    }
+    return proposal_dict, predicted_matches, predicted_flags
 
 
 def _compute_metrics(state: GraphState, expected: dict, spec=None) -> dict:
@@ -630,6 +683,7 @@ def _run_trial(
 
     prompt_text = _build_prompt_text(quote_text)
     cache_key = _cache_key(model_name, prompt_text, bom_csv_text + quote_text)
+    token_callback = _TokenCountCallback()
 
     initial_state: GraphState = {
         "bom_lines": bom_lines,
@@ -642,6 +696,7 @@ def _run_trial(
         "proposal": None,
         "decision": None,
         "decision_reason": None,
+        "eval_callback": token_callback,
     }
 
     input_tokens: int = -1
@@ -696,7 +751,7 @@ def _run_trial(
             else:
                 os.environ["MODEL_PROVIDER"] = old_model_provider
 
-        input_tokens, output_tokens = -1, -1
+        input_tokens, output_tokens = token_callback.totals()
 
         # Serialise and cache the result
         if use_cache:
@@ -725,6 +780,10 @@ def _run_trial(
 
     # --- Compute all remaining metrics (task 4.3) ---
     metrics = _compute_metrics(state, expected, spec=None)
+    proposal_dict, predicted_matches, predicted_flags = _serialise_trial_payload(
+        state,
+        expected,
+    )
 
     return TrialRecord(
         case_id=case["case_id"],
@@ -742,6 +801,11 @@ def _run_trial(
         set_type=case["set_type"],
         tier=case["tier"],
         all_trials_correct=False,         # filled during aggregation (task 4.4)
+        proposal=proposal_dict,
+        predicted_matches=predicted_matches,
+        predicted_flags=predicted_flags,
+        expected_matches=expected.get("matches", []),
+        expected_flags=expected.get("flags", []),
     )
 
 

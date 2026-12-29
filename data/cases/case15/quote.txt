@@ -1,0 +1,8 @@
+Commercial bid — includes an unsolicited extra
+
+ABC-123 100 @ $0.15
+RES-220 50 @ $0.12
+CAP-470UF 25 @ $0.45
+IC-NE555 10 @ $0.90
+CONN-JST-2 200 @ $0.08
+PART-X-999 5 @ $12.00

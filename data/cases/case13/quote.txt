@@ -1,0 +1,7 @@
+Mixed format line list
+
+Reference ABC-123 / 100 / $0.15 / 14d
+Reference: RES 220 | quantity 50 | USD 0.12 | lead 14d
+P/N=CAP-470UF; qty=25; price=$0.45; lead=14d
+Part # IC-NE555, Qty:10, Unit:$0.90, Delivery:14 days
+Connector CONN-JST-2 (200 units) @ $0.08, 14-day lead

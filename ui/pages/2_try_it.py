@@ -34,7 +34,16 @@ _EVAL_CONFIG = _REPO_ROOT / "eval_config.yaml"
 # Page config
 # ---------------------------------------------------------------------------
 st.set_page_config(page_title="Try It — RFQ Agent", layout="wide")
-st.title("Run & Review")
+st.markdown(
+    """
+    <div class="hero">
+      <div class="hero-kicker">Interactive review</div>
+      <h1>Inspect one quote from BOM to decision.</h1>
+      <p>Replay a committed eval case for instant, zero-cost review, or enable live mode for a real provider call.</p>
+    </div>
+    """,
+    unsafe_allow_html=True,
+)
 
 
 # ---------------------------------------------------------------------------
@@ -223,7 +232,7 @@ model_names: list[str] = [m["name"] for m in eval_config.get("models", [])] or [
 left_col, right_col = st.columns([1, 2])
 
 with left_col:
-    st.subheader("Case")
+    st.markdown('<div class="section-label">1 · Select a case</div>', unsafe_allow_html=True)
     selected_label = st.selectbox("Select a case", labels, key="case_label")
     selected_case_id = case_id_map[selected_label]
     case_dir = _resolve_case_dir(selected_case_id)
@@ -253,7 +262,7 @@ with left_col:
         st.info("No quote.txt found for this case.")
 
 with right_col:
-    st.subheader("Results")
+    st.markdown('<div class="section-label">2 · Review the proposal</div>', unsafe_allow_html=True)
 
     live_enabled = _config_value("ENABLE_LIVE", "false").lower() == "true"
 
@@ -261,10 +270,10 @@ with right_col:
         live_mode = st.toggle("🟢 Live Mode", value=False, key="live_toggle")
     else:
         live_mode = False
-        st.caption("🔴 Replay Mode — showing precomputed results")
+        st.markdown('<span class="pill pill-live">Replay mode · no API call</span>', unsafe_allow_html=True)
 
     if not live_mode:
-        st.caption("🔴 Replay Mode — showing precomputed results")
+        st.caption("Committed eval artifact")
 
     # Model selector (replay mode only)
     if not live_mode:

@@ -7,7 +7,16 @@ from pathlib import Path
 from datetime import datetime
 
 st.set_page_config(page_title="Corrections — RFQ Agent", layout="wide")
-st.title("Decision History")
+st.markdown(
+    """
+    <div class="hero">
+      <div class="hero-kicker">Human feedback</div>
+      <h1>Close the loop from review to eval.</h1>
+      <p>Approvals and rejections are preserved as an append-only correction trail.</p>
+    </div>
+    """,
+    unsafe_allow_html=True,
+)
 
 _WORKSPACE = Path(__file__).parents[2]
 _DECISIONS_PATH = _WORKSPACE / "outputs" / "decisions.jsonl"
@@ -81,8 +90,10 @@ def _find_source_dir(case_id: str) -> Path | None:
 decisions = _load_decisions()
 
 if not decisions:
-    st.info("No decisions recorded yet. Use the Try It page to approve or reject cases.")
-    st.stop()
+    k1, k2 = st.columns(2)
+    k1.metric("Approved", 0)
+    k2.metric("Rejected", 0)
+    st.info("No decisions recorded yet. Use the Try It page to approve or reject a replay or live result.")
 
 # Build a display-friendly list
 rows = []

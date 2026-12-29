@@ -1,0 +1,10 @@
+Supplier: Northwind Components
+RFQ Reply
+
+P/N ABC-123: resistor 10K, 100 pieces, USD 0.150 each
+P/N RES 220: resistor 220R, 50 pieces, USD 0.120 each
+P/N CAP-470UF: electrolytic capacitor, 25 pieces, USD 0.450 each
+P/N IC-NE555: timer IC, 10 pieces, USD 0.900 each
+P/N CONN-JST-2: 2-pin connector, 200 pieces, USD 0.080 each
+
+Terms: delivery 10 to 15 days.

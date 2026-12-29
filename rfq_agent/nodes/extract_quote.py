@@ -131,6 +131,9 @@ def extract_quote(state: GraphState) -> GraphState:
     model_name: str = os.environ.get("MODEL_NAME", "gpt-4o")
     model_provider: str = os.environ.get("MODEL_PROVIDER", "openai")
     llm = _get_llm(model_name, model_provider)
+    eval_callback = state.get("eval_callback")
+    if eval_callback is not None:
+        llm = llm.with_config({"callbacks": [eval_callback]})
 
     if model_provider.lower() == "ollama":
         chunks = _split_quote_into_chunks(state["quote_text"], chunk_size=8)

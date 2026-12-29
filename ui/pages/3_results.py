@@ -21,7 +21,16 @@ from ui.components.metrics_charts import (
 )
 
 st.set_page_config(page_title="Results — RFQ Agent", layout="wide")
-st.title("Evaluation Results")
+st.markdown(
+    """
+    <div class="hero">
+      <div class="hero-kicker">Evaluation cockpit</div>
+      <h1>Results that are measurable — and inspectable.</h1>
+      <p>Review aggregate accuracy, raw trials, failures and per-tier behavior before trusting a model result.</p>
+    </div>
+    """,
+    unsafe_allow_html=True,
+)
 
 # ---------------------------------------------------------------------------
 # Data loading
@@ -35,17 +44,29 @@ _RESULTS_PATH = _ROOT / "outputs" / "results.jsonl"
 summary = load_summary(_SUMMARY_PATH)
 
 if summary is None:
-    st.warning("Run the eval runner to generate results.")
-    st.stop()
+    st.markdown('<span class="pill pill-warn">Waiting for eval artifacts</span>', unsafe_allow_html=True)
+    st.info("No results are committed yet. Run the eval suite to populate outputs/results.jsonl and outputs/summary.json.")
+    if not results:
+        st.stop()
 
 results = load_results(_RESULTS_PATH)
-stale_summary = summary_is_stale(summary, _RESULTS_PATH)
+stale_summary = summary_is_stale(summary, _RESULTS_PATH) if summary else False
 
 if stale_summary:
     st.warning(
         "Aggregate summary is stale because results.jsonl has been updated "
         "since summary.json was generated. Aggregate metrics are hidden."
     )
+
+if results:
+    gold_count = sum(1 for row in results if row.get("set_type") == "gold")
+    synthetic_count = sum(1 for row in results if row.get("set_type") == "synthetic")
+    model_count = len({row.get("model") for row in results if row.get("model")})
+    k1, k2, k3, k4 = st.columns(4)
+    k1.metric("Trial records", f"{len(results):,}")
+    k2.metric("Models", model_count)
+    k3.metric("Gold trials", f"{gold_count:,}")
+    k4.metric("Synthetic trials", f"{synthetic_count:,}")
 
 # ---------------------------------------------------------------------------
 # Model comparison table

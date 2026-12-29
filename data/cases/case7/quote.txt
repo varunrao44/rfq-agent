@@ -1,0 +1,7 @@
+Supplier Availability Sheet
+
+ABC-123 | 100 available | pricing TBD | lead 20 days
+RES-220 | 50 available | price on request | lead 20 days
+CAP-470UF | 25 available | unit price $0.45 | lead 20 days
+IC-NE555 | 10 available | price TBD | lead 20 days
+CONN-JST-2 | 200 available | unit price $0.08 | lead 20 days

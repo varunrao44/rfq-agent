@@ -158,7 +158,11 @@ def render_proposal(
     metric_col3.metric("Missing Lines", missing_count)
 
     if summary:
-        st.caption(summary)
+        st.markdown(
+            f'<div class="status-card" style="margin:8px 0 14px"><strong>Proposal summary</strong>'
+            f'<span>{summary}</span></div>',
+            unsafe_allow_html=True,
+        )
 
     # ------------------------------------------------------------------ matches
     if raw_matches:

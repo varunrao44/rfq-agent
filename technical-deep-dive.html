@@ -1,0 +1,339 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>RFQ Agent — Technical Deep Dive</title>
+  <style>
+    :root {
+      --ink:#172033; --muted:#647087; --blue:#2457d6; --blue2:#edf3ff;
+      --green:#177c58; --green2:#eaf7f1; --amber:#95610d; --amber2:#fff6df;
+      --line:#dfe4ec; --code:#f3f5f8;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:#eef1f5;color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;font-size:9.35pt;line-height:1.28}
+    .page{width:210mm;height:297mm;margin:10mm auto;padding:9mm 11mm 8mm;background:white;overflow:hidden;position:relative}
+    h1{margin:0;font-size:24pt;letter-spacing:-.5px}
+    h2{margin:3mm 0 1.5mm;font-size:12.5pt;color:var(--blue);border-bottom:1px solid var(--line);padding-bottom:.7mm}
+    h3{margin:1.8mm 0 .8mm;font-size:9.8pt}
+    p{margin:.8mm 0}
+    ul,ol{margin:.7mm 0 .7mm 4mm;padding-left:2mm}
+    li{margin:.38mm 0}
+    code{font-family:"SFMono-Regular",Consolas,monospace;font-size:.88em;background:var(--code);padding:.12em .25em;border-radius:3px}
+    pre{margin:1mm 0;background:#f6f8fb;border:1px solid var(--line);border-radius:6px;padding:1.8mm;font-size:8.1pt;overflow:hidden;line-height:1.22}
+    .eyebrow{color:var(--blue);font-size:8pt;font-weight:800;text-transform:uppercase;letter-spacing:.12em}
+    .subtitle{color:var(--muted);font-size:10.5pt;margin:.8mm 0 2.5mm}
+    .grid2{display:grid;grid-template-columns:1fr 1fr;gap:3mm}
+    .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:2.5mm}
+    .card{border:1px solid var(--line);border-radius:7px;padding:2mm 2.4mm;background:white}
+    .callout{border-left:4px solid var(--blue);background:var(--blue2);padding:1.7mm 2.5mm;margin:1.5mm 0}
+    .callout.amber{border-left-color:#c78a22;background:var(--amber2)}
+    .callout.green{border-left-color:var(--green);background:var(--green2)}
+    .flow{display:grid;grid-template-columns:repeat(4,1fr);gap:1.8mm;margin:1.5mm 0}
+    .node{border:1px solid var(--line);border-radius:7px;background:#f8fafc;padding:1.8mm;text-align:center}
+    .node b{display:block;color:var(--blue)}
+    .node small{color:var(--muted)}
+    table{width:100%;border-collapse:collapse;font-size:8.15pt}
+    th{background:#f2f5fa;text-align:left}
+    th,td{border-bottom:1px solid var(--line);padding:.72mm 1mm;vertical-align:top}
+    .tiny{font-size:7.9pt}
+    .mono-flow{display:flex;align-items:center;gap:1mm;margin:1.3mm 0}
+    .mono-flow span{flex:1;text-align:center;border:1px solid #ccd6ea;background:#f8faff;border-radius:5px;padding:1.2mm .8mm}
+    .mono-flow i{color:#8790a0;font-style:normal}
+    .footer{position:absolute;left:11mm;right:11mm;bottom:4mm;display:flex;justify-content:space-between;color:#9299a5;font-size:7.5pt}
+    .good{color:var(--green);font-weight:800}.warn{color:var(--amber);font-weight:800}
+    @media print{body{background:white}.page{margin:0}@page{size:A4;margin:0}}
+  </style>
+</head>
+<body>
+
+<section class="page">
+  <div class="eyebrow">Technical deep dive · architecture and matching</div>
+  <h1>How RFQ Agent works internally</h1>
+  <div class="subtitle">Matching, LangGraph state, evaluation, and synthetic/hand-labelled data</div>
+
+  <div class="callout green"><b>Scope of “best”:</b> This implementation finds the best BOM match for each
+  supplier quote line. It does not compare two supplier quotes and rank an overall winning vendor.</div>
+
+  <h2>1 · End-to-end state machine</h2>
+  <div class="flow">
+    <div class="node"><b>extract_quote</b><small>raw text → QuoteLine[]</small></div>
+    <div class="node"><b>match_to_bom</b><small>exact lookup, then LLM</small></div>
+    <div class="node"><b>flag_issues</b><small>deterministic procurement rules</small></div>
+    <div class="node"><b>human_approval</b><small>interrupt, decide, log</small></div>
+  </div>
+  <div class="mono-flow">
+    <span>CSV + quote text</span><i>→</i><span>GraphState</span><i>→</i><span>Proposal</span><i>→</i><span>decision JSONL</span>
+  </div>
+
+  <h2>2 · GraphState and LangGraph compilation</h2>
+  <div class="grid2">
+    <div class="card">
+      <h3>State fields</h3>
+      <p><code>bom_lines</code>, <code>quote_text</code>, <code>bom_path</code>, <code>quote_path</code></p>
+      <p><code>quote_lines</code>, <code>matches</code>, <code>flags</code>, <code>proposal</code></p>
+      <p><code>decision</code>, <code>decision_reason</code></p>
+    </div>
+    <div class="card">
+      <h3>Graph construction</h3>
+      <p><code>StateGraph(GraphState)</code> registers four nodes and one linear edge chain.</p>
+      <p><code>MemorySaver</code> preserves state across the interrupt. The graph pauses
+      <code>interrupt_before=["human_approval"]</code>.</p>
+    </div>
+  </div>
+  <pre>initial_state
+  → extract_quote(state)       # enrich with quote_lines
+  → match_to_bom(state)        # enrich with matches
+  → flag_issues(state)         # add flags + proposal
+  → INTERRUPT                  # CLI/UI shows proposal
+  → human_approval(state)      # persist decision and reason</pre>
+
+  <h2>3 · Structured extraction</h2>
+  <div class="grid2">
+    <div class="card">
+      <h3>API providers</h3>
+      <p><code>init_chat_model(..., temperature=0)</code> plus
+      <code>with_structured_output(ExtractionResult)</code> asks for Pydantic objects, not free-form text.</p>
+    </div>
+    <div class="card">
+      <h3>Ollama / small models</h3>
+      <p>Numbered text is split into chunks of eight. Each chunk gets a JSON-only prompt.
+      The output is parsed, code-fenced text is cleaned, and valid items are merged.</p>
+    </div>
+  </div>
+  <p>Each <code>QuoteLine</code> carries raw text, part number, unit price, currency, quantity,
+  MOQ, lead time and substitute status. Missing or ambiguous fields become <code>null</code>;
+  extraction is not silently replaced by a guessed zero.</p>
+
+  <h2>4 · Matching pipeline</h2>
+  <table>
+    <tr><th>Stage</th><th>Technique</th><th>Result</th></tr>
+    <tr><td>Normalisation</td><td>Remove whitespace and hyphens, then uppercase.</td><td><code>abc - 123</code> ↔ <code>ABC123</code></td></tr>
+    <tr><td>Exact lookup</td><td>Prebuild one normalised BOM lookup; test every quote part number.</td><td>Confidence <b>1.0</b>; deterministic, fast</td></tr>
+    <tr><td>LLM fallback</td><td>Send the full BOM summary and one quote line to the model.</td><td>Part number or null, confidence, reason</td></tr>
+    <tr><td>Guardrail</td><td>Accept fallback only if confidence ≥ 0.3 and returned part exists in the BOM.</td><td>Otherwise confidence is forced to zero</td></tr>
+  </table>
+  <pre>if quote_part != null:
+    exact_match(normalise(quote_part), normalise(bom_lookup))
+if not exact:
+    llm chooses one BOM part + confidence + reason
+</pre>
+  <div class="callout amber"><b>No fuzzy-distance library:</b> variants such transformations are tested by exact
+  normalisation or delegated to the LLM fallback. The code has no edit-distance, embedding similarity or
+  retrieval index; it is deliberately small and explainable.</div>
+
+  <div class="footer"><span>RFQ Agent · source: repository implementation</span><span>1</span></div>
+</section>
+
+<section class="page">
+  <div class="eyebrow">Technical deep dive · rules, prices and human approval</div>
+  <h1>From matches to a proposal</h1>
+
+  <h2>5 · Deterministic issue detection</h2>
+  <table>
+    <tr><th>Rule</th><th>Condition</th><th>Why it is safe</th></tr>
+    <tr><td><code>MISSING_LINE</code></td><td>Quote line matched no BOM line, or BOM part appears in no match</td><td>No model judgment; set comparison</td></tr>
+    <tr><td><code>MOQ_ABOVE_NEED</code></td><td>Supplier MOQ &gt; BOM quantity needed</td><td>Two numeric fields</td></tr>
+    <tr><td><code>LEAD_TIME_TOO_LONG</code></td><td><code>today() + lead_time</code> &gt; BOM need-by date</td><td>Calendar/date rule, runtime date matters</td></tr>
+    <tr><td><code>SUBSTITUTE_PART</code></td><td>Quote line is marked substitute</td><td>Set by extraction or matched suffix</td></tr>
+    <tr><td><code>PRICE_UNCLEAR</code></td><td><code>unit_price</code> is null</td><td>Preserves unknown instead of guessing</td></tr>
+  </table>
+
+  <h2>6 · Substitute detection details</h2>
+  <p>The extraction prompt marks alternatives explicitly. A second code-level check treats
+  suffixes <code>-A</code>, <code>-B</code>, <code>-X</code>, <code>-ALT</code>, and
+  <code>-GEN</code> as substitutes. <code>-ND</code> and <code>-TR</code> are deliberately
+  not substitutes because they are commonly ordering/package variants. Exact normalized matching
+  also resets a quote line’s substitute flag to false, preserving a stricter interpretation:
+  if it truly matches a BOM part exactly, the line is not a substitute.</p>
+
+  <h2>7 · Price normalisation</h2>
+  <div class="grid2">
+    <div class="card">
+      <h3>Lot detection</h3>
+      <p>Regex recognizes <code>/100</code>, <code>/1000</code>, <code>per 100</code>,
+      <code>per thousand</code>, and <code>per 1k</code>.</p>
+      <p>The extracted value is divided by lot size unless text evidence shows the model already
+      returned a per-unit value.</p>
+    </div>
+    <div class="card">
+      <h3>Currency conversion</h3>
+      <p>Fixed reference rates, not live FX:</p>
+      <p><code>USD=1.00 · EUR=1.09 · INR=0.012</code></p>
+      <p>Unknown currencies currently fall back to 1.0 USD-equivalent behavior.</p>
+    </div>
+  </div>
+  <pre>stated $15 / 100 units
+→ detect lot_size = 100
+→ 15 / 100 = $0.15 per unit
+→ compare to ground truth within 1%</pre>
+
+  <h2>8 · Proposal and human approval</h2>
+  <p><code>Proposal</code> contains all matches, all flags and a plain-text summary. In the CLI,
+  LangGraph streams until the interrupt, the proposal is printed, and the user enters
+  <code>approve</code> or <code>reject</code> with an optional reason. The state is updated,
+  the approval node resumes, and one JSON record is appended to <code>outputs/decisions.jsonl</code>.</p>
+
+  <h2>9 · Replay versus live UI</h2>
+  <table>
+    <tr><th>Replay</th><th>Live</th></tr>
+    <tr><td>Loads a precomputed trial record from <code>results.jsonl</code>; no provider call</td><td>Only visible if <code>ENABLE_LIVE=true</code></td></tr>
+    <tr><td>Works on deployed demo with no secrets</td><td>Visitor supplies provider key in Streamlit session state</td></tr>
+    <tr><td>Useful for reproducible product exploration</td><td>Runs extraction, matching and flags in the browser session</td></tr>
+  </table>
+
+  <h2>10 · Failure-classifier data model</h2>
+  <p>The classifier compares Pydantic objects or cached dictionaries to
+  <code>expected.json</code>. It is deterministic and emits labels for matching, price and flag errors.
+  Price errors are refined to <code>unit_error</code> or <code>currency_error</code> when the original
+  <code>CaseSpec</code> is available; otherwise they remain <code>wrong_price</code>.</p>
+  <div class="callout amber"><b>Known caveat:</b> <code>all_trials_correct</code> is currently marked true
+  only when every trial for a model/case reaches line-match accuracy 1.0. It does not combine
+  price accuracy or flag precision/recall.</div>
+
+  <div class="footer"><span>RFQ Agent · technical implementation</span><span>2</span></div>
+</section>
+
+<section class="page">
+  <div class="eyebrow">Technical deep dive · gold and synthetic data</div>
+  <h1>How the eval datasets are built</h1>
+
+  <h2>11 · Gold cases</h2>
+  <div class="grid2">
+    <div class="card">
+      <h3>Storage</h3>
+      <p><code>data/cases/&lt;id&gt;/quote.txt</code></p>
+      <p><code>expected.json</code> is hand-labelled</p>
+      <p>A local BOM is optional; otherwise <code>data/bom.csv</code> is used</p>
+    </div>
+    <div class="card">
+      <h3>Role</h3>
+      <p>Measures behavior on realistic but small human-authored scenarios.</p>
+      <p>The threshold test reads <code>outputs/summary.json</code> and requires primary-model
+      gold line-match accuracy ≥ <code>gold_accuracy_threshold</code>, currently 0.80.</p>
+    </div>
+  </div>
+  <p><code>expected.json</code> contains expected <code>matches</code>—quote part, BOM part,
+  optional confidence/price—and expected <code>flags</code> with type and BOM part. Gold data is
+  never overwritten by the synthetic generator.</p>
+
+  <h2>12 · Synthetic case generation pipeline</h2>
+  <div class="mono-flow">
+    <span>seeded RNG</span><i>→</i><span>BOM pool</span><i>→</i><span>CaseSpec</span><i>→</i><span>template quote</span><i>→</i><span>three files</span>
+  </div>
+  <ol>
+    <li>Choose 30–40 lines from the fixed electronics pool of roughly 150 parts.</li>
+    <li>Select one supplier behaviour for every BOM line.</li>
+    <li>Apply the behaviour through <code>apply_behaviour()</code> to create a
+    <code>SupplierLineSpec</code>.</li>
+    <li>Derive expected matches and flags directly from the complete spec.</li>
+    <li>Render a tier-specific quote template.</li>
+    <li>Write <code>bom.csv</code>, <code>quote.txt</code>, and <code>expected.json</code>.</li>
+  </ol>
+
+  <h2>13 · Behaviors and tier constraints</h2>
+  <table>
+    <tr><th>Difficulty</th><th>Messy behavior count</th><th>Rendering</th></tr>
+    <tr><td>Easy</td><td>At most 2, 20 cases</td><td>Single-line, minimal prose</td></tr>
+    <tr><td>Medium</td><td>At least 3 and at most 5, 20 cases</td><td>Greeting, varying labels</td></tr>
+    <tr><td>Hard</td><td>At least 6, 20 cases</td><td>Long preamble, currency/lot/terms sections</td></tr>
+  </table>
+  <p class="tiny"><b>Nine behaviors:</b> exact match · part-number variant · substitute · missing
+  · MOQ above need · lead time too long · price per lot · ambiguous price · multi-currency.</p>
+
+  <h2>14 · Determinism and fact guards</h2>
+  <div class="grid2">
+    <div class="card">
+      <h3>Seeded determinism</h3>
+      <p>One <code>random.Random(seed)</code> controls BOM sampling and behavior choices.
+      Re-running the same seed rewrites identical output files.</p>
+    </div>
+    <div class="card">
+      <h3>Paraphrase guard</h3>
+      <p>If paraphrasing is requested, up to three LLM attempts are checked for every
+      quote part number and numeric fact. On failure, the original template text is used.</p>
+    </div>
+  </div>
+
+  <h2>15 · Ground-truth derivation example</h2>
+  <pre>SupplierLineSpec(
+  bom_line=TIP120,
+  behaviour=AMBIGUOUS_PRICE,
+  quoted_part_number="TIP120",
+  unit_price=None,
+  is_missing=False
+)
+→ expected match: TIP120 / TIP120 / unit_price_usd=null
+→ expected flag:  PRICE_UNCLEAR for TIP120
+→ renderer:      "Unit Price: To be confirmed"</pre>
+  <p>This is why the expected file is not inferred from a model’s output. The behavior created
+  the fact, and the renderer and expected JSON are separate projections of the same spec.</p>
+
+  <div class="footer"><span>RFQ Agent · data generation and evaluation</span><span>3</span></div>
+</section>
+
+<section class="page">
+  <div class="eyebrow">Technical deep dive · exact eval runner and operational trade-offs</div>
+  <h1>One model, one case, one trial</h1>
+
+  <h2>16 · The loop in code</h2>
+  <pre>for case in [gold + synthetic]:
+  for model in eval_config.models:
+    for trial in 1..N:
+      load BOM and quote
+      build initial GraphState
+      check SHA-256 response cache
+      on miss: extract_quote → match_to_bom → flag_issues
+      calculate metrics + failure labels
+      append TrialRecord to outputs/results.jsonl</pre>
+  <p><b>Default run:</b> 61 discovered cases × 1 configured model × 3 trials = 183 trial records.
+  The runner supports <code>--set</code>, <code>--models</code>, <code>--trials</code>,
+  <code>--no-cache</code>, <code>--cases-dir</code>, and <code>--limit</code>.</p>
+
+  <h2>17 · Cache key and cache hit</h2>
+  <p>The cache key is <code>SHA256(model_name + extraction_prompt + BOM_text + quote_text)</code>.
+  A hit reconstructs quote lines, matches and flags from serialized dictionaries, so no API call or
+  provider latency is incurred. Cache misses store those node outputs plus input/output token counts.
+  <code>--no-cache</code> bypasses reads and writes.</p>
+  <div class="callout"><b>Why one cache:</b> identical model/prompt/input combinations should be
+  reusable across repeated eval runs. It reduces cost, but it is only as good as key inputs; changing
+  matching or flag logic does not invalidate extraction cache entries unless the key deliberately includes
+  only prompt/input fields as implemented.</div>
+
+  <h2>18 · Metrics and aggregation</h2>
+  <table>
+    <tr><th>Metric</th><th>Computation</th></tr>
+    <tr><td>Line-match accuracy</td><td>Correct normalized quote↔BOM pairings / expected matches</td></tr>
+    <tr><td>Price accuracy</td><td>Compared at canonical per-unit USD with ±1% tolerance</td></tr>
+    <tr><td>Flag precision</td><td>Intersection of predicted/expected flag type sets / predicted types</td></tr>
+    <tr><td>Flag recall</td><td>Intersection / expected types; no expected flags means recall = 1.0</td></tr>
+    <tr><td>Trial cost</td><td>Input/output tokens × configured per-1k rates; unavailable when providers do not report usage</td></tr>
+  </table>
+  <p>After trials, <code>aggregate_results()</code> groups by model, set and tier, averages metrics,
+  sums failure labels and writes <code>outputs/summary.json</code>. The latest committed summary
+  reports 100% gold and synthetic line match for <code>gemini-3.1-flash-lite</code>.</p>
+
+  <h2>19 · Cost tracking and exact evidence</h2>
+  <p>Configured in <code>eval_config.yaml</code>: Gemini Flash Lite at $0.000010 per 1k input tokens
+  and $0.000040 per 1k output tokens. The callback attempts LangChain usage metadata; if the provider
+  does not expose it, tokens become <code>-1</code> and estimated cost becomes null.</p>
+
+  <h2>20 · Interview-ready trade-offs</h2>
+  <table class="tiny">
+    <tr><th>Strength</th><th>Trade-off / next step</th></tr>
+    <tr><td>Deterministic exact lookup</td><td>No embeddings or fuzzy search yet; add canonical alias and description retrieval if scale grows</td></tr>
+    <tr><td>Pydantic schema</td><td>Provider structured-output support varies; Ollama has a tolerant JSON chunk fallback</td></tr>
+    <tr><td>Pure-Python flags</td><td>Fast and explainable, but lead-time uses current date and not a supplier quote date</td></tr>
+    <tr><td>Ground truth from specs</td><td>Synthetic coverage is broad but template-like; add real gold cases and scanned/PDF formats</td></tr>
+    <tr><td>Disk cache</td><td>Excellent for reruns; key isolation should include matching/flag software versions for fully safe invalidation</td></tr>
+  </table>
+
+  <div class="callout green"><b>One-line system summary:</b> deterministic matching and policy checks do most
+  of the work; the LLM is used for ambiguous extraction and fallback matching; LangGraph provides state
+  and a human checkpoint; eval code makes the system reproducible and measurable.</div>
+
+  <div class="footer"><span>RFQ Agent · eval runner and trade-offs</span><span>4</span></div>
+</section>
+
+</body>
+</html>

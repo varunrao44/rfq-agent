@@ -1,0 +1,295 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>RFQ Agent — Interview Brief</title>
+  <style>
+    :root {
+      --ink:#172033;
+      --muted:#5d6678;
+      --blue:#2457d6;
+      --blue-soft:#edf3ff;
+      --green:#177c58;
+      --green-soft:#eaf7f1;
+      --amber:#8a5b10;
+      --amber-soft:#fff6df;
+      --line:#dfe4ec;
+      --paper:#ffffff;
+    }
+    * { box-sizing:border-box; }
+    body {
+      margin:0;
+      background:#eef1f5;
+      color:var(--ink);
+      font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;
+      font-size:10.2pt;
+      line-height:1.32;
+    }
+    .page {
+      width:210mm;
+      height:297mm;
+      margin:12mm auto;
+      padding:11mm 12mm 9mm;
+      background:var(--paper);
+      overflow:hidden;
+      position:relative;
+    }
+    h1 { margin:0; font-size:26pt; letter-spacing:-.6px; }
+    h2 {
+      margin:4mm 0 2mm;
+      font-size:13.5pt;
+      color:var(--blue);
+      border-bottom:1px solid var(--line);
+      padding-bottom:1mm;
+    }
+    h3 { margin:2.2mm 0 1mm; font-size:10.5pt; }
+    p { margin:1.2mm 0; }
+    ul { margin:1mm 0 1mm 4mm; padding-left:2mm; }
+    li { margin:.55mm 0; }
+    code {
+      font-family:"SFMono-Regular",Consolas,monospace;
+      font-size:.92em;
+      background:#f2f4f7;
+      padding:.15em .28em;
+      border-radius:3px;
+    }
+    .eyebrow {
+      color:var(--blue);
+      font-weight:800;
+      text-transform:uppercase;
+      letter-spacing:.12em;
+      font-size:8.5pt;
+      margin-bottom:1mm;
+    }
+    .subtitle { color:var(--muted); font-size:11.5pt; margin:1mm 0 3mm; }
+    .grid-2 { display:grid; grid-template-columns:1fr 1fr; gap:4mm; }
+    .grid-3 { display:grid; grid-template-columns:repeat(3,1fr); gap:3mm; }
+    .card {
+      border:1px solid var(--line);
+      border-radius:7px;
+      padding:2.5mm 3mm;
+      background:#fff;
+    }
+    .metric {
+      text-align:center;
+      background:var(--blue-soft);
+      border:1px solid #cbd9fb;
+      border-radius:7px;
+      padding:2.5mm 2mm;
+    }
+    .metric strong { display:block; color:var(--blue); font-size:18pt; line-height:1.05; }
+    .metric span { color:var(--muted); font-size:8.5pt; }
+    .pipeline {
+      display:grid;
+      grid-template-columns:repeat(4,1fr);
+      gap:2mm;
+      align-items:stretch;
+      margin:2mm 0;
+    }
+    .step {
+      border-radius:7px;
+      background:#f7f9fc;
+      border:1px solid var(--line);
+      padding:2mm;
+      text-align:center;
+    }
+    .step b { display:block; color:var(--blue); }
+    .step small { color:var(--muted); }
+    table { width:100%; border-collapse:collapse; font-size:9.2pt; }
+    th { background:#f2f5fa; text-align:left; }
+    th, td { border-bottom:1px solid var(--line); padding:1.25mm 1.5mm; vertical-align:top; }
+    .good { color:var(--green); font-weight:800; }
+    .warn { color:var(--amber); font-weight:800; }
+    .callout {
+      border-left:4px solid var(--blue);
+      background:var(--blue-soft);
+      padding:2mm 3mm;
+      margin:2mm 0;
+    }
+    .callout.amber { border-left-color:#c78a22; background:var(--amber-soft); }
+    .callout.green { border-left-color:var(--green); background:var(--green-soft); }
+    .qa {
+      border-top:1px solid var(--line);
+      padding-top:1.5mm;
+      margin-top:1.5mm;
+    }
+    .qa strong { color:var(--blue); }
+    .compact p, .compact li { margin:.35mm 0; }
+    .runway {
+      display:grid;
+      grid-template-columns:repeat(6,1fr);
+      gap:1.4mm;
+      margin:1.5mm 0;
+    }
+    .runstep {
+      border:1px solid var(--line);
+      border-radius:6px;
+      padding:1.7mm 1.4mm;
+      background:#f8fafc;
+      font-size:8.8pt;
+    }
+    .runstep b { display:block; color:var(--blue); margin-bottom:.5mm; }
+    .failure-table { font-size:8.55pt; }
+    .failure-table th, .failure-table td { padding:.85mm 1mm; }
+    .footer {
+      position:absolute;
+      left:12mm; right:12mm; bottom:5mm;
+      display:flex; justify-content:space-between;
+      color:#8a919e; font-size:8pt;
+    }
+    @media print {
+      body { background:white; }
+      .page { margin:0; box-shadow:none; }
+      @page { size:A4; margin:0; }
+    }
+  </style>
+</head>
+<body>
+
+<section class="page">
+  <div class="eyebrow">Interview briefing · rfq-agent</div>
+  <h1>RFQ Agent</h1>
+  <div class="subtitle">AI-assisted supplier quote analysis against a buyer Bill of Materials</div>
+
+  <div class="callout">
+    <b>30-second answer:</b> I built an end-to-end procurement assistant that takes a BOM CSV and
+    supplier quote text, extracts structured line items with an LLM, deterministically matches
+    them to BOM parts, flags procurement risks, and pauses for human approval. I added
+    reproducible synthetic eval generation, a multi-model runner with caching and metrics,
+    and a public Streamlit demo with replay and optional live modes.
+  </div>
+
+  <div class="grid-3">
+    <div class="metric"><strong>100%</strong><span>gold line-match accuracy</span></div>
+    <div class="metric"><strong>100%</strong><span>synthetic line-match accuracy</span></div>
+    <div class="metric"><strong>60</strong><span>synthetic eval cases</span></div>
+  </div>
+
+  <h2>What the project does</h2>
+  <div class="grid-2">
+    <div class="card">
+      <h3>Inputs</h3>
+      <ul>
+        <li><code>bom.csv</code>: part number, description, quantity needed, need-by date</li>
+        <li><code>quote.txt</code>: raw supplier prose or formatted line items</li>
+      </ul>
+      <h3>Output</h3>
+      <ul>
+        <li>Structured quote lines and Quote-to-BOM matches</li>
+        <li>Confidence, reasoning, price, MOQ and lead time</li>
+        <li>Five procurement flag types plus a proposal summary</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Problem categories</h3>
+      <ul>
+        <li><code>MOQ_ABOVE_NEED</code></li>
+        <li><code>LEAD_TIME_TOO_LONG</code></li>
+        <li><code>MISSING_LINE</code></li>
+        <li><code>SUBSTITUTE_PART</code></li>
+        <li><code>PRICE_UNCLEAR</code></li>
+      </ul>
+    </div>
+  </div>
+
+  <h2>End-to-end architecture</h2>
+  <div class="pipeline">
+    <div class="step"><b>1. Extract</b><small>LLM → QuoteLine<br>Pydantic structured output</small></div>
+    <div class="step"><b>2. Match</b><small>Exact normalised match<br>LLM fallback</small></div>
+    <div class="step"><b>3. Flag</b><small>Pure-Python rules<br>No extra LLM call</small></div>
+    <div class="step"><b>4. Approve</b><small>LangGraph interrupt<br>Human decision log</small></div>
+  </div>
+  <p><b>Data flow:</b> <code>GraphState</code> carries BOM and quote inputs, extracted lines, matches,
+  flags, proposal and decision through nodes. LangGraph’s <code>interrupt_before</code> pauses
+  before approval; the CLI renders the proposal, updates state with an approve/reject decision,
+  and resumes to an append-only JSONL log.</p>
+
+  <h2>What I implemented</h2>
+  <table>
+    <tr><th>Area</th><th>Implementation</th></tr>
+    <tr><td><b>Core pipeline</b></td><td>LangGraph StateGraph, Pydantic v2 models, Click CLI, deterministic loaders</td></tr>
+    <tr><td><b>Extraction</b></td><td>Provider-neutral LangChain chat model; API structured output, Ollama chunk fallback for long quotes</td></tr>
+    <tr><td><b>Matching</b></td><td>Uppercase + remove spaces/hyphens for exact matches; LLM fallback only for near-misses</td></tr>
+    <tr><td><b>Rules</b></td><td>MOQ, delivery date, substitution, missing parts and unclear price checks</td></tr>
+    <tr><td><b>Demo</b></td><td>Streamlit: Overview, Try It, Results and Corrections; replay requires no API key</td></tr>
+  </table>
+
+  <div class="footer"><span>RFQ Agent · source: repository README and implementation</span><span>1</span></div>
+</section>
+
+<section class="page">
+  <div class="eyebrow">Interview briefing · evaluation and technical depth</div>
+  <h1>Results, choices &amp; trade-offs</h1>
+
+  <h2>Evaluation system</h2>
+  <div class="grid-2">
+    <div class="card">
+      <h3>Gold set</h3>
+      <p>Hand-labelled realistic cases in <code>data/cases/</code>. The committed artifact confirms
+      <b>1 case</b> (<code>case1</code>) and <b>100%</b> line-match, flag precision and flag recall
+      for <code>gemini-3.1-flash-lite</code>.</p>
+      <p class="warn">Small sample: treat as a threshold/check, not a production confidence estimate.</p>
+    </div>
+    <div class="card">
+      <h3>Synthetic set</h3>
+      <p><b>60 cases</b>: 20 easy, 20 medium, 20 hard. Each is built from a fixed electronics pool
+      of ~150 parts and 9 supplier behaviours using a seeded <code>random.Random</code>.</p>
+      <p><b>Result:</b> 100% line-match across the overall set and every tier.</p>
+    </div>
+  </div>
+
+  <h2>Walk through one real eval run</h2>
+  <div class="runway">
+    <div class="runstep"><b>1 · Discover</b><code>eval_config.yaml</code> selects the model and rates. The runner finds gold/synthetic case folders.</div>
+    <div class="runstep"><b>2 · Load truth</b>Read the case BOM and <code>expected.json</code>. Ground truth is machine/spec-derived or hand-labelled.</div>
+    <div class="runstep"><b>3 · Extract</b>Create state, call <code>extract_quote()</code>, and request a structured <code>ExtractionResult</code> or chunked Ollama JSON.</div>
+    <div class="runstep"><b>4 · Match</b>Call <code>match_to_bom()</code>: normalize part numbers first, then use an LLM fallback only when exact matching fails.</div>
+    <div class="runstep"><b>5 · Flag</b>Call <code>flag_issues()</code> with pure Python: compare MOQ, delivery date, substitute state, missing BOM lines and unclear prices.</div>
+    <div class="runstep"><b>6 · Compare</b>Compute metrics and classify failures against <code>expected.json</code>; cache the response and write one trial record.</div>
+  </div>
+  <p class="compact"><b>Concrete synthetic example:</b> in <code>case_easy_001</code>, <code>TIP120</code> has
+  “To be confirmed” for its price. Extraction should return <code>unit_price=None</code>; the deterministic
+  flagger creates <code>PRICE_UNCLEAR</code>. For <code>CD4051BE</code>, 162 days is judged against the
+  BOM need-by date and may create <code>LEAD_TIME_TOO_LONG</code>. The runner never labels these by asking
+  the LLM to judge correctness—it compares the resulting matches and flags with the prewritten expected data.</p>
+
+  <h2>Metrics and how they differ</h2>
+  <table>
+    <tr><th>Metric</th><th>Gold</th><th>Synthetic</th><th>Meaning</th></tr>
+    <tr><td>Line match</td><td class="good">100%</td><td class="good">100%</td><td>Expected BOM↔quote pairs matched correctly</td></tr>
+    <tr><td>Flag precision</td><td class="good">100%</td><td class="warn">52.6%</td><td>Predicted flags that were expected</td></tr>
+    <tr><td>Flag recall</td><td class="good">100%</td><td class="warn">54.3%</td><td>Expected flags that were predicted</td></tr>
+    <tr><td>Cost / 100</td><td>Not recorded</td><td>Not recorded</td><td>Token metadata was unavailable (-1); estimate is therefore null</td></tr>
+  </table>
+
+  <div class="callout amber">
+    <b>Interpret carefully:</b> precision and recall are type-level sets in the aggregate, while
+    <code>all_trials_correct</code> would require every trial to match and flag every case correctly.
+    Committed failure counts show <b>3 missed flags</b>, with no missed/hallucinated lines or wrong prices.
+  </div>
+
+  <h2>Every failure type in plain English</h2>
+  <table class="failure-table">
+    <tr><th>Label</th><th>What it means</th></tr>
+    <tr><td><code>wrong_match</code></td><td>The model links the same quote part to the wrong BOM part.</td></tr>
+    <tr><td><code>missed_line</code></td><td>An expected BOM/quote line has no predicted match.</td></tr>
+    <tr><td><code>hallucinated_line</code></td><td>A predicted match points to a BOM part not present in the expected matches.</td></tr>
+    <tr><td><code>wrong_price</code></td><td>The matched line has a normalised price outside the 1% tolerance and cannot be refined as a unit/currency error.</td></tr>
+    <tr><td><code>unit_error</code></td><td>The numeric value was right, but lot-size conversion was missing (for example, $15/100 returned as $15 instead of $0.15/unit).</td></tr>
+    <tr><td><code>currency_error</code></td><td>The numeric amount was recognized but converted with the wrong currency/FX behavior.</td></tr>
+    <tr><td><code>missed_flag</code></td><td>The ground truth expects a procurement flag, but the agent did not produce it.</td></tr>
+    <tr><td><code>false_flag</code></td><td>The agent created a flag that is absent from the ground truth.</td></tr>
+  </table>
+
+  <h2>Likely interview questions</h2>
+  <div class="qa"><strong>Why LangGraph?</strong> Explicit shared state plus a real interrupt for human approval.</div>
+  <div class="qa"><strong>How do you prevent hallucinations?</strong> Pydantic output, exact matching first, deterministic rules, and spec-derived ground truth.</div>
+  <div class="qa"><strong>How would you improve flag recall?</strong> Compare type + BOM part, strengthen missing/price extraction, add more gold cases and inspect missed flags by tier.</div>
+  <div class="qa"><strong>Main limitations?</strong> Tiny gold set, template-only synthetic variety, fixed FX rates, unavailable cost metadata, and date-dependent lead-time checks.</div>
+
+  <div class="footer"><span>Primary model: gemini-3.1-flash-lite · threshold: 80% gold line-match</span><span>2</span></div>
+</section>
+
+</body>
+</html>

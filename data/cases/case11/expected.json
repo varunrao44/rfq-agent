@@ -1,0 +1,14 @@
+{
+  "matches":[
+    {"quote_part_number":"ABC123-ALT","bom_part_number":"ABC-123","confidence_min":0.5,"exact":false},
+    {"quote_part_number":"RES-220-ND","bom_part_number":"RES 220","confidence_min":0.7,"exact":false},
+    {"quote_part_number":"CAP-470UF-X","bom_part_number":"CAP-470UF","confidence_min":0.5,"exact":false},
+    {"quote_part_number":"NE555","bom_part_number":"IC-NE555","confidence_min":0.7,"exact":false},
+    {"quote_part_number":"JST2-COMPATIBLE","bom_part_number":"CONN-JST-2","confidence_min":0.5,"exact":false}
+  ],
+  "flags":[
+    {"type":"SUBSTITUTE_PART","bom_part_number":"ABC-123"},
+    {"type":"SUBSTITUTE_PART","bom_part_number":"CAP-470UF"},
+    {"type":"SUBSTITUTE_PART","bom_part_number":"CONN-JST-2"}
+  ]
+}

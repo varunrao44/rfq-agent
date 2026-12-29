@@ -4,10 +4,12 @@
 
 | Model | Gold Accuracy | Synthetic Accuracy | Cost / 100 Quotes |
 |---|---|---|---|
-| gemini-2.0-flash | — | — | — |
-| gemini-1.5-flash | — | — | — |
+| `gemini-3.1-flash-lite` | 100% line-match | 99.94% line-match | $0.00117 |
 
-> Run `python eval_runner.py` and open `outputs/summary.json` to populate this table.
+> Metrics are generated from committed eval artifacts by `python eval_runner.py`.
+> This run evaluated 20 hand-labelled gold cases and 60 synthetic cases, with three trials
+> per case. Gold flag precision/recall are 50.0%/93.3%; synthetic flag precision/recall are
+> 47.1%/54.3%. These are distinct from line-match accuracy and expose flagging gaps.
 
 ---
 
@@ -94,6 +96,7 @@ The generation is **fully deterministic** for a fixed seed: identical seed → b
 The evaluation suite contains two separate case sets:
 
 - **Gold set** — hand-labelled cases in `data/cases/` written against real (or realistic) supplier quotes. These are the primary accuracy baseline. The generator never touches this directory.
+- **Gold set size** — the current gold set contains 20 hand-labelled cases (`case1` through `case20`) covering exact matches, part-number variants, missing lines, MOQ violations, substitutions, unclear prices, lead-time overruns, lot pricing, EUR/INR/USD quotes, unsolicited extra lines, and mixed text formats.
 - **Synthetic set** — 60 programmatically generated cases in `data/synthetic/`. These provide broad coverage of supplier behaviours across difficulty tiers, but the quotes are template-rendered rather than drawn from real supplier emails.
 
 The two sets are always reported separately. A model can score well on synthetic and poorly on gold (or vice versa), and both numbers are meaningful for different reasons.
@@ -134,7 +137,7 @@ cp .env.example .env
 Edit `.env`:
 
 ```env
-MODEL_NAME=gemini-2.0-flash
+MODEL_NAME=gemini-3.1-flash-lite
 MODEL_PROVIDER=google-genai
 GOOGLE_API_KEY=your-key-here
 ```
@@ -163,6 +166,11 @@ To enable Live Mode (run the agent in real time from the browser):
 ENABLE_LIVE=true streamlit run ui/app.py
 ```
 
+Live mode shows a password field for the provider API key. The key is kept in
+Streamlit session state for the browser session and is not written to disk.
+Replay mode remains the recommended public demo mode because it requires no API key
+and uses committed results from `outputs/results.jsonl`.
+
 ### 5. Run the evaluation runner
 
 ```bash
@@ -175,7 +183,7 @@ Useful flags:
 
 ```bash
 python eval_runner.py --set gold             # gold cases only
-python eval_runner.py --models gemini-2.0-flash  # one model
+python eval_runner.py --models gemini-3.1-flash-lite  # one model
 python eval_runner.py --trials 1             # one trial per case (faster)
 python eval_runner.py --no-cache             # bypass disk cache
 ```
@@ -276,7 +284,7 @@ The new case will be included automatically.
 
 **Most eval data is synthetic.** The 60 cases in `data/synthetic/` are generated from deterministic templates seeded by `random.Random`. They cover the nine specified supplier behaviours well, but they do not capture the full variety of real supplier quote formats — irregular whitespace, non-standard field ordering, mixed-language text, scanned-and-OCR'd PDFs, and so on. Accuracy numbers reported on the synthetic set reflect behaviour on these constructed cases, not performance on real supplier quotes.
 
-**The gold set is small.** The hand-labelled gold set currently contains only a handful of cases. It provides a more trustworthy signal than the synthetic set, but it is not large enough to draw strong statistical conclusions. Treat gold accuracy as a directional indicator, not a precise benchmark.
+**Gold data is still limited.** The hand-labelled gold set now contains 20 realistic cases across the main procurement behavior families. This is a stronger baseline than a handful of examples, but it is not yet a large production benchmark; treat aggregate accuracy with uncertainty and continue expanding the gold set with held-out real supplier quotes.
 
 **FX rates are fixed.** Currency conversion for INR and EUR prices uses reference rates hardcoded in `rfq_agent/price_utils.py`. Real supplier quotes may use rates that differ from these constants, so price extraction accuracy for multi-currency quotes may be artificially high or low depending on rate drift.
 

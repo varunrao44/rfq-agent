@@ -11,19 +11,33 @@ def load_summary(summary_path: Path) -> dict | None:
     """Load summary JSON, returning None when it does not exist."""
     if not summary_path.exists():
         return None
-    with summary_path.open(encoding="utf-8") as fh:
-        return json.load(fh)
+    try:
+        with summary_path.open(encoding="utf-8") as fh:
+            value = json.load(fh)
+        return value if isinstance(value, dict) else None
+    except (OSError, json.JSONDecodeError):
+        return None
 
 
 def load_results(results_path: Path) -> list[dict]:
     """Load every JSONL run record from a results file."""
     if not results_path.exists():
         return []
-    return [
-        json.loads(line)
-        for line in results_path.read_text(encoding="utf-8").splitlines()
-        if line.strip()
-    ]
+    records: list[dict] = []
+    try:
+        lines = results_path.read_text(encoding="utf-8").splitlines()
+    except OSError:
+        return []
+    for line in lines:
+        if not line.strip():
+            continue
+        try:
+            record = json.loads(line)
+        except json.JSONDecodeError:
+            continue
+        if isinstance(record, dict):
+            records.append(record)
+    return records
 
 
 def summary_is_stale(summary: dict | None, results_path: Path) -> bool:
@@ -46,4 +60,7 @@ def summary_is_stale(summary: dict | None, results_path: Path) -> bool:
         results_path.stat().st_mtime,
         tz=datetime.timezone.utc,
     )
-    return results_mtime > summary_time
+    # Summary timestamps use whole seconds while filesystem mtimes include
+    # sub-second precision. Add a short tolerance so a just-written summary is
+    # not falsely reported stale.
+    return results_mtime > summary_time + datetime.timedelta(seconds=2)

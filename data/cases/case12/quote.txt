@@ -1,0 +1,7 @@
+Revised offer
+
+ABC123-REV 100 pieces 15 cents 15 days
+res 220 50 pieces 12 cents 15 days
+CAP470UF 25 pieces 45 cents 15 days
+IC NE555 10 pieces 90 cents 15 days
+CONN JST 2 200 pieces 8 cents 15 days

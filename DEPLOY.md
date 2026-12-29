@@ -26,7 +26,7 @@ against a real LLM at request time). For a public demo, the safer default is to 
 live mode disabled and use replay mode.
 
 ```toml
-MODEL_NAME = "gemini-2.0-flash"
+MODEL_NAME = "gemini-3.1-flash-lite"
 MODEL_PROVIDER = "google_genai"
 GOOGLE_API_KEY = "your-api-key-here"
 ```

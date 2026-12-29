@@ -1,0 +1,10 @@
+{
+  "matches":[
+    {"quote_part_number":"ABC123","bom_part_number":"ABC-123","confidence_min":0.8,"exact":false,"unit_price_usd":0.150,"currency":"INR"},
+    {"quote_part_number":"RES-220","bom_part_number":"RES 220","confidence_min":0.9,"exact":true,"unit_price_usd":0.120,"currency":"INR"},
+    {"quote_part_number":"CAP-470UF","bom_part_number":"CAP-470UF","confidence_min":0.9,"exact":true,"unit_price_usd":0.450,"currency":"INR"},
+    {"quote_part_number":"IC-NE555","bom_part_number":"IC-NE555","confidence_min":0.9,"exact":true,"unit_price_usd":0.900,"currency":"INR"},
+    {"quote_part_number":"CONN-JST-2","bom_part_number":"CONN-JST-2","confidence_min":0.9,"exact":true,"unit_price_usd":0.08004,"currency":"INR"}
+  ],
+  "flags":[]
+}

@@ -34,6 +34,7 @@ def _llm_match(
     bom_lines: list[BomLine],
     model_name: str,
     model_provider: str,
+    eval_callback=None,
 ) -> Match:
     """Use an LLM to find the best BomLine for a QuoteLine that had no exact match.
 
@@ -62,6 +63,8 @@ def _llm_match(
     )
 
     llm = _get_llm(model_name, model_provider)
+    if eval_callback is not None:
+        llm = llm.with_config({"callbacks": [eval_callback]})
     response = llm.invoke(prompt)
 
     # Strip markdown code fences and <think>...</think> blocks (Qwen3 chain-of-thought)
@@ -133,7 +136,13 @@ def match_to_bom(state: GraphState) -> GraphState:
                 continue
 
         # No exact match — fall back to LLM
-        match = _llm_match(ql, bom_lines, model_name, model_provider)
+        match = _llm_match(
+            ql,
+            bom_lines,
+            model_name,
+            model_provider,
+            state.get("eval_callback"),
+        )
         matches.append(match)
 
     return {**state, "matches": matches}

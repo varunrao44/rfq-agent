@@ -12,6 +12,11 @@ No API key is required for the default replay mode (requirements 14.1, 14.9).
 """
 
 import streamlit as st
+from pathlib import Path
+
+THEME_PATH = Path(__file__).with_name("theme.css")
+if THEME_PATH.exists():
+    st.markdown(f"<style>{THEME_PATH.read_text(encoding='utf-8')}</style>", unsafe_allow_html=True)
 
 st.set_page_config(
     page_title="RFQ Agent",

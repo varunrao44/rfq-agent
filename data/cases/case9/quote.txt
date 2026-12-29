@@ -1,0 +1,7 @@
+Indian supplier commercial offer
+
+ABC123 - 100 units - INR 12.50/unit - 30-day delivery
+RES-220 - 50 units - INR 10.00/unit - 30-day delivery
+CAP-470UF - 25 units - INR 37.50/unit - 30-day delivery
+IC-NE555 - 10 units - INR 75.00/unit - 30-day delivery
+CONN-JST-2 - 200 units - INR 6.67/unit - 30-day delivery

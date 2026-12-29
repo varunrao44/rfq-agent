@@ -1,0 +1,7 @@
+Legacy distributor catalog response
+
+Catalog line: ABC123 | lot of 100 | 15.00 USD
+Catalog line: 220 OHM RES | lot of 50 | 6.00 USD
+Catalog line: CAP470UF | lot of 25 | 11.25 USD
+Catalog line: NE555 TIMER | lot of 10 | 9.00 USD
+Catalog line: JST-2-CONN | lot of 200 | 16.00 USD

@@ -1,0 +1,7 @@
+Acme Supply - partial availability
+
+1. ABC-123 | Qty 100 | $0.15/unit | 14-day lead
+2. RES-220 | Qty 50 | $0.12/unit | 12-day lead
+3. CAP-470UF | Qty 25 | $0.45/unit | 16-day lead
+
+We cannot supply the connector or NE555 at this time.

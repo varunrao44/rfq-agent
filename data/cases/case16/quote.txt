@@ -1,0 +1,7 @@
+Consolidated order response
+
+1. ABC-123 — 100 units — $0.15/unit — no MOQ — 8 days
+2. RES-220 — 50 units — $0.12/unit — MOQ 500 — 8 days
+3. CAP-470UF — 25 units — $0.45/unit — no MOQ — 8 days
+4. IC-NE555 — 10 units — $0.90/unit — MOQ 30 — 8 days
+5. CONN-JST-2 — 200 units — $0.08/unit — no MOQ — 8 days

@@ -1,0 +1,13 @@
+{
+  "matches":[
+    {"quote_part_number":"ABC-123","bom_part_number":"ABC-123","confidence_min":0.9,"exact":true},
+    {"quote_part_number":"220R-TR","bom_part_number":"RES 220","confidence_min":0.5,"exact":false},
+    {"quote_part_number":"CONN-JST-2","bom_part_number":"CONN-JST-2","confidence_min":0.9,"exact":true}
+  ],
+  "flags":[
+    {"type":"SUBSTITUTE_PART","bom_part_number":"RES 220"},
+    {"type":"PRICE_UNCLEAR","bom_part_number":"CAP-470UF"},
+    {"type":"MISSING_LINE","bom_part_number":"CAP-470UF"},
+    {"type":"MISSING_LINE","bom_part_number":"IC-NE555"}
+  ]
+}

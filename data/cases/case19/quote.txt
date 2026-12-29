@@ -1,0 +1,7 @@
+No-stock exceptions
+
+ABC-123 — $0.15 — available
+RES-220 — $0.12 — alternative 220R-TR may be substituted
+CAP-470UF — TBD — please request quote
+IC-NE555 — currently out of stock
+CONN-JST-2 — $0.08 — available

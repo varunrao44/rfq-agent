@@ -1,0 +1,7 @@
+Quote QT-4
+
+Line 1: ABC-123, quantity offered 100, unit price $0.15, MOQ 250, lead 10 days
+Line 2: RES 220, quantity offered 50, unit price $0.12, MOQ 10, lead 10 days
+Line 3: CAP-470UF, quantity offered 25, unit price $0.45, MOQ 100, lead 10 days
+Line 4: IC-NE555, quantity offered 10, unit price $0.90, MOQ 5, lead 10 days
+Line 5: CONN-JST-2, quantity offered 200, unit price $0.08, MOQ 50, lead 10 days

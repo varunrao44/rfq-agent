@@ -1,0 +1,9 @@
+Final controlled quote
+
+All figures are in USD.
+
+Line A — ABC-123 — 100 units — $0.1500 per unit — 7 days — MOQ 100
+Line B — RES-220 — 50 units — $0.1200 per unit — 7 days — MOQ 50
+Line C — CAP-470UF — 25 units — $0.4500 per unit — 7 days — MOQ 25
+Line D — IC-NE555 — 10 units — $0.9000 per unit — 7 days — MOQ 10
+Line E — CONN-JST-2 — 200 units — $0.0800 per unit — 7 days — MOQ 200

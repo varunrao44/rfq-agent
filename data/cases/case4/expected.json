@@ -1,0 +1,13 @@
+{
+  "matches":[
+    {"quote_part_number":"ABC-123","bom_part_number":"ABC-123","confidence_min":0.9,"exact":true},
+    {"quote_part_number":"RES 220","bom_part_number":"RES 220","confidence_min":0.9,"exact":true},
+    {"quote_part_number":"CAP-470UF","bom_part_number":"CAP-470UF","confidence_min":0.9,"exact":true},
+    {"quote_part_number":"IC-NE555","bom_part_number":"IC-NE555","confidence_min":0.9,"exact":true},
+    {"quote_part_number":"CONN-JST-2","bom_part_number":"CONN-JST-2","confidence_min":0.9,"exact":true}
+  ],
+  "flags":[
+    {"type":"MOQ_ABOVE_NEED","bom_part_number":"ABC-123"},
+    {"type":"MOQ_ABOVE_NEED","bom_part_number":"CAP-470UF"}
+  ]
+}

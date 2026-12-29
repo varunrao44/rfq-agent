@@ -10,6 +10,7 @@ if TYPE_CHECKING:
     pass
 
 from typing import TypedDict
+from typing import Any
 
 from rfq_agent.models import BomLine, Flag, Match, Proposal, QuoteLine
 
@@ -35,3 +36,4 @@ class GraphState(TypedDict):
     proposal: Optional[Proposal]   # written by flag_issues
     decision: Optional[str]        # written by human_approval
     decision_reason: Optional[str]  # written by human_approval
+    eval_callback: Optional[Any]  # optional LangChain callback for eval token capture

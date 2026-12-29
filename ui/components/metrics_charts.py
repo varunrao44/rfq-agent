@@ -64,6 +64,8 @@ def model_comparison_table(summary: dict | None) -> None:
         return
 
     df = pd.DataFrame(rows)
+    df["_sort"] = df["Gold Accuracy"].fillna(-1)
+    df = df.sort_values("_sort", ascending=False).drop(columns="_sort")
     st.dataframe(
         df,
         use_container_width=True,

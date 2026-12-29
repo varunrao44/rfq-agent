@@ -1,0 +1,7 @@
+International mixed-currency response
+
+ABC-123: EUR 0.137614 per unit, MOQ 10, lead 18 days
+RES-220: INR 10.00 per unit, MOQ 25, lead 18 days
+CAP-470UF: USD 0.45 per unit, MOQ 100, lead 18 days
+IC-NE555: EUR 0.825688 per unit, MOQ 1, lead 18 days
+CONN-JST-2: USD 0.08 per unit, MOQ 50, lead 18 days

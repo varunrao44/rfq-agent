@@ -1,0 +1,7 @@
+Volume pricing
+
+ABC-123: $15.00 per 100 units (100 pcs)
+RES-220: $12.00 per 100 units (50 pcs)
+CAP-470UF: $45.00 per 100 units (25 pcs)
+IC-NE555: $90.00 per 100 units (10 pcs)
+CONN-JST-2: $8.00 per 100 units (200 pcs)

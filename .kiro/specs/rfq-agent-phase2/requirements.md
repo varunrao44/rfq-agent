@@ -11,7 +11,7 @@ Phase 2 extends the rfq-agent MVP into a public, reviewer-friendly demo. It adds
 - **Difficulty Tier**: A label (easy / medium / hard) controlling how many messy behaviours appear per quote and how much irrelevant prose surrounds the line items.
 - **Rendered Quote**: The plain-text `.txt` file produced from a Case Spec by filling deterministic templates, then optionally paraphrasing with an LLM.
 - **Paraphrase Guard**: Code that verifies every numeric fact and part number from the spec still appears in the paraphrased text before accepting it.
-- **Gold Set**: The 5 hand-labelled cases from Phase 1 (`data/cases/case1/` through `case5/`) used as a trusted accuracy baseline.
+- **Gold Set**: The 20 hand-labelled cases (`data/cases/case1/` through `case20/`) used as a trusted accuracy baseline.
 - **Synthetic Set**: The 60 programmatically generated cases in `data/synthetic/`.
 - **Review Set**: 15 randomly chosen synthetic cases written to `review/needs_human_check.md` for manual spot-check.
 - **Response Cache**: A JSON-Lines file keyed by `sha256(model + prompt + input)` that stores every LLM response so reruns cost nothing.
